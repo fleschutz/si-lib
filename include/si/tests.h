@@ -52,8 +52,8 @@ namespace si {
 	TEST( 1_g  == 0.001_kg);
 	TEST( 1_mg == 0.001_g );
 	TEST( 1_ug == 0.001_mg);
-	TEST( 1_ng == 0.001_ug);
-	TEST( 1_pg == 0.001_ng);
+	SAME( 1_ng,   0.001_ug);
+	SAME( 1_pg,   0.001_ng);
 	// thermodynamic temperature in...
 	TEST( 1_GK == 1000_MK );
 	TEST( 1_MK == 1000_kK );
