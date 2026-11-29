@@ -49,10 +49,11 @@ namespace si {
 	TEST( 1_t  == 1000_kg );
 	TEST( 1_kg == kilograms(1) );
 	TEST( 1_kg == 1000_g  );
-	TEST( 1_g  == 1000_mg );
-	TEST( 1_mg == 1000_ug );
-	SAME( 1_ug,   1000_ng );
-	SAME( 1_ng,   1000_pg );
+	TEST( 1_g  == 0.001_kg);
+	TEST( 1_mg == 0.001_g );
+	TEST( 1_ug == 0.001_mg);
+	TEST( 1_ng == 0.001_ug);
+	TEST( 1_pg == 0.001_ng);
 	// thermodynamic temperature in...
 	TEST( 1_GK == 1000_MK );
 	TEST( 1_MK == 1000_kK );
