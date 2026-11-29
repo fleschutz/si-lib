@@ -58,8 +58,8 @@ Use the convenient *#include <si/core.h>* to include the 6 core header files (da
 
 STEP 3: Start to Program
 ------------------------
-See the [cheat_sheet.cpp](../examples/cheat_sheet.cpp) and the [examples](../examples/) folder for usage examples.
+See the [cheat_sheet.cpp](../examples/cheat_sheet.cpp) and the [examples](../examples/) folder for usage examples. Please note the namespace `si::`.
 
-STEP 4: Add Debugger Visualization (optional)
----------------------------------------------
-If you might be debugging using Microsoft Visual Studio, you may find the debugger visualisation file [si-lib.natvis](../examples/si-lib.natvis) useful to include into your build.
+OPTIONAL: Add Debugger Visualization
+------------------------------------
+If you are using Microsoft Visual Studio for debugging, you may find the debugger visualisation file [si-lib.natvis](../examples/si-lib.natvis) useful to include into your build.
