@@ -31,32 +31,36 @@ namespace si {
 	SAME( 1_nm,   1000_pm );
 	SAME( 1_pm,   1000_fm );
 	// time in...
-	TEST( 1_d   == 24_h );
-	TEST( 1_h   == 60_min );
-	TEST( 1_h   == hours(1) );
-	TEST( 1_min == 60_s );
-	TEST( 1_s   == 1000_ms );
-	TEST( 1_s   == seconds(1) );
-	TEST( 1_ms  == 0.001_s );
-	TEST( 1_us  == 0.001_ms );
-	TEST( 1_ns  == 0.001_us );
+	TEST( 1_w  == 7_d     );
+	TEST( 1_d  == 24_h    );
+	TEST( 1_h  == 60_min  );
+	TEST( 1_min== 60_s    );
+	TEST( 1_s  == seconds(1));
+	TEST( 1_s  == 1000_ms );
+	TEST( 1_ms == 1000_us );
+	SAME( 1_us,   1000_ns );
+	SAME( 1_ns,   1000_ps );
+	SAME( 1_ps,   1000_fs );
 	// mass in...
+	TEST( 1_Et == 1000_Pt );
 	TEST( 1_Gt == 1000_Mt );
 	TEST( 1_Mt == 1000_kt );
-	TEST( 1_kt == 1000_t );
+	TEST( 1_kt == 1000_t  );
 	TEST( 1_t  == 1000_kg );
-	TEST( 1_kg == 1000_g );
 	TEST( 1_kg == kilograms(1) );
-	TEST( 1_g  == 0.001_kg );
-	TEST( 1_mg == 0.001_g );
-	TEST( 1_ug == 0.001_mg );
+	TEST( 1_kg == 1000_g  );
+	TEST( 1_g  == 1000_mg );
+	TEST( 1_mg == 1000_ug );
+	SAME( 1_ug,   1000_ng );
+	SAME( 1_ng,   1000_pg );
 	// thermodynamic temperature in...
 	TEST( 1_GK == 1000_MK );
 	TEST( 1_MK == 1000_kK );
-	TEST( 1_kK == 1000_K );
+	TEST( 1_kK == 1000_K  );
+	TEST( 1_K == kelvins(1));
 	TEST( 1_mK == 0.001_K );
-	TEST( 1_uK == 0.001_mK );
-	TEST( 1_nK == 0.001_uK );
+	TEST( 1_uK == 0.001_mK);
+	TEST( 1_nK == 0.001_uK);
 	// electric current in...
 	TEST( 1_GA == 1000_MA );
 	TEST( 1_MA == 1000_kA );
@@ -77,8 +81,8 @@ namespace si {
 	TEST( 1_nmol == 0.001_umol );
 	// luminous intensity in...
 	TEST( 1_kcd == 1000_cd );
-	TEST( 1_cd == 0.001_kcd );
-	TEST( 1_cd == candelas(1) );
+	TEST( 1_cd  == 0.001_kcd );
+	TEST( 1_cd  == candelas(1) );
   }
 
   inline void check_SI_derived_units() {
@@ -115,14 +119,15 @@ namespace si {
 	TEST(1_km_per_s2 == 1000_m_per_s2);
 	TEST(0.001_km_per_s2 == 1_m_per_s2);
 	// frequency in...
+	TEST( 1_EHz == 1000_PHz );
 	TEST( 1_PHz == 1000_THz );
 	TEST( 1_THz == 1000_GHz );
 	TEST( 1_GHz == 1000_MHz );
 	TEST( 1_MHz == 1000_kHz );
-	TEST( 1_kHz == 1000_Hz );
+	TEST( 1_kHz == 1000_Hz  );
 	TEST( 1_Hz  == hertz(1) );
 	TEST( 1_mHz == 0.001_Hz );
-	TEST( 1_uHz == 0.001_mHz );
+	TEST( 1_uHz == 0.001_mHz);
 	// radioactive activity (A) in...
 	TEST(1_TBq == 1000_GBq);
 	TEST(1_GBq == 1000_MBq);
@@ -175,21 +180,22 @@ namespace si {
 	TEST(1_T  == teslas(1));
 	TEST(1_mT == 1000_uT);
 	// energy (E) in...
-	TEST(1_PJ == 1000_TJ);
-	TEST(1_TJ == 1000_GJ);
-	TEST(1_GJ == 1000_MJ);
-	TEST(1_MJ == 1000_kJ);
-	TEST(1_kJ == 1000_J);
-	TEST(1_J  == 1000_mJ);
-	TEST(1_J  == joules(1));
+	TEST( 1_PJ == 1000_TJ );
+	TEST( 1_TJ == 1000_GJ );
+	TEST( 1_GJ == 1000_MJ );
+	TEST( 1_MJ == 1000_kJ );
+	TEST( 1_kJ == 1000_J  );
+	TEST( 1_J  == joules(1));
+	TEST( 1_mJ == 0.001_J );
 	// active power (P) in...
-	TEST(1_TW == 1000_GW);
-	TEST(1_GW == 1000_MW);
-	TEST(1_MW == 1000_kW);
-	TEST(1_kW == 1000_W);
-	TEST(1_W  == 1000_mW);
-	TEST(1_W  == watts(1));
-	TEST(1_mW == 1000_uW);
+	TEST( 1_TW == 1000_GW );
+	TEST( 1_GW == 1000_MW );
+	TEST( 1_MW == 1000_kW );
+	TEST( 1_kW == 1000_W  );
+	TEST( 1_W  == 1000_mW );
+	TEST( 1_W  == watts(1));
+	TEST( 1_mW == 0.001_W );
+	TEST( 1_uW == 0.001_mW);
 	// pressure (p) in...
 	TEST(1_MPa == 1000_kPa);
 	TEST(1_kPa == 1000_Pa);

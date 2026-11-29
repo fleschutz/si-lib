@@ -42,7 +42,9 @@ namespace si {
   UDL(_us,    1e-6, seconds);             // 1_us  (microsecond)
   UDL(_ns,    1e-9, seconds);             // 1_ns  (nanosecond)
   UDL(_ps,   1e-12, seconds);             // 1_ps  (picosecond)
+  UDL(_fs,   1e-15, seconds);             // 1_fs  (femtosecond)
   // mass in...
+  UDL(_Et,    1e21, kilograms);           // 1_Et (metric exaton)
   UDL(_Pt,    1e18, kilograms);           // 1_Pt (metric petaton)
   UDL(_Tt,    1e15, kilograms);           // 1_Tt (metric teraton)
   UDL(_Gt,    1e12, kilograms);           // 1_Gt (metric gigaton)
@@ -54,6 +56,7 @@ namespace si {
   UDL(_mg,    1e-6, kilograms);           // 1_mg (milligram)
   UDL(_ug,    1e-9, kilograms);           // 1_ug (microgram)
   UDL(_ng,   1e-12, kilograms);           // 1_ng (nanogram)
+  UDL(_pg,   1e-15, kilograms);           // 1_pg (picogram)
   // thermodynamic temperature in...
   UDL(_GK,     1e9, kelvins);             // 1_GK (gigakelvin)
   UDL(_MK,     1e6, kelvins);             // 1_MK (megakelvin)
@@ -135,6 +138,7 @@ namespace si {
   UDL(_m_per_s2, 1, m_per_s2);            // 1_m_per_s2  (m/s²)
   UDL(_mm_per_s2,1e-3, m_per_s2);         // 1_mm_per_s2 (mm/s²)
   // frequency in...
+  UDL(_EHz,   1e18, hertz);               // 1_EHz (exahertz)
   UDL(_PHz,   1e15, hertz);               // 1_PHz (petahertz)
   UDL(_THz,   1e12, hertz);               // 1_THz (terahertz)
   UDL(_GHz,    1e9, hertz);               // 1_GHz (gigahertz)
