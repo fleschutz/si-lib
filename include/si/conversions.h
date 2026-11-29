@@ -89,7 +89,7 @@ namespace si {
 		return std::string(buf);
 	}
 
-	/// @brief Converts a length (d) into a string using SI units, e.g. "1.2 m".
+	/// @brief Converts a length (d) into a string using SI/astronomical units, e.g. "1.2 m".
 	FUNC std::string to_string(length d, const char* fmtStr = to_string_format) {
 		if (d <= -1_Gpc || d >= 1_Gpc)     return _fmt(d / 1_Gpc, "Gpc", fmtStr); // gigaparsec
 		if (d <= -1_Mpc || d >= 1_Mpc)     return _fmt(d / 1_Mpc, "Mpc", fmtStr); // megaparsec

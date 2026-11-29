@@ -17,6 +17,7 @@ namespace si {
   // SYMBOL FACTOR  BASE UNIT             EXAMPLE (sorting: big to small quantity)
   // -----------------------------------------------------------------------------
   // length in...
+  UDL(_Em,    1e18, meters);              // 1_Em (exameter)
   UDL(_Pm,    1e15, meters);              // 1_Pm (petameter)
   UDL(_Tm,    1e12, meters);              // 1_Tm (terameter)
   UDL(_Gm,     1e9, meters);              // 1_Gm (gigameter)
@@ -29,6 +30,7 @@ namespace si {
   UDL(_um,    1e-6, meters);              // 1_um (micrometer)
   UDL(_nm,    1e-9, meters);              // 1_nm (nanometer)
   UDL(_pm,   1e-12, meters);              // 1_pm (picometer)
+  UDL(_fm,   1e-15, meters);              // 1_fm (femtometer)
   // time in...
   UDL(_w,  604'800, seconds);             // 1_w   (Earth week)
   UDL(_d,    86400, seconds);             // 1_d   (Earth day)

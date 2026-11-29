@@ -1,37 +1,22 @@
 /// @file      <si/tests.h>
 /// @brief     Contains 300+ unit tests
 /// @details   The unit tests are executed at compile-time and on each commit by GitHub actions.
-///            Categories are: some features, base units, derived units, astronomical units, Imperial units, digital data units, angles, ratios, various, functions and templates, SI prefixes.
+///            Categories are: base units, derived units, astronomical units, Imperial units, digital data units, angles, ratios, various, functions and templates, SI prefixes, and some feature.
 
 #pragma once
 #include <cassert>
 #include <si/literals.h>
 #include <si/prefixes.h>
-#define TEST(_condition)     static_assert(_condition)
-#define NEARLY_EQUAL(_a, _b) static_assert((_a) * 1.000000001 >= (_b) && (_a) <= (_b) * 1.000000001)
+#define TEST(_condition) static_assert(_condition)
+
+// check for nearly equal due to rounding errors in floating point:
+#define SAME(_a, _b) static_assert((_a) * 1.000000001 >= (_b) && (_a) <= (_b) * 1.000000001)
 
 namespace si {
 
-  inline void check_some_features() { // just show what's possible - the serious checks follow below
-	TEST( 3_m == meters(3) );
-	TEST( 3_m == 3 * 1_m );
-	TEST( 1_km + 1_m + 1_dm + 1_cm + 1_mm == 1001.111_m );
-	TEST( 1_km / 30_min == 2_km_per_h );
-	TEST( 1_m * 2_m == 2_m2 );
-	TEST( 1_m * 2_m * 3_m == 6_m3 );
-	TEST( (1_m * 2_m * 3_m) / 2_s == 3_m3_per_s );
-	TEST( 1000 / 1_s == 1_kHz );
-	TEST( 1_Mach == 330_m_per_s );
-	TEST( 1_Mach * 10_pct == 33_m_per_s );
-	TEST( (0_degC + 32_degF + 491.67_degR + 273.15_K) / 4 == 273.15_K );
-	TEST( 1_A * 1_h == 3600_C );
-	TEST( 1_Ah == 3600_C );
-	TEST( 8_bit == 1_byte );
-	TEST( 16_bit == 2_byte );
-  }
-
   inline void check_SI_base_units() {
 	// length in...
+	TEST( 1_Em == 1000_Pm );
 	TEST( 1_Pm == 1000_Tm );
 	TEST( 1_Tm == 1000_Gm );
 	TEST( 1_Gm == 1000_Mm );
@@ -42,8 +27,9 @@ namespace si {
 	TEST( 1_dm == 10_cm   );
 	TEST( 1_cm == 10_mm   );
 	TEST( 1_mm == 1000_um );
-	NEARLY_EQUAL(1_um, 1000_nm);
-	NEARLY_EQUAL(1_nm, 1000_pm);
+	SAME( 1_um,   1000_nm );
+	SAME( 1_nm,   1000_pm );
+	SAME( 1_pm,   1000_fm );
 	// time in...
 	TEST( 1_d   == 24_h );
 	TEST( 1_h   == 60_min );
@@ -247,7 +233,7 @@ namespace si {
 	TEST( 1_mi  == statute_miles(1) );
 	TEST( 1_mi_per_h == miles_per_h(1) );
 	TEST( 1_ft  == feet(1) );
-	NEARLY_EQUAL( 1_ft, 12_in );
+	SAME( 1_ft,    12_in );
 	TEST( 1_in  == inches(1) );
 	TEST( 1_lb  == 16_oz );
 	TEST( 1_degF== fahrenheit(1) );
@@ -307,29 +293,29 @@ namespace si {
 	TEST( 0_rad == 0_arcsec );
 	TEST( 0_rad == radians(0) );
 	TEST( 1_rad == 1000_mrad );
-	NEARLY_EQUAL( 180_deg, constant::pi );
-	NEARLY_EQUAL( 180_deg, 10800_arcmin );
-	NEARLY_EQUAL( 180_deg, 648000_arcsec );
+	SAME( 180_deg, constant::pi );
+	SAME( 180_deg, 10800_arcmin );
+	SAME( 180_deg, 648000_arcsec );
   }
 
   inline void check_ratios() {
 	TEST( 0.10 == 10_pct);
 	TEST( 0.10 == 1000_bp);
-	NEARLY_EQUAL(0.10, 100'000_ppm);
-	NEARLY_EQUAL(0.10, 100'000'000_ppb);
-	NEARLY_EQUAL(0.10, 100'000'000'000_ppt);
+	SAME( 0.10,   100'000_ppm);
+	SAME( 0.10,   100'000'000_ppb);
+	SAME( 0.10,   100'000'000'000_ppt);
   }
 
   inline void check_various_units() {
 	// pressure in...
-	TEST(1_bar  == 1000_mbar);
-	TEST(1_kbar == 1000_bar);
-	TEST(1_Mbar == 1000_kbar);
-	TEST(1_Gbar == 1000_Mbar);
+	TEST( 1_bar  == 1000_mbar );
+	TEST( 1_kbar == 1000_bar  );
+	TEST( 1_Mbar == 1000_kbar );
+	TEST( 1_Gbar == 1000_Mbar );
 	// temperature in...
-	NEARLY_EQUAL(0_degC, 273.15_K);
-	NEARLY_EQUAL(0_degC, 32.0_degF);
-	NEARLY_EQUAL(491.67_degR, 273.15_K);
+	SAME( 0_degC, 273.15_K );
+	SAME( 0_degC, 32.0_degF );
+	SAME( 491.67_degR, 273.15_K );
   }
 
   inline void check_functions_and_templates() {
@@ -370,31 +356,50 @@ namespace si {
   }
 
   inline void check_SI_prefixes() {
-	TEST(quetta == 1000 * ronna);
-	TEST(ronna  == 1000 * yotta);
-	TEST(yotta  == 1000 * zetta);
-	TEST(zetta  == 1000 * exa);
-	TEST(exa    == 1000 * peta);
-	TEST(peta   == 1000 * tera);
-	TEST(tera   == 1000 * giga);
-	TEST(giga   == 1000 * mega);
-	TEST(mega   == 1000 * kilo);
-	TEST(kilo   ==   10 * hecto);
-	TEST(hecto  ==   10 * deca);
-	TEST(deca   ==  100 * deci);
-	TEST(deci   ==   10 * centi);
-	TEST(centi  ==   10 * milli);
-	TEST(milli  == 1000 * micro);
-	NEARLY_EQUAL(micro, 1000 * nano);
-	NEARLY_EQUAL(nano,  1000 * pico);
-	NEARLY_EQUAL(pico,  1000 * femto);
-	NEARLY_EQUAL(femto, 1000 * atto);
-	NEARLY_EQUAL(atto,  1000 * zepto);
-	NEARLY_EQUAL(zepto, 1000 * yocto);
-	NEARLY_EQUAL(yocto, 1000 * ronto);
-	NEARLY_EQUAL(ronto, 1000 * quecto);
+	TEST( quetta== 1000 * ronna );
+	TEST( ronna == 1000 * yotta );
+	TEST( yotta == 1000 * zetta );
+	TEST( zetta == 1000 * exa   );
+	TEST( exa   == 1000 * peta  );
+	TEST( peta  == 1000 * tera  );
+	TEST( tera  == 1000 * giga  );
+	TEST( giga  == 1000 * mega  );
+	TEST( mega  == 1000 * kilo  );
+	TEST( kilo  ==   10 * hecto );
+	TEST( hecto ==   10 * deca  );
+	TEST( deca  ==  100 * deci  );
+	TEST( deci  ==   10 * centi );
+	TEST( centi ==   10 * milli );
+	TEST( milli == 1000 * micro );
+	SAME( micro,   1000 * nano  );
+	SAME( nano,    1000 * pico  );
+	SAME( pico,    1000 * femto );
+	SAME( femto,   1000 * atto  );
+	SAME( atto,    1000 * zepto );
+	SAME( zepto,   1000 * yocto );
+	SAME( yocto,   1000 * ronto );
+	SAME( ronto,   1000 * quecto);
   }
+
+  inline void check_some_features() {
+	TEST( 3_m == meters(3) );
+	TEST( 3_m == 3 * 1_m );
+	TEST( 1_km + 1_m + 1_dm + 1_cm + 1_mm == 1001.111_m );
+	TEST( 1_km / 30_min == 2_km_per_h );
+	TEST( 1_m * 2_m == 2_m2 );
+	TEST( 1_m * 2_m * 3_m == 6_m3 );
+	TEST( (1_m * 2_m * 3_m) / 2_s == 3_m3_per_s );
+	TEST( 1000 / 1_s == 1_kHz );
+	TEST( 1_Mach == 330_m_per_s );
+	TEST( 1_Mach * 10_pct == 33_m_per_s );
+	TEST( (0_degC + 32_degF + 491.67_degR + 273.15_K) / 4 == 273.15_K );
+	TEST( 1_A * 1_h == 3600_C );
+	TEST( 1_Ah == 3600_C );
+	TEST( 8_bit == 1_byte );
+	TEST( 16_bit == 2_byte );
+  }
+
 } // end of namespace
 
 #undef TEST
-#undef NEARLY_EQUAL
+#undef SAME
