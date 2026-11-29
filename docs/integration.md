@@ -1,5 +1,5 @@
-*si-lib* Integration in C++ Projects
-====================================
+3 Steps to Integrate *si-lib*
+==============================
 
 **STEP 1:** Choose and follow one of four integration options:
 
