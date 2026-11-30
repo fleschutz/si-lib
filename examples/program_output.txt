@@ -23,7 +23,7 @@
 11. The ballistic max height/range/flight time of a bullet fired 45° on Moon's surface is... 154.1 km, 616.5 km, 14.5 min
 12. The sum of the masses of all moons in the solar system is... 108103.9 Pt or 1.5 Moon masses
 13. The event horizon of our galaxy's black hole (Sagittarius A*) is... 12683881.7 km or 42.3 light-seconds (Schwarzschild radius)
-
+14. Calculate the Earth's orbital period around the Sun... 31557631 seconds
     === VARIOUS EXAMPLES ===
  1. The potential energy per kilogram is: 89.9 PJ
  2. How long is the hypotenuse in a 3m x 4m right triangle? 5.0 m

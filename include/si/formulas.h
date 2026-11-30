@@ -368,6 +368,12 @@ namespace si {
 		return (2.0 * constant::G * M) / square(constant::c);
 	}
 
+	/// @brief Calculates the orbital period from masses (M) and circular radius (r).
+	FUNC si::time Keplers_third_law_formula(mass M, length r)
+	{
+		return root<2>((4.0 * square(constant::pi) * cube(r) / (constant::G * M));
+	}
+
 	// Various Formulas
 	// ----------------
 

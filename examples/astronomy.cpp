@@ -106,5 +106,10 @@ void astronomy_examples() {
     cout << "13. The event horizon of our galaxy's black hole (Sagittarius A*) is... ";
     auto Sagittarius_A_mass = 8.54e36_kg;
     auto radius             = Schwarzschild_radius_formula(Sagittarius_A_mass);
-    cout << radius << " or " << to_equiv(radius) << " (Schwarzschild radius)" << endl << endl;
+    cout << radius << " or " << to_equiv(radius) << " (Schwarzschild radius)" << endl;
+
+
+    cout << "14. Calculate the exact Earth's orbital period around the Sun... ";
+    auto orbital_period = Keplers_third_law_formula(Sun.mass + Earth.mass, Earth.mean_distance_to_Sun);
+    cout << (unsigned long)(orbital_period / 1_s) << " seconds" << endl << endl;
 }
