@@ -1,4 +1,4 @@
-oh📐si-lib - The Physical Units Library For C++
+📐si-lib - The Physical Units Library For C++
 =============================================
 [![CMake on multiple platforms](https://github.com/fleschutz/si-lib/actions/workflows/cmake-multi-platform.yml/badge.svg)](https://github.com/fleschutz/si-lib/actions/workflows/cmake-multi-platform.yml)
 
