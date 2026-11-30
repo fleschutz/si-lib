@@ -4,11 +4,11 @@ void cheat_sheet() {   using namespace si;
 
     // Assignments
     // -----------
-    length a = 1_m;                // user-defined literal (UDL)
-    auto   b = 1_m;                // with convenient auto
-    length c = meters(1);          // construct from number
-    length d = 5.0 * 1_m;          // multiply with a quantity
-    length e = to_length("42m");   // string to length conversion
+    length a = 3_m;                // using a user-defined literal
+    auto   b = 3_m;                // with convenient auto
+    length c = meters(3);          // construct from number
+    length d = 3 * 1_m;            // multiply with a quantity
+    length e = to_length("3m");    // string to length conversion
     // length bad = 1_kg;          // ERROR: incompatible dimensions
 
     // Calculations
