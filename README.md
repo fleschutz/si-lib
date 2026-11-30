@@ -45,7 +45,7 @@ int main() {   using namespace si;
 
 💡 Q & A
 ---------
-**Why *si-lib*?** Programming with quantities *(=a number and a unit)* is more safe, more readable, better visualized in debugging, and more intuitive.
+**Why *si-lib*?** Programming with quantities *(=a number AND a unit)* is more safe, more readable, more intuitive, and better visualized in debugging.
 
 **What are *si-lib's* use-cases?** Applied math in simulations, simulators, scientific calculations, games, etc.
 
