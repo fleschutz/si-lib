@@ -28,7 +28,7 @@ void cheat_sheet() {   using namespace si;
 
     // Comparisons
     // -----------
-    bool good = (1_m > 2_ft);      // correct 
+    bool good = (1_m > 1_ft);      // correct 
     // bool bad = (1_m > 1_kg);    // ERROR: incompatible dimensions
 
     // Loops
