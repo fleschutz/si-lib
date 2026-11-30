@@ -89,6 +89,12 @@ namespace si {
 		return constant::pi * r * r;
 	}
 
+	/// @brief Calculates the arc length of a circle from radius (r) and central angle (a).
+	FUNC length arc_length_formula(length r, angle a)
+	{
+		return r * a;
+	}
+
 	/// @brief Calculates the perimeter of an ellipse from half the long axis (a) and half the short axis (b) (Ramanujan approximation).
 	FUNC length perimeter_of_ellipse_formula(length a, length b)
 	{
@@ -371,7 +377,7 @@ namespace si {
 	/// @brief Calculates the orbital period from masses (M) and circular radius (r).
 	FUNC si::time Keplers_third_law_formula(mass M, length r)
 	{
-		return root<2>((4.0 * square(constant::pi) * cube(r) / (constant::G * M));
+		return root<2>((4.0 * square(constant::pi) * cube(r)) / (constant::G * M));
 	}
 
 	// Various Formulas
