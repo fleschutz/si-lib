@@ -4,8 +4,8 @@ void cheat_sheet() {   using namespace si;
 
     // Assignments
     // -----------
-    length a = 3_m;                // using a user-defined literal
-    auto   b = 3_m;                // with convenient auto
+    length a = 3_m;                // user-defined literal
+    auto   b = 3_m;                // with auto
     length c = meters(3);          // construct from number
     length d = 3 * 1_m;            // multiply with a quantity
     length e = to_length("3m");    // string to length conversion
