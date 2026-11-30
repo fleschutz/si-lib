@@ -31,6 +31,10 @@ void cheat_sheet() {   using namespace si;
     bool good = (1_m > 2_ft);      // correct 
     // bool bad = (1_m > 1_kg);    // ERROR: incompatible dimensions
 
+    // Loops
+    // -----
+    for (auto t = 0_s; t < 5_min; t += 1_s) { } // 0 to 5min in 1s steps
+
     // Angles
     // ------
     angle a1 = 180_deg;            // 180°
@@ -49,16 +53,7 @@ void cheat_sheet() {   using namespace si;
     dimensionless r4 = 100'000_ppm;// or as parts per million
     dimensionless r5 = 100'000'000_ppb; // or as parts per billion
     dimensionless r6 = 100'000'000'000_ppt; // or as parts per trillion
-
-    // Loops
-    // -----
-    for (auto t = 0_s; t < 5_min; t += 1_s) { } // 0 to 5min in 1s steps
-
-    // Own Units
-    // ---------
-    auto smoot = unit<length, 17018, 10000>(); // Oliver R Smoot's height (https://en.wikipedia.org/wiki/Smoot)
-    auto Harvard_bridge_length = smoot(364.4);
-
+  
     // Exports
     // -------
     length len = 42_m;
@@ -68,4 +63,9 @@ void cheat_sheet() {   using namespace si;
     auto e4 = to_equiv(len);       // convert to a string using equivalent units (="45.93yd")
     auto e5 = to_scientific(len);  // convert to scientific notation using SI units (="4.20×10^1 m)
     auto e6 = to_pct(len, 420_m);  // convert to percentage string (="10%")
+
+    // Own Units
+    // ---------
+    auto smoot = unit<length, 17018, 10000>(); // Oliver R Smoot's height (https://en.wikipedia.org/wiki/Smoot)
+    auto Harvard_bridge_length = smoot(364.4);
 }
