@@ -2,7 +2,7 @@
 ================================================
 [![CMake on multiple platforms](https://github.com/fleschutz/si-lib/actions/workflows/cmake-multi-platform.yml/badge.svg)](https://github.com/fleschutz/si-lib/actions/workflows/cmake-multi-platform.yml)
 
-Include *si-lib* to apply physics and math in C++ correct, precise, and convenient. **Features are:** 
+Apply physics and math in C++ correct, precise, and convenient. **Features of *si-lib* are:** 
 
 - **Type-safety** for datatypes, constants, literals, and calculations (e.g. mass + length = error).
 - **Test-safety** based on 300+ unit tests, executed at compile-time and on each commit.
