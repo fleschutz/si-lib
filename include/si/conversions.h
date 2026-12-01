@@ -438,9 +438,9 @@ namespace si {
 	FUNC auto to_scientific(substance n, const char* f=to_scientific_format) {return _exp(moles(n),"mol",f);}
 	FUNC auto to_scientific(luminous_intensity n, const char* f=to_scientific_format) {return _exp(candelas(n),"cd",f);}
 
-	FUNC auto to_scientific(area n, const char* f=to_scientific_format) { return _exp(seconds(n),"m²",f);}
-	FUNC auto to_scientific(volume n, const char* f=to_scientific_format) { return _exp(seconds(n),"m³",f);}
-	FUNC auto to_scientific(velocity n, const char* f=to_scientific_format) { return _exp(seconds(n),"m/s",f);}
+	FUNC auto to_scientific(area n, const char* f=to_scientific_format) { return _exp(meters2(n),"m²",f);}
+	FUNC auto to_scientific(volume n, const char* f=to_scientific_format) { return _exp(meters3(n),"m³",f);}
+	FUNC auto to_scientific(velocity n, const char* f=to_scientific_format) { return _exp(m_per_s(n),"m/s",f);}
 
 	// Template to_pct()
 	// -----------------
