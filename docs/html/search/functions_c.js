@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['mach_5fnumber_5fformula_0',['Mach_number_formula',['../namespacesi.html#a47e30042f7ed27df0b77c35e446f875d',1,'si']]],
+  ['mach_5fto_5ftas_5fformula_0',['Mach_to_TAS_formula',['../namespacesi.html#a7b2315ddfefd556d8e84e2706d1c4639',1,'si']]],
   ['mass_5fformula_1',['mass_formula',['../namespacesi.html#a638a8f773369b0bd6b5ffbb2bfae390b',1,'si']]],
   ['max_2',['max',['../namespacesi_1_1internal.html#a556316a38a35041e2de141eb2f557c6c',1,'si::internal::max(T lhs, U rhs)'],['../namespacesi_1_1internal.html#aca5dfc04c92e360b4b81f91fafaeb384',1,'si::internal::max(const vec2&lt; T &gt; &amp;lhs, const vec2&lt; U &gt; &amp;rhs)'],['../namespacesi_1_1internal.html#aff517f4bd7d563bc80805eb8f3d9f036',1,'si::internal::max(const vec3&lt; T &gt; &amp;lhs, const vec3&lt; U &gt; &amp;rhs)']]],
   ['max_5fof_5farray_3',['max_of_array',['../namespacesi.html#a9fc701196cd435a36a4de48b4e24fe9f',1,'si']]],

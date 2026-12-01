@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>API Reference: 📐si-lib - The Physical Units Library For C++</title>
+<title>API Reference: 📐si-lib - Physical Quantities and Units in C++</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -89,18 +89,18 @@ $(function(){initNavTree('index.html','',''); });
 </div>
 
 <div><div class="header">
-  <div class="headertitle"><div class="title">📐si-lib - The Physical Units Library For C++ </div></div>
+  <div class="headertitle"><div class="title">📐si-lib - Physical Quantities and Units in C++ </div></div>
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md__2Repos_2si-lib_2README"></a></p>
 <p><a href="https://github.com/fleschutz/si-lib/actions/workflows/cmake-multi-platform.yml"><img src="https://github.com/fleschutz/si-lib/actions/workflows/cmake-multi-platform.yml/badge.svg" alt="CMake on multiple platforms" style="pointer-events: none;" class="inline"/></a></p>
-<p>Include <em>si-lib</em> to apply math in C++ correct, precise, and convenient. <b>Features are:</b></p>
+<p>Apply physics and math in C++ correct, precise, and convenient. <b>Features of <em>si-lib</em> are:</b></p>
 <ul>
-<li><b>Type-safety</b> for datatypes, constants, formulas, literals, etc. (e.g. mass + length = error).</li>
-<li><b>Test-safety</b> by 300+ unit tests (executed at compile-time and on each commit).</li>
+<li><b>Type-safety</b> for datatypes, constants, literals, and calculations (e.g. mass + length = error).</li>
+<li><b>Test-safety</b> based on 300+ unit tests, executed at compile-time and on each commit.</li>
 <li><b>Top precision</b>: 64-bit floating point, CODATA 2022 constants, and calculations on SI base values only.</li>
-<li><b>Full speed:</b> no runtime overhead and implicit compile-time conversions.</li>
-<li><b>Support</b> for units in SI, Imperial, US, digital, astronomical, historical, or user-defined.</li>
+<li><b>Full speed:</b> no runtime overhead and conversions at compile-time.</li>
+<li><b>Support</b> for units in SI, Imperial, US, digital, astronomical, historical, and user-defined.</li>
 <li><b>Excellent</b> readability and with bundled literals, constants, formulas, and datasets (optional).</li>
 <li><b>Modern C++ 17:</b> header-only, light-weight (143KB), own namespace, no external dependencies.</li>
 <li><b>Cross-platform</b> support for Linux (clang/gcc, x86/arm) and Windows (VS2017-VS2026).</li>
@@ -116,7 +116,7 @@ $(function(){initNavTree('index.html','',''); });
 <div class="line">}</div>
 <div class="ttc" id="acore_8h_html"><div class="ttname"><a href="core_8h.html">core.h</a></div><div class="ttdoc">Includes the 6 core header files (for convenience).</div></div>
 <div class="ttc" id="anamespacesi_html"><div class="ttname"><a href="namespacesi.html">si</a></div><div class="ttdef"><b>Definition</b> constants.h:9</div></div>
-<div class="ttc" id="anamespacesi_html_a2e6e36e0042def7dc4611c246dfd34a5"><div class="ttname"><a href="namespacesi.html#a2e6e36e0042def7dc4611c246dfd34a5">si::square</a></div><div class="ttdeci">constexpr auto square(T x)</div><div class="ttdoc">Raise any number &lt;x&gt; to power of 2 (x² or x*x).</div><div class="ttdef"><b>Definition</b> units.h:162</div></div>
+<div class="ttc" id="anamespacesi_html_a2e6e36e0042def7dc4611c246dfd34a5"><div class="ttname"><a href="namespacesi.html#a2e6e36e0042def7dc4611c246dfd34a5">si::square</a></div><div class="ttdeci">constexpr auto square(T x)</div><div class="ttdoc">Raise any number &lt;x&gt; to power of 2 (x² or x*x).</div><div class="ttdef"><b>Definition</b> units.h:161</div></div>
 </div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="autotoc_md1"></a>
 🧱 Building Blocks</h1>
 <table class="markdownTable">
@@ -147,14 +147,14 @@ $(function(){initNavTree('index.html','',''); });
 </table>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md2"></a>
 💡 Q &amp; A</h1>
-<p><b>Why <em>si-lib</em>?</b> Programming with quantities <em>(=a number and a unit)</em> is more safe, more readable, better visualized in debugging, and more intuitive.</p>
-<p><b>What are <em>si-lib's</em> use-cases?</b> Applied math in simulations, simulators, scientific calculations, games, etc.</p>
+<p><b>Why <em>si-lib</em>?</b> Programming with quantities <em>(=a number AND a unit)</em> is more safe, more readable, more intuitive, and better visualized in debugging.</p>
+<p><b>What are use cases?</b> Applied physics and math in simulations, simulators, scientific calculations, games, etc.</p>
 <p><b>Is it thread-safe?</b> Yes, the datatypes are trivially-copyable value types without shared state. The library's errors are at compile-time only and no exceptions are thrown.</p>
-<p><b>How to use <em>si-lib</em> in my project?</b> Just follow the integration manual.</p>
+<p><b>How to use <em>si-lib</em>?</b> Just follow the integration steps.</p>
 <p><b>What's SI?</b> It's the <a href="https://en.wikipedia.org/wiki/International_System_of_Units">International System of Units</a> which is made up of 7 base units that define the 22 derived units.</p>
 <p><b>What's CODATA?</b> It's the <a href="https://codata.org/">Committee On Data</a> of the International Science Council (ISC). It publishes fundamental physical constants on a four-year cycle - latest update was CODATA 2022.</p>
 <p><b>What's IAU?</b> It's the <a href="https://www.iau.org/">International Astronomical Union</a>, which defines the astronomical units.</p>
-<p><b>What are numbers like 1.2e23?</b> It's the scientific notation in C/C++ for 1.2 x 10²³, the letter 'e' or 'E' represents the 'times 10 to the power of' part.</p>
+<p><b>What are numbers like 1.2e3?</b> It's the scientific notation in C/C++ for 1.2 x 10³, the letter 'e' or 'E' represents the 'times 10 to the power of' part.</p>
 <p><b>Where are the list of references?</b> References are always listed at the end of each source code file.</p>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md3"></a>
 🤝 Contributing</h1>

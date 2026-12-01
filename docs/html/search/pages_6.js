@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['physical_20units_20library_20for_20c_0',['📐si-lib - The Physical Units Library For C++',['../index.html',1,'']]]
+  ['physical_20quantities_20and_20units_20in_20c_0',['📐si-lib - Physical Quantities and Units in C++',['../index.html',1,'']]]
 ];

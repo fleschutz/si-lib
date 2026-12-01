@@ -1,6 +1,5 @@
 var searchData=
 [
-  ['lib_20the_20physical_20units_20library_20for_20c_0',['📐si-lib - The Physical Units Library For C++',['../index.html',1,'']]],
-  ['library_20for_20c_1',['📐si-lib - The Physical Units Library For C++',['../index.html',1,'']]],
-  ['license_20copyright_2',['📜 License &amp;amp; Copyright',['../index.html#autotoc_md4',1,'']]]
+  ['lib_20physical_20quantities_20and_20units_20in_20c_0',['📐si-lib - Physical Quantities and Units in C++',['../index.html',1,'']]],
+  ['license_20copyright_1',['📜 License &amp;amp; Copyright',['../index.html#autotoc_md4',1,'']]]
 ];

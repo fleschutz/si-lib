@@ -10,9 +10,8 @@ var searchData=
   ['final_5fvelocity_5fformula_7',['final_velocity_formula',['../namespacesi.html#a2a0d498ef8b60bbae655c543d43cab2a',1,'si']]],
   ['flattening_5ffactor_5fformula_8',['flattening_factor_formula',['../namespacesi.html#aebdb282110f8ffcc73a572dee9531bc3',1,'si']]],
   ['fluid_5fpressure_5fformula_9',['fluid_pressure_formula',['../namespacesi.html#a05bb8e58c147ceb8efd5663d41d4dc21',1,'si']]],
-  ['for_20c_10',['📐si-lib - The Physical Units Library For C++',['../index.html',1,'']]],
-  ['formulas_2eh_11',['formulas.h',['../formulas_8h.html',1,'']]],
-  ['free_5ffall_5ftime_5fformula_12',['free_fall_time_formula',['../namespacesi.html#a7f4404b9f54dec0927425ae4f4b2b112',1,'si']]],
-  ['frequency_5fof_5fchromatic_5fnote_5fformula_13',['frequency_of_chromatic_note_formula',['../namespacesi.html#a76b0280fcf08a5ebd6723ce1b3149cbb',1,'si']]],
-  ['func_14',['FUNC',['../conversions_8h.html#a587e21dda1f72be700a6206023ad681b',1,'FUNC:&#160;conversions.h'],['../formulas_8h.html#a587e21dda1f72be700a6206023ad681b',1,'FUNC:&#160;formulas.h']]]
+  ['formulas_2eh_10',['formulas.h',['../formulas_8h.html',1,'']]],
+  ['free_5ffall_5ftime_5fformula_11',['free_fall_time_formula',['../namespacesi.html#a7f4404b9f54dec0927425ae4f4b2b112',1,'si']]],
+  ['frequency_5fof_5fchromatic_5fnote_5fformula_12',['frequency_of_chromatic_note_formula',['../namespacesi.html#a76b0280fcf08a5ebd6723ce1b3149cbb',1,'si']]],
+  ['func_13',['FUNC',['../conversions_8h.html#a587e21dda1f72be700a6206023ad681b',1,'FUNC:&#160;conversions.h'],['../formulas_8h.html#a587e21dda1f72be700a6206023ad681b',1,'FUNC:&#160;formulas.h']]]
 ];

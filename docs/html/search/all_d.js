@@ -9,7 +9,7 @@ var searchData=
   ['m_5fper_5fh_6',['m_per_h',['../namespacesi.html#aa221497e34123fdf565bd30ebaeafe9f',1,'si']]],
   ['m_5fper_5fs_7',['m_per_s',['../namespacesi.html#aac5a54136e2feb6423ffb1b4ec184655',1,'si']]],
   ['m_5fper_5fs2_8',['m_per_s2',['../namespacesi.html#a7073359878fd7a192b4092b87f85b677',1,'si']]],
-  ['mach_5fnumber_5fformula_9',['Mach_number_formula',['../namespacesi.html#a47e30042f7ed27df0b77c35e446f875d',1,'si']]],
+  ['mach_5fto_5ftas_5fformula_9',['Mach_to_TAS_formula',['../namespacesi.html#a7b2315ddfefd556d8e84e2706d1c4639',1,'si']]],
   ['mass_10',['mass',['../structsi_1_1detail_1_1dimension.html#a2774806b1775e97e787152a2b863a8f2',1,'si::detail::dimension']]],
   ['mass_5fformula_11',['mass_formula',['../namespacesi.html#a638a8f773369b0bd6b5ffbb2bfae390b',1,'si']]],
   ['max_12',['max',['../namespacesi_1_1internal.html#a556316a38a35041e2de141eb2f557c6c',1,'si::internal::max(T lhs, U rhs)'],['../namespacesi_1_1internal.html#aca5dfc04c92e360b4b81f91fafaeb384',1,'si::internal::max(const vec2&lt; T &gt; &amp;lhs, const vec2&lt; U &gt; &amp;rhs)'],['../namespacesi_1_1internal.html#aff517f4bd7d563bc80805eb8f3d9f036',1,'si::internal::max(const vec3&lt; T &gt; &amp;lhs, const vec3&lt; U &gt; &amp;rhs)']]],

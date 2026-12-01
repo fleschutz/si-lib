@@ -8,8 +8,8 @@ var indexSectionsWithContent =
   5: "abcdefghijklmnopqrstvwxyz",
   6: "adeprstuv",
   7: "v",
-  8: "fnstu",
-  9: "abceflpqtu💡📐📜🔎🤝🧱"
+  8: "fstu",
+  9: "abceilpqu💡📐📜🔎🤝🧱"
 };
 
 var indexSectionNames =

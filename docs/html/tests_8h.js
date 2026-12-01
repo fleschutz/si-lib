@@ -1,6 +1,6 @@
 var tests_8h =
 [
-    [ "NEARLY_EQUAL", "tests_8h.html#a4fe08253a111272584349e079ea5902c", null ],
+    [ "SAME", "tests_8h.html#acf1f6b366c7c08ab7a4b00067dc67cc6", null ],
     [ "TEST", "tests_8h.html#a5e98925c480bc9cecf9971b6a6ca1d86", null ],
     [ "si::check_angles", "namespacesi.html#a82cbdc63cd38533951f614eb033e92e6", null ],
     [ "si::check_astronomical_units", "namespacesi.html#a6617e5d4787d49d5ba3904f1fc2bbd2c", null ],

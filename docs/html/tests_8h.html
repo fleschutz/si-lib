@@ -108,11 +108,10 @@ Namespaces</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
 Macros</h2></td></tr>
 <tr class="memitem:a5e98925c480bc9cecf9971b6a6ca1d86" id="r_a5e98925c480bc9cecf9971b6a6ca1d86"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5e98925c480bc9cecf9971b6a6ca1d86">TEST</a>(_condition)</td></tr>
-<tr class="memitem:a4fe08253a111272584349e079ea5902c" id="r_a4fe08253a111272584349e079ea5902c"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4fe08253a111272584349e079ea5902c">NEARLY_EQUAL</a>(_a,  _b)</td></tr>
+<tr class="memitem:acf1f6b366c7c08ab7a4b00067dc67cc6" id="r_acf1f6b366c7c08ab7a4b00067dc67cc6"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acf1f6b366c7c08ab7a4b00067dc67cc6">SAME</a>(_a,  _b)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:ac3c4c5f8e73b47938f1dae6bd9f9d3bb" id="r_ac3c4c5f8e73b47938f1dae6bd9f9d3bb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#ac3c4c5f8e73b47938f1dae6bd9f9d3bb">si::check_some_features</a> ()</td></tr>
 <tr class="memitem:a1d25a435174c4e4a8ec923c3cd144de1" id="r_a1d25a435174c4e4a8ec923c3cd144de1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a1d25a435174c4e4a8ec923c3cd144de1">si::check_SI_base_units</a> ()</td></tr>
 <tr class="memitem:afc5f81f433777fd35e188125c63d643d" id="r_afc5f81f433777fd35e188125c63d643d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#afc5f81f433777fd35e188125c63d643d">si::check_SI_derived_units</a> ()</td></tr>
 <tr class="memitem:a6617e5d4787d49d5ba3904f1fc2bbd2c" id="r_a6617e5d4787d49d5ba3904f1fc2bbd2c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a6617e5d4787d49d5ba3904f1fc2bbd2c">si::check_astronomical_units</a> ()</td></tr>
@@ -123,20 +122,21 @@ Functions</h2></td></tr>
 <tr class="memitem:aa8762e9d8197afc9765df2ed68494288" id="r_aa8762e9d8197afc9765df2ed68494288"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#aa8762e9d8197afc9765df2ed68494288">si::check_various_units</a> ()</td></tr>
 <tr class="memitem:ac6b790c0cf240a04f0ebb8a536677a08" id="r_ac6b790c0cf240a04f0ebb8a536677a08"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#ac6b790c0cf240a04f0ebb8a536677a08">si::check_functions_and_templates</a> ()</td></tr>
 <tr class="memitem:af43bb805b8291e492138aa64aa8112b5" id="r_af43bb805b8291e492138aa64aa8112b5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#af43bb805b8291e492138aa64aa8112b5">si::check_SI_prefixes</a> ()</td></tr>
+<tr class="memitem:ac3c4c5f8e73b47938f1dae6bd9f9d3bb" id="r_ac3c4c5f8e73b47938f1dae6bd9f9d3bb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#ac3c4c5f8e73b47938f1dae6bd9f9d3bb">si::check_some_features</a> ()</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Contains 300+ unit tests. </p>
 <p>&gt;</p>
-<p>The unit tests are executed at compile-time and on each commit by GitHub actions. Categories are: some features, base units, derived units, astronomical units, Imperial units, digital data units, angles, ratios, various, functions and templates, SI prefixes. </p>
+<p>The unit tests are executed at compile-time and on each commit by GitHub actions. Categories are: base units, derived units, astronomical units, Imperial units, digital data units, angles, ratios, various, functions and templates, SI prefixes, and some feature. </p>
 </div><a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Macro Definition Documentation</h2>
-<a id="a4fe08253a111272584349e079ea5902c" name="a4fe08253a111272584349e079ea5902c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4fe08253a111272584349e079ea5902c">&#9670;&#160;</a></span>NEARLY_EQUAL</h2>
+<a id="acf1f6b366c7c08ab7a4b00067dc67cc6" name="acf1f6b366c7c08ab7a4b00067dc67cc6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acf1f6b366c7c08ab7a4b00067dc67cc6">&#9670;&#160;</a></span>SAME</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define NEARLY_EQUAL</td>
+          <td class="memname">#define SAME</td>
           <td>(</td>
           <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>_a</em></span>, </td>
         </tr>

@@ -31,7 +31,6 @@ var units_8h =
     [ "si::candelas", "namespacesi.html#ab9c40fe5359daa52b822a38e2cfa6586", null ],
     [ "si::celsius", "namespacesi.html#a01aab11d4cbdbce286c609c0e9ac239a", null ],
     [ "si::centimeters", "namespacesi.html#ad92f7122ba4183a03d1c6dfe54ef040e", null ],
-    [ "si::centimeters2", "namespacesi.html#af54602d1c366d77306e6a687cbf6f710", null ],
     [ "si::coulombs", "namespacesi.html#a97c7baf4105431af8347f64c596d71ca", null ],
     [ "si::coulombs_per_mol", "namespacesi.html#a230d44fd69bbbeaec5caf438a4c9b52f", null ],
     [ "si::fahrenheit", "namespacesi.html#acba146258eaf0389936372020c841a2b", null ],

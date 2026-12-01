@@ -9,7 +9,7 @@ var searchData=
   ['perimeter_5fof_5frectangle_5fformula_6',['perimeter_of_rectangle_formula',['../namespacesi.html#aadee0318afc515d159caa1075aae7e8a',1,'si']]],
   ['perimeter_5fof_5fsquare_5fformula_7',['perimeter_of_square_formula',['../namespacesi.html#aefeafa1708080eaf70ba51fc0a6f3ce1',1,'si']]],
   ['peta_8',['peta',['../namespacesi.html#a9dac07de4da31c523736e2fab47ee0a9',1,'si']]],
-  ['physical_20units_20library_20for_20c_9',['📐si-lib - The Physical Units Library For C++',['../index.html',1,'']]],
+  ['physical_20quantities_20and_20units_20in_20c_9',['📐si-lib - Physical Quantities and Units in C++',['../index.html',1,'']]],
   ['pico_10',['pico',['../namespacesi.html#a786694dc0ba55a34f3a7ad3207027137',1,'si']]],
   ['pounds_11',['pounds',['../namespacesi.html#a8b2a0d9840db56a9d0e4e5d567a23432',1,'si']]],
   ['pow_12',['pow',['../namespacesi_1_1detail.html#a751440da73a15d519ad2554d901f289b',1,'si::detail::pow()'],['../namespacesi.html#a751440da73a15d519ad2554d901f289b',1,'si::pow()']]],
