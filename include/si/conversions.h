@@ -12,8 +12,8 @@
 
 namespace si {
 
-	// Formatting of to_*() Functions (Configurable)
-	// ---------------------------------------------
+	// Default Formatting (Configurable)
+	// ---------------------------------
 	inline auto to_string_format     = "%.2Lf %s";       // notation in SI units, e.g. "1.23 m"
 	inline auto to_equiv_format      = "%.2Lf %s";       // equivalent units, e.g. "1.23 ft"
 	inline auto to_scientific_format = "%.6Lf×10^%d %s"; // scientific notation, e.g. "1.234567×10^8 m" 
@@ -79,8 +79,8 @@ namespace si {
 		return kilograms(std::nan("2")); // unknown unit
 	}
 
-	// to_string() Functions
-	// ---------------------
+	// Function to_string()
+	// --------------------
 
 	/// @brief Internal function to format a number and a unit into a string by using a format string.
 	FUNC std::string _fmt(long double number, const char* unit, const char* formatString) {
@@ -352,8 +352,8 @@ namespace si {
 		return _fmt(a / 1_deg, "°", fmtStr);
 	}
 
-	// to_equiv() Functions
-	// --------------------
+	// Function to_equiv()
+	// -------------------
 
 	/// @brief Returns a length equivalent as string, e.g. in Imperial units.
 	FUNC std::string to_equiv(length d, const char* fmtStr = to_equiv_format) {
@@ -418,8 +418,8 @@ namespace si {
 		return _fmt(n / 1_bit, "bit", fmtStr);
 	}
 
-	// to_scientific() Functions
-	// -------------------------
+	// Function to_scientific()
+	// ------------------------
 	FUNC std::string _exp(long double number, const char* unit, const char* formatString) {
 		int eToThe = 0;
 		for( ; number > 9.; ++eToThe)
@@ -438,20 +438,25 @@ namespace si {
 	FUNC auto to_scientific(substance n, const char* f=to_scientific_format) {return _exp(moles(n),"mol",f);}
 	FUNC auto to_scientific(luminous_intensity n, const char* f=to_scientific_format) {return _exp(candelas(n),"cd",f);}
 
-	// to_pct() Template
+	FUNC auto to_scientific(area n, const char* f=to_scientific_format) { return _exp(seconds(n),"m²",f);}
+	FUNC auto to_scientific(volume n, const char* f=to_scientific_format) { return _exp(seconds(n),"m³",f);}
+	FUNC auto to_scientific(velocity n, const char* f=to_scientific_format) { return _exp(seconds(n),"m/s",f);}
+
+	// Template to_pct()
 	// -----------------
 	template <typename T>
 	FUNC std::string to_pct(T part, T total, const char* formatString = to_pct_format) {
 		return _fmt((part / total) * 100.0, "%", formatString);
 	}
 
-	// The << Operator
-	// ---------------
+	// Operator <<
+	// -----------
 	inline std::ostream& operator<<(std::ostream& o, length n) { return o << to_string(n); }
 	inline std::ostream& operator<<(std::ostream& o, time n) { return o << to_string(n); }
 	inline std::ostream& operator<<(std::ostream& o, mass n) { return o << to_string(n); }
 	inline std::ostream& operator<<(std::ostream& o, temperature n) { return o << to_string(n); }
 	inline std::ostream& operator<<(std::ostream& o, current n) { return o << to_string(n); }
+
 	inline std::ostream& operator<<(std::ostream& o, area n) { return o << to_string(n); }
 	inline std::ostream& operator<<(std::ostream& o, per_area n) { return o << to_string(n); }
 	inline std::ostream& operator<<(std::ostream& o, volume n) { return o << to_string(n); }
