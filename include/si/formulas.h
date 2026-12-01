@@ -92,7 +92,7 @@ namespace si {
 	/// @brief Calculates the arc length of a circle from radius (r) and central angle (a).
 	FUNC length arc_length_formula(length r, angle a)
 	{
-		return r * a;
+		return a * r; // full formula is: (a / 360°) * 2 * PI * r
 	}
 
 	/// @brief Calculates the perimeter of an ellipse from half the long axis (a) and half the short axis (b) (Ramanujan approximation).
