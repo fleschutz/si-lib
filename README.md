@@ -4,7 +4,7 @@
 
 Include *si-lib* to apply physics and math in C++ correct, precise, and convenient. **Features are:** 
 
-- **Type-safety** for datatypes, constants, formulas, literals, etc. (e.g. mass + length = error).
+- **Type-safety** for datatypes, constants, literals, and calculations (e.g. mass + length = error).
 - **Test-safety** based on 300+ unit tests, executed at compile-time and on each commit.
 - **Top precision**: 64-bit floating point, CODATA 2022 constants, and calculations on SI base values only.
 - **Full speed:** no runtime overhead and conversions at compile-time.
