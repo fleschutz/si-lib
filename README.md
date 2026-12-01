@@ -47,7 +47,7 @@ int main() {   using namespace si;
 ---------
 **Why *si-lib*?** Programming with quantities *(=a number AND a unit)* is more safe, more readable, more intuitive, and better visualized in debugging.
 
-**What are *si-lib's* use-cases?** Applied math in simulations, simulators, scientific calculations, games, etc.
+**What are use cases?** Applied physics and math in simulations, simulators, scientific calculations, games, etc.
 
 **Is it thread-safe?** Yes, the datatypes are trivially-copyable value types without shared state. The library's errors are at compile-time only and no exceptions are thrown.
 
