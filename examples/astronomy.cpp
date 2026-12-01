@@ -109,7 +109,7 @@ void astronomy_examples() {
     cout << radius << " or " << to_equiv(radius) << " (Schwarzschild radius)" << endl;
 
 
-    cout << "14. Calculate the exact Earth's orbital period around the Sun... ";
+    cout << "14. The exact Earth's orbital period around the Sun is... ";
     auto orbital_period = Keplers_third_law_formula(Sun.mass + Earth.mass, Earth.mean_distance_to_Sun);
     cout << (unsigned long)(orbital_period / 1_s) << " seconds" << endl << endl;
 }
