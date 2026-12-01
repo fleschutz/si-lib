@@ -14,9 +14,9 @@ namespace si {
 
 	// Formatting of to_*() Functions (Configurable)
 	// ---------------------------------------------
-	inline auto to_string_format     = "%.2Lf %s";       // SI standard formatting, e.g. "1.23 m"
-	inline auto to_equiv_format      = "%.2Lf %s";       // SI standard formatting, e.g. "1.23 ft"
-	inline auto to_scientific_format = "%.2Lf×10^%d %s"; // scientific notation, e.g. "1.23×10^4 m" 
+	inline auto to_string_format     = "%.2Lf %s";       // notation in SI units, e.g. "1.23 m"
+	inline auto to_equiv_format      = "%.2Lf %s";       // equivalent units, e.g. "1.23 ft"
+	inline auto to_scientific_format = "%.6Lf×10^%d %s"; // scientific notation, e.g. "1.234567×10^8 m" 
 	inline auto to_pct_format        = "%.0Lf%%";        // e.g. "100%" 
 
 
