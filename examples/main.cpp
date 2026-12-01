@@ -15,7 +15,6 @@ int main() {
 #endif
     si::to_string_format = "%.1Lf %s";    // e.g. "1.2 m"
     si::to_equiv_format  = "%.1Lf %s";    // e.g. "1.2 ft"
-    si::to_pct_format    = "%.0Lf%%";     // e.g. "100%"
 
     cheat_sheet();                        // in cheat_sheet.cpp
 

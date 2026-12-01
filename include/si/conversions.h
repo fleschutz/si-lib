@@ -1,6 +1,6 @@
 /// @file     <si/conversions.h>
 /// @brief    Provides conversion functions, e.g. to_string()
-/// @details  Defines from_string(), to_string(), to_equiv(), to_scientific(), to_pct(), and the operator <<.
+/// @details  Defines from_string(), to_string(), to_equiv(), to_scientific(), to_percent(), and the operator <<.
 
 #pragma once
 #include <iostream>
@@ -17,7 +17,7 @@ namespace si {
 	inline auto to_string_format     = "%.2Lf %s";       // notation in SI units, e.g. "1.23 m"
 	inline auto to_equiv_format      = "%.2Lf %s";       // equivalent units, e.g. "1.23 ft"
 	inline auto to_scientific_format = "%.6Lf×10^%d %s"; // scientific notation, e.g. "1.234567×10^8 m" 
-	inline auto to_pct_format        = "%.0Lf%%";        // e.g. "100%" 
+	inline auto to_percent_format    = "%.0Lf%%";        // e.g. "100%" 
 
 
 	static bool _parse(const std::string& str, double& number, char* unit) {
@@ -442,10 +442,10 @@ namespace si {
 	FUNC auto to_scientific(volume n, const char* f=to_scientific_format) { return _exp(meters3(n),"m³",f);}
 	FUNC auto to_scientific(velocity n, const char* f=to_scientific_format) { return _exp(m_per_s(n),"m/s",f);}
 
-	// Template to_pct()
-	// -----------------
+	// Template to_percent()
+	// ---------------------
 	template <typename T>
-	FUNC std::string to_pct(T part, T total, const char* formatString = to_pct_format) {
+	FUNC std::string to_percent(T part, T total, const char* formatString = to_percent_format) {
 		return _fmt((part / total) * 100.0, "%", formatString);
 	}
 
