@@ -297,10 +297,16 @@ namespace si {
 		return 0.5 * air_density * square(true_air_speed) * wing_surface * lift_coefficient;
 	}
 
-	/// @brief Calculates the Mach number from velocity (v) of moving aircraft at altitude's speed of sound.
-	FUNC dimensionless Mach_number_formula(velocity v, velocity speed_of_sound)
+	/// @brief Calculates the Mach number from true airspeed (TAS) and local speed of sound.
+	FUNC dimensionless TAS_to_Mach_formula(velocity TAS, velocity local_speed_of_sound)
 	{
-		return v / speed_of_sound;
+		return TAS / local_speed_of_sound;
+	}
+
+	/// @brief Calculates the true airspeed (TAS) from Mach number and local speed of sound.
+	FUNC velocity Mach_to_TAS_formula(dimensionless Mach, velocity local_speed_of_sound)
+	{
+		return Mach * local_speed_of_sound;
 	}
 
 	/// @brief Calculates the glide path from horizontal distance (h) and vertical height change (v).
