@@ -2,7 +2,7 @@
 /// @brief  The main() function calling all examples.
 
 #include <si/core.h>
-#include <si/tests.h>                     // unit tests to check everything
+#include <si/tests.h>                       // unit tests to check everything
 #ifdef _WIN32
 #include <Windows.h>
 #endif
@@ -11,16 +11,16 @@ extern void cheat_sheet(), speed_examples(), astronomy_examples(), various_examp
 
 int main() {
 #ifdef _WIN32
-    SetConsoleOutputCP(CP_UTF8);          // console output in UTF-8
+    SetConsoleOutputCP(CP_UTF8);            // console output in UTF-8
 #endif
-    si::to_string_format = "%.1Lf %s";    // e.g. "1.2 m"
-    si::to_equiv_format  = "%.1Lf %s";    // e.g. "1.2 ft"
+    si::to_string_format = "%.1Lf %s";      // e.g. "1.2 m"
+    si::to_equivalent_format  = "%.1Lf %s"; // e.g. "1.2 ft"
 
-    cheat_sheet();                        // in cheat_sheet.cpp
+    cheat_sheet();                          // in cheat_sheet.cpp
 
-    speed_examples();                     // in speeds.cpp
+    speed_examples();                       // in speeds.cpp
 
-    astronomy_examples();                 // in astronomy.cpp
+    astronomy_examples();                   // in astronomy.cpp
 
-    various_examples();                   // in various.cpp
+    various_examples();                     // in various.cpp
 }
