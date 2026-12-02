@@ -309,10 +309,28 @@ namespace si {
 		return Mach * local_speed_of_sound;
 	}
 
+	/// @brief Calculates the dynamic-pressure from true airspeed (TAS) and local air density.
+	FUNC pressure dynamic_pressure_formula(velocity TAS, density local_air_density)
+	{
+		return 0.5 * local_air_density * square(TAS);
+	}
+
 	/// @brief Calculates the glide path from horizontal distance (h) and vertical height change (v).
 	FUNC angle glide_path_formula(length h, length v)
 	{
 		return atan2(v, h);
+	}
+
+	/// @brief Calculates the vertical speed from horizontal speed (s) and glide path (GP).
+	FUNC velocity vertical_speed_formula(velocity s, angle GP)
+	{
+		return s * -arctan(GP);
+	}
+
+	/// @brief Calculates the vertical height from horizontal distance (d) and glide path (GP).
+	FUNC length vertical_height_formula(length d, angle GP)
+	{
+		return d * tan(GP);
 	}
 
 	/// @brief Calculates the glide ratio from horizontal distance (h) and altitude lost (a).
