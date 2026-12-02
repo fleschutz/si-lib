@@ -420,27 +420,33 @@ namespace si {
 
 	// Function to_scientific()
 	// ------------------------
-	FUNC std::string _exp(long double number, const char* unit, const char* formatString) {
+	FUNC std::string _sc(const char* formatString, long double number, const char* unit) {
 		int eToThe = 0;
 		for( ; number > 9.; ++eToThe)
 			number /= 10.;
 		
-		char buf[100] = "";
+		char buf[1024] = "";
 		std::snprintf(buf, sizeof(buf), formatString, number, eToThe, unit);
 		return std::string(buf);
 	}
-
-	FUNC auto to_scientific(length n, const char* f=to_scientific_format) { return _exp(meters(n), "m", f); }
-	FUNC auto to_scientific(time n, const char* f=to_scientific_format) { return _exp(seconds(n),"s",f);}
-	FUNC auto to_scientific(mass n, const char* f=to_scientific_format) { return _exp(kilograms(n),"kg",f);}
-	FUNC auto to_scientific(temperature n, const char* f=to_scientific_format) {return _exp(kelvins(n),"K",f);}
-	FUNC auto to_scientific(current n, const char* f=to_scientific_format) {return _exp(amperes(n),"A",f);}
-	FUNC auto to_scientific(substance n, const char* f=to_scientific_format) {return _exp(moles(n),"mol",f);}
-	FUNC auto to_scientific(luminous_intensity n, const char* f=to_scientific_format) {return _exp(candelas(n),"cd",f);}
-
-	FUNC auto to_scientific(area n, const char* f=to_scientific_format) { return _exp(meters2(n),"m²",f);}
-	FUNC auto to_scientific(volume n, const char* f=to_scientific_format) { return _exp(meters3(n),"m³",f);}
-	FUNC auto to_scientific(velocity n, const char* f=to_scientific_format) { return _exp(m_per_s(n),"m/s",f);}
+	// base datatypes...
+	FUNC auto to_scientific(length n, const char* f=to_scientific_format) { return _sc(f, meters(n), "m"); }
+	FUNC auto to_scientific(time n, const char* f=to_scientific_format) { return _sc(f, seconds(n),"s");}
+	FUNC auto to_scientific(mass n, const char* f=to_scientific_format) { return _sc(f, kilograms(n),"kg");}
+	FUNC auto to_scientific(temperature n, const char* f=to_scientific_format) {return _sc(f, kelvins(n),"K");}
+	FUNC auto to_scientific(current n, const char* f=to_scientific_format) {return _sc(f, amperes(n),"A");}
+	FUNC auto to_scientific(substance n, const char* f=to_scientific_format) {return _sc(f, moles(n),"mol");}
+	FUNC auto to_scientific(luminous_intensity n, const char* f=to_scientific_format) {return _sc(f,candelas(n),"cd");}
+	FUNC auto to_scientific(data_size n, const char* f=to_scientific_format) {return _sc(f,bits(n),"bits");}
+	// derived datatypes...
+	FUNC auto to_scientific(area n, const char* f=to_scientific_format) { return _sc(f, meters2(n),"m²");}
+	FUNC auto to_scientific(volume n, const char* f=to_scientific_format) { return _sc(f, meters3(n),"m³");}
+	FUNC auto to_scientific(velocity n, const char* f=to_scientific_format) { return _sc(f, m_per_s(n),"m/s");}
+	FUNC auto to_scientific(acceleration n, const char* f=to_scientific_format) { return _sc(f,m_per_s2(n),"m/s²");}
+	FUNC auto to_scientific(jerk n, const char* f=to_scientific_format) { return _sc(f,m_per_s3(n),"m/s³");}
+	FUNC auto to_scientific(force n, const char* f=to_scientific_format) { return _sc(f,newtons(n),"N");}
+	FUNC auto to_scientific(energy n, const char* f=to_scientific_format) { return _sc(f,newtonmeters(n),"Nm");}
+	FUNC auto to_scientific(frequency n, const char* f=to_scientific_format) { return _sc(f,hertz(n),"Hz");}
 
 	// Template to_percent()
 	// ---------------------
