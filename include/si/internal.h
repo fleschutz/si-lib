@@ -206,7 +206,7 @@ namespace si {
 		using vec3 = internal::vec3<T>;
 
 		// the dimension(s) of a physical quantity, specified by it's dimensional exponents.
-		template <long lengthExp, long massExp, long timeExp, long temperatureExp, long currentExp, long substanceExp, long intensityExp, long digitalExp>
+		template <long lengthExp, long massExp, long timeExp, long temperatureExp, long currentExp, long substanceExp, long luminousExp, long dataExp>
 		struct dimension {
 			static constexpr long length = lengthExp;
 			static constexpr long mass = massExp;
@@ -214,8 +214,8 @@ namespace si {
 			static constexpr long temperature = temperatureExp;
 			static constexpr long current = currentExp;
 			static constexpr long substance = substanceExp;
-			static constexpr long intensity = intensityExp;
-			static constexpr long digital = digitalExp;
+			static constexpr long luminous = luminousExp;
+			static constexpr long data = dataExp;
 		};
 
 		template <long Value>
@@ -257,26 +257,25 @@ namespace si {
 		template <class T>
 		SI_INLINE_CONSTEXPR bool is_dimensionless_v = std::is_same_v<dimensionless, dimension_of_t<T>>;
 
-#define SI_DIMENSION_OP(op_) dimension<                        \
-			Lhs::length op_ Rhs::length,           \
-			Lhs::mass op_ Rhs::mass,               \
-			Lhs::time op_ Rhs::time,               \
-			Lhs::temperature op_ Rhs::temperature, \
-			Lhs::current op_ Rhs::current,         \
-			Lhs::substance op_ Rhs::substance,     \
-			Lhs::intensity op_ Rhs::intensity,     \
-			Lhs::digital op_ Rhs::digital>
+#define DIM_OPERATOR(op_) dimension<Lhs::length op_ Rhs::length,           \
+                                    Lhs::mass op_ Rhs::mass,               \
+                                    Lhs::time op_ Rhs::time,               \
+                                    Lhs::temperature op_ Rhs::temperature, \
+                                    Lhs::current op_ Rhs::current,         \
+                                    Lhs::substance op_ Rhs::substance,     \
+                                    Lhs::luminous op_ Rhs::luminous,       \
+                                    Lhs::data op_ Rhs::data>
 
-		template <class Lhs, class Rhs> using dimension_add_impl = SI_DIMENSION_OP(+);
-		template <class Lhs, class Rhs> using dimension_subtract_impl = SI_DIMENSION_OP(-);
-		template <class Lhs, class Rhs> using dimension_multiply_impl = SI_DIMENSION_OP(*);
-		template <class Lhs, class Rhs> using dimension_divide_impl = SI_DIMENSION_OP(/);
+		template <class Lhs, class Rhs> using dimension_add_impl = DIM_OPERATOR(+);
+		template <class Lhs, class Rhs> using dimension_subtract_impl = DIM_OPERATOR(-);
+		template <class Lhs, class Rhs> using dimension_multiply_impl = DIM_OPERATOR(*);
+		template <class Lhs, class Rhs> using dimension_divide_impl = DIM_OPERATOR(/);
 		template <class Lhs, class Rhs> using dimension_add = dimension_add_impl <dimension_of_t<Lhs>, dimension_of_t<Rhs>>;
 		template <class Lhs, class Rhs> using dimension_subtract = dimension_subtract_impl <dimension_of_t<Lhs>, dimension_of_t<Rhs>>;
 		template <class Lhs, class Rhs> using dimension_multiply = dimension_multiply_impl <dimension_of_t<Lhs>, dimension_of_t<Rhs>>;
 		template <class Lhs, class Rhs> using dimension_divide = dimension_divide_impl <dimension_of_t<Lhs>, dimension_of_t<Rhs>>;
 
-#undef SI_DIMENSION_OP
+#undef DIM_OPERATOR
 
 		struct zero_t {};
 
@@ -534,7 +533,7 @@ namespace si {
 
 		template <class Dimension, class T>
 		SI_INLINE_CONSTEXPR auto deangle(const quantity<Dimension, T>& x) {
-			using result_dimension = dimension<Dimension::length, Dimension::mass, Dimension::time, Dimension::temperature, Dimension::current, Dimension::substance, Dimension::intensity, Dimension::digital>;
+			using result_dimension = dimension<Dimension::length, Dimension::mass, Dimension::time, Dimension::temperature, Dimension::current, Dimension::substance, Dimension::luminous, Dimension::data>;
 			SI_RETURN_QUANTITY(result_dimension, value(x));
 		}
 
