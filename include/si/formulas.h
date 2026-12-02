@@ -398,10 +398,16 @@ namespace si {
 		return (2.0 * constant::G * M) / square(constant::c);
 	}
 
-	/// @brief Calculates the orbital period from masses (M) and circular radius (r).
-	FN si::time Keplers_third_law_formula(mass M, length r)
+	/// @brief Calculates the orbital period from the sum of the masses of the two bodies (M) and the orbit's semi-major axis (a).
+	FN si::time Keplers_third_law_formula(mass M, length a)
 	{
-		return root<2>((4.0 * square(constant::pi) * cube(r)) / (constant::G * M));
+		return 2.0 * constant::pi * sqrt(cube(a) / (constant::G * M));
+	}
+
+	/// @brief Calculates the orbital distance from the sum of the masses of the two bodies (M) and the orbital period (T).
+	FN length Keplers_third_law_formula(mass M, time T)
+	{
+		return root<3>( (constant::G * M * square(T)) / (4 * square(constant::pi)));
 	}
 
 	// Various Formulas
@@ -608,6 +614,7 @@ namespace si {
 	// 9. https://www.vcalc.com/wiki/ballistic-range
 	// 10. https://www.vcalc.com/wiki/ballistic-travel-time
 	// 11. https://best-calculators.com/tools/latitude-longitude-distance-calculator/
+	// 12. https://en.wikipedia.org/wiki/Orbital_period
 
 } // end of namespace
  

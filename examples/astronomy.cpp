@@ -111,5 +111,5 @@ void astronomy_examples() {
 
     cout << "14. The exact Earth's orbital period around the Sun is... ";
     auto orbital_period = Keplers_third_law_formula(Sun.mass + Earth.mass, Earth.mean_distance_to_Sun);
-    cout << to_scientific(orbital_period) << endl << endl;
+    cout << orbital_period << " or " << to_scientific(orbital_period) << endl << endl;
 }

@@ -1,17 +1,18 @@
 # Created by https://gitignore.org
-# CMake.gitignore
 
-examples/CMakeLists.txt.user
-examples/CMakeCache.txt
-examples/CMakeFiles
-examples/CMakeScripts
-examples/Testing
-examples/Makefile
-examples/cmake_install.cmake
-examples/install_manifest.txt
-examples/compile_commands.json
-examples/CTestTestfile.cmake
-examples/_deps
-examples/CMakeUserPresets.json
-examples/examples
-examples/examples.exe
+# CMake 
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+install_manifest.txt
+compile_commands.json
+
+# Executables
+program
+*.exe
+*.out
+*.app
+
+# Visual Studio
+.vs/
