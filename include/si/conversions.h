@@ -89,14 +89,13 @@ namespace si {
 		return std::string(buf);
 	}
 
-	/// @brief Converts a length (d) into a string using SI and astronomical units, e.g. "1.2 m".
+	/// @brief Converts a length (d) into a string using SI units, e.g. "1.2 m".
 	FUNC std::string to_string(length d, const char* fmt = to_string_format) {
-		if (d <= -1_Gpc || d >= 1_Gpc)     return _to(fmt, d / 1_Gpc, "Gpc"); // gigaparsec
-		if (d <= -1_Mpc || d >= 1_Mpc)     return _to(fmt, d / 1_Mpc, "Mpc"); // megaparsec
-		if (d <= -1_kpc || d >= 1_kpc)     return _to(fmt, d / 1_kpc, "kpc"); // kiloparsec
-		if (d <= -1_pc  || d >= 1_pc)      return _to(fmt, d / 1_pc, "pc");   // parsec
-		if (d <= -1_ly  || d >= 1_ly)      return _to(fmt, d / 1_ly, "ly");   // light-year
-		if (d <= -0.1_au|| d >= 0.1_au)    return _to(fmt, d / 1_au, "au");   // astronomical unit
+		if (d <= -1_Em  || d >= 1_Em)      return _to(fmt, d / 1_Em, "Em");   // exameter
+		if (d <= -1_Pm  || d >= 1_Pm)      return _to(fmt, d / 1_Pm, "Pm");   // petameter
+		if (d <= -1_Tm  || d >= 1_Tm)      return _to(fmt, d / 1_Tm, "Tm");   // terameter
+		if (d <= -1_Gm  || d >= 1_Gm)      return _to(fmt, d / 1_Gm, "Gm");   // gigameter
+		// if (d <= -1_Mm  || d >= 1_Mm)      return _to(fmt, d / 1_Mm, "Mm");   // megameter
 		if (d <= -1_km  || d >= 1_km)      return _to(fmt, d / 1_km, "km");   // kilometer
 		if (d <= -1_m   || d >= 1_m || !d) return _to(fmt, d / 1_m, "m");     // meter
 		if (d <= -1_cm  || d >= 1_cm)      return _to(fmt, d / 1_cm, "cm");   // centimeter
@@ -358,12 +357,16 @@ namespace si {
 
 	/// @brief Returns a length equivalent as string, e.g. in Imperial units.
 	FUNC std::string to_equivalent(length d, const char* fmt = to_equivalent_format) {
-		if (d <= -1_ly || d >= 1_ly) return _to(fmt, d / 1_ly, "light-years");
-		if (d <= -1_ld || d >= 1_ld) return _to(fmt, d / 1_ld, "light-day");
-		if (d <= -1_ls || d >= 1_ls) return _to(fmt, d / 1_ls, "light-seconds");
-		if (d <= -1_mi || d >= 1_mi) return _to(fmt, d / 1_mi, "mi");
-		if (d <= -1_yd || d >= 1_yd) return _to(fmt, d / 1_yd, "yd");
-		if (d <= -1_ft || d >= 1_ft) return _to(fmt, d / 1_ft, "ft");
+		if (d <= -1_Gpc|| d >= 1_Gpc) return _to(fmt, d / 1_Gpc, "gigaparsec");
+		if (d <= -1_Mpc|| d >= 1_Mpc) return _to(fmt, d / 1_Mpc, "megaparsec");
+		if (d <= -1_kpc|| d >= 1_kpc) return _to(fmt, d / 1_kpc, "kiloparsec");
+		if (d <= -1_pc || d >= 1_pc)  return _to(fmt, d / 1_pc, "parsec");
+		if (d <= -1_ly || d >= 1_ly)  return _to(fmt, d / 1_ly, "light-years");
+		if (d <= -1_ld || d >= 1_ld)  return _to(fmt, d / 1_ld, "light-day");
+		if (d <= -1_ls || d >= 1_ls)  return _to(fmt, d / 1_ls, "light-seconds");
+		if (d <= -1_mi || d >= 1_mi)  return _to(fmt, d / 1_mi, "mi");
+		if (d <= -1_yd || d >= 1_yd)  return _to(fmt, d / 1_yd, "yd");
+		if (d <= -1_ft || d >= 1_ft)  return _to(fmt, d / 1_ft, "ft");
 		return _to(fmt, d / 1_in, "in");
 	}
 
