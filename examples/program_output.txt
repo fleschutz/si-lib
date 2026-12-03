@@ -61,3 +61,6 @@
 33. What's the direct distance between Singapore and Tokyo? 5311.2 km or 3300.2 mi
 34. The nearest airport neighbours are...Confer's Place Airport and Dick's Strip with only 30.0 m in between
 
+    === SANDBOX ===
+Area:   5.6 m² or 6.7 yd²
+Volume: 11.9 m³ or 3141.8 US gal

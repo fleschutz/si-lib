@@ -381,6 +381,19 @@ namespace si {
 		return _fmt(fahrenheit(T), "°F", fmtStr);
 	}
 
+	/// @brief Returns an area equivalent as string, e.g. in Imperial units.
+	FUNC std::string to_equivalent(area A, const char* fmtStr = to_equivalent_format) {
+		if (A <= -1_mi2 || A >= 1_mi2) return _fmt(A / 1_mi2, "mi²", fmtStr);
+		if (A <= -1_yd2 || A >= 1_yd2) return _fmt(A / 1_yd2, "yd²", fmtStr);
+		if (A <= -1_ft2 || A >= 1_ft2) return _fmt(A / 1_ft2, "ft²", fmtStr);
+		return _fmt(A / 1_in2, "in²", fmtStr);
+	}
+
+	/// @brief Returns a volume equivalent as string, e.g. in Imperial units.
+	FUNC std::string to_equivalent(volume V, const char* fmtStr = to_equivalent_format) {
+		return _fmt(V / 1_US_gal, "US gal", fmtStr);
+	}
+
 	/// @brief Returns a velocity equivalent as string, e.g. in Imperial units.
 	FUNC std::string to_equivalent(velocity V, const char* fmtStr = to_equivalent_format) {
 		if (V <= -1_Mach || V >= 1_Mach) return _fmt(V / 1_Mach, "Mach", fmtStr);

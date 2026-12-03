@@ -1,5 +1,5 @@
 /// @file   examples/main.cpp
-/// @brief  The main() function calling all examples.
+/// @brief  The main() function, calling all the examples.
 
 #include <si/core.h>
 #include <si/tests.h>                       // unit tests to check everything
@@ -7,7 +7,7 @@
 #include <Windows.h>
 #endif
 
-extern void cheat_sheet(), speed_examples(), astronomy_examples(), various_examples();
+extern void cheat_sheet(), speed_examples(), astronomy_examples(), various_examples(), sandbox();
 
 int main() {
 #ifdef _WIN32
@@ -23,4 +23,6 @@ int main() {
     astronomy_examples();                   // in astronomy.cpp
 
     various_examples();                     // in various.cpp
+
+    sandbox();                              // in sandbox.cpp
 }
