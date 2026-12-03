@@ -12,9 +12,9 @@ void sandbox() {
     let floor_width  =  4_ft;
     let floor_height =  7_ft;
 
-    let floor_area   = floor_length * floor_width;
-    let floor_volume = floor_area * floor_height;
+    let tiles_area   = floor_length * floor_width;
+    let color_area   = floor_length * floor_width + 2 * floor_width * floor_height;
 
-    std::cout << "Area:   " << floor_area << " or " << to_equivalent(floor_area) << std::endl
-              << "Volume: " << floor_volume << " or " << to_equivalent(floor_volume) << std::endl;
+    std::cout << "Tiles needed: " << tiles_area << " or " << to_equivalent(tiles_area) << std::endl
+              << "Color needed: " << color_area << " or " << to_equivalent(color_area) << std::endl;
 }
