@@ -58,7 +58,7 @@ Use the convenient *#include <si/core.h>* to include the 6 core header files (da
 
 STEP 3: Start to Program
 ------------------------
-See the [sandbox.cpp](../examples/sandbox.cpp) or [cheat_sheet.cpp](../examples/cheat_sheet.cpp) in the [examples](../examples/) folder for examples. Please note the `si::` namespace!
+See the [sandbox.cpp](../examples/sandbox.cpp) or [cheat_sheet.cpp](../examples/cheat_sheet.cpp) in the 📂[examples](../examples/) folder for examples. Please note the `si::` namespace!
 
 OPTIONAL: Add Debugger Visualization
 ------------------------------------
