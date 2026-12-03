@@ -3,7 +3,7 @@
 
 **STEP 1:** Choose and follow one of four integration options:
 
-### Use `FetchContent` in CMake (option #1)
+### Option A: Use `FetchContent` in CMake
 
 Pull it at configure time — no vendored copy in your tree. Add to the `CMakeLists.txt` file:
 
@@ -22,7 +22,7 @@ target_link_libraries(your_target si-lib::si)
 ```
 
 
-### Use `add_subdirectory` in CMake (option #2)
+### Option B: Use `add_subdirectory` in CMake
 
 Vendor the project (a submodule or a copy) and add it. Add to the `CMakeLists.txt` file:
 
@@ -35,7 +35,7 @@ target_link_libraries(main PRIVATE si-lib::si-lib)
 Linking the target propagates the include directory, so you do not set either yourself.
 
 
-### Use `find_package` in CMake (option #3)
+### Option C: Use `find_package` in CMake
 
 If `si-lib` is installed (via `cmake --install`, or a Linux package), consume it with `find_package`. Add to the `CMakeLists.txt` file:
 
@@ -46,14 +46,14 @@ target_link_libraries(main PRIVATE si-lib::si-lib)
 ```
 
 
-### Copy the headers - no CMake needed (option #4)
+### Option D: Copy the headers - no CMake needed
 
 Put `include/si/` on your compiler's include path and build with C++17 (`-std=c++17` on GCC and Clang,
 `/std:c++latest` on MSVC). Nothing else is required.
 
 
-STEP 2: Include Header Files
-----------------------------
+STEP 2: Include the Header Files
+--------------------------------
 Use the convenient *#include <si/core.h>* to include the 6 core header files (datatypes.h, units.h, literals.h, constants.h, formulas.h, conversions.h), otherwise pick the necessary ones only.
 
 STEP 3: Start to Program
