@@ -1,5 +1,5 @@
-3 Steps to Integrate *si-lib*
-==============================
+3 Integration Steps
+===================
 
 **STEP 1:** Choose and follow one of four integration options:
 
