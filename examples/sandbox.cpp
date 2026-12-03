@@ -2,12 +2,12 @@
 
 #include <si/core.h> 
 using namespace si;
-#define print std::cout << std::endl << 
+#define write std::cout << std::endl << 
 #define let   constexpr auto
 
 void sandbox() {
 
-    print "    === SANDBOX FOR YOUR EXPERIMENTS ===";
+    write "    === SANDBOX FOR YOUR EXPERIMENTS ===";
 
     let hallway_length = 15_ft;
     let hallway_width  = 36_in;
@@ -16,6 +16,6 @@ void sandbox() {
     let tile_area    = hallway_length * hallway_width;
     let color_area   = hallway_length * hallway_width + 2 * hallway_length * hallway_height;
 
-    print "Tiles needed: " << tile_area << " or " << to_equivalent(tile_area);
-    print "Color needed: " << color_area << " or " << to_equivalent(color_area);
+    write "Tiles needed: " << tile_area << " or " << to_equivalent(tile_area);
+    write "Color needed: " << color_area << " or " << to_equivalent(color_area);
 }
