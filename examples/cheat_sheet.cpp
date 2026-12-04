@@ -57,12 +57,13 @@ void cheat_sheet() {   using namespace si;
     // Exports
     // -------
     length len = 42_m;
-    auto e1 = meters(len);         // cast to number (=42)
-    auto e2 = len / 1_m;           // divide to a number (=42)
-    auto e3 = to_string(len);      // convert to a string using SI units (="42.0m")
-    auto e4 = to_equivalent(len);  // convert to a string using equivalent units (="45.93yd")
-    auto e5 = to_scientific(len);  // convert to a string using scientific notation (="4.200×10^1 m)
-    auto e6 = to_percent(len, 420_m);// convert to a string with percentage (="10%")
+    auto e1 = meters(len);         // cast to number (=42.0)
+    auto e2 = len / 1_m;           // divide to a number (=42.0)
+    auto e3 = to_string(len);      // convert to a string using SI units (="42.0 m")
+    auto e4 = to_equivalent(len);  // convert to a string using equivalent units (="45.93 yd")
+    auto e5 = to_scientific(len);  // convert to a string in scientific notation (="4.200×10^1 m)
+    auto e6 = to_percent(len,84_m);// convert to a string as percentage (="50%")
+    std::cout << len << std::endl; // output in SI units ("42.0 m", uses to_string())
 
     // Own Units
     // ---------

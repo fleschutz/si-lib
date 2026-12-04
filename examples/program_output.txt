@@ -1,4 +1,4 @@
-    === SPEED EXAMPLES ===
+42.0 m    === SPEED EXAMPLES ===
  1. What was the average speed of Sabastian Sawe's marathon world record? 21.2 km/h or 13.2 mph
  2. What's the free-fall time from Burj Khalifa tower (2716ft)? 13.0 s
  3. How long does the download of GTA 6 (212GB) take at 100Mbit/s? 4.7 h
