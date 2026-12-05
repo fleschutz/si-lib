@@ -315,6 +315,12 @@ namespace si {
 		return 0.5 * local_air_density * square(TAS);
 	}
 
+	/// @brief Calculates the ground speed from true airspeed (TAS), wind speed (W), and angle (a) between wind and intended track.
+	FN velocity ground_speed_formula(velocity TAS, velocity W, angle a)
+	{
+		return sqrt(square(TAS) - square(W) * sin2(a)) - W * cos(a);
+	}
+
 	/// @brief Calculates the glide path from horizontal distance (h) and vertical height change (v).
 	FN angle glide_path_formula(length h, length v)
 	{
@@ -462,6 +468,12 @@ namespace si {
 		auto T = celsius(air_temperature); // dry-bulb air temperature in °C
 		auto V = wind_speed / 1_km_per_h;  // wind speed at 10 m in km/h
 		return celsius(13.12 + 0.6215*T - 11.37*std::pow(V,0.16) + 0.3965*T*std::pow(V,0.16));
+	}
+
+	/// @ brief Calculates the wind speed 10m above the surface from Beaufort scale (0=calm to 12=hurricane) 
+	FN velocity Beaufort_wind_speed_formula(dimensionless B)
+	{
+		return m_per_s(0.836 * std::pow(B, 3./2.));
 	}
 
 	/// @brief Returns the temperature gradient per kilometer for the given geopotential altitude.
