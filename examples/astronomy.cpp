@@ -111,5 +111,15 @@ void astronomy_examples() {
 
     cout << "14. The exact Earth's orbital period around the Sun is... ";
     auto orbital_period = Keplers_third_law_formula(Sun.mass + Earth.mass, Earth.mean_distance_to_Sun);
-    cout << orbital_period << " or " << to_scientific(orbital_period) << endl << endl;
+    cout << orbital_period << " or " << to_scientific(orbital_period) << endl;
+
+
+    cout << "15. Calculate the details of a 1250kg satellite in 7200km height... ";
+    auto sat_mass           = 1250_kg;
+    auto sat_orbital_radius = 7200_km;
+    auto sat_speed          = sqrt((constant::G * Earth.mass) / sat_orbital_radius);
+    auto sat_orbital_period = (2. * constant::pi * sat_orbital_radius) / sat_speed;
+    auto sat_centripetal_acceleration = square(sat_speed) / sat_orbital_radius;
+    auto sat_gravitational_force = sat_mass * sat_centripetal_acceleration;
+    cout << sat_speed << " speed, laps Earth in " << sat_orbital_period << ", " << sat_centripetal_acceleration << " centripetal acceleration, gravity pulls at " << sat_gravitational_force << endl << endl;
 }
