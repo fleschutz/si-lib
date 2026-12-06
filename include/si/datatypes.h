@@ -49,11 +49,11 @@ namespace si {
   DATATYPE(specific_energy,        2, 0,-2, 0, 0, 0, 0, 0,  "J/kg");
   DATATYPE(energy_per_mol,         2, 1,-2, 0, 0, 1, 0, 0,  "J/mol");
   DATATYPE(volume_per_time_squared,3, 0,-2, 0, 0, 0, 0, 0,  "m³/s²");
-  DATATYPE(per_length,            -1, 0, 0, 0, 0, 0, 0, 0,  "/m");
-  DATATYPE(per_area,              -2, 0, 0, 0, 0, 0, 0, 0,  "/m²");
-  DATATYPE(per_volume,            -3, 0, 0, 0, 0, 0, 0, 0,  "/m³");
-  DATATYPE(frequency,              0, 0,-1, 0, 0, 0, 0, 0,  "/s");
-  DATATYPE(per_substance,          0, 0, 0, 0, 0,-1, 0, 0,  "/mol");
+  DATATYPE(per_length,            -1, 0, 0, 0, 0, 0, 0, 0,  "per m");
+  DATATYPE(per_area,              -2, 0, 0, 0, 0, 0, 0, 0,  "per m²");
+  DATATYPE(per_volume,            -3, 0, 0, 0, 0, 0, 0, 0,  "per m³");
+  DATATYPE(frequency,              0, 0,-1, 0, 0, 0, 0, 0,  "Hz");
+  DATATYPE(per_substance,          0, 0, 0, 0, 0,-1, 0, 0,  "per mol");
   DATATYPE(data_speed,             0, 0,-1, 0, 0, 0, 0, 1,  "bit/s");
   DATATYPE(data_per_area,         -2, 0, 0, 0, 0, 0, 0, 1,  "bit/m²");
   DATATYPE(data_per_volume,       -3, 0, 0, 0, 0, 0, 0, 1,  "bit/m³");
