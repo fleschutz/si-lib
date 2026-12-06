@@ -469,7 +469,7 @@ namespace si {
 	FUNC auto to_scientific(power_intensity n, const char* f=to_scientific_format) { return _sc(f,value(n),"W/m²");}
 	FUNC auto to_scientific(density n, const char* f=to_scientific_format) { return _sc(f,value(n),"kg/m³");}
 	FUNC auto to_scientific(potential n, const char* f=to_scientific_format) { return _sc(f,value(n),"V");}
-	FUNC auto to_scientific(resistance n, const char* f=to_scientific_format) { return _sc(f,value(n),"Ohm");}
+	FUNC auto to_scientific(resistance n, const char* f=to_scientific_format) { return _sc(f,value(n),"Ω");}
 	FUNC auto to_scientific(charge n, const char* f=to_scientific_format) { return _sc(f,value(n),"As");}
 	FUNC auto to_scientific(mass_per_area n, const char* f=to_scientific_format) { return _sc(f,value(n),"kg/m²");}
 	FUNC auto to_scientific(mass_per_power n, const char* f=to_scientific_format) { return _sc(f,value(n),"kg/W");}
@@ -480,9 +480,9 @@ namespace si {
 	FUNC auto to_scientific(per_area n, const char* f=to_scientific_format) { return _sc(f,value(n),"/m²");}
 	FUNC auto to_scientific(frequency n, const char* f=to_scientific_format) { return _sc(f,value(n),"Hz");}
 	FUNC auto to_scientific(per_substance n, const char* f=to_scientific_format) { return _sc(f,value(n),"/mol");}
-	FUNC auto to_scientific(data_speed n, const char* f=to_scientific_format) { return _sc(f,value(n),"bits/s");}
-	FUNC auto to_scientific(data_per_area n, const char* f=to_scientific_format) { return _sc(f,value(n),"bits/m²");}
-	FUNC auto to_scientific(data_per_volume n, const char* f=to_scientific_format) { return _sc(f,value(n),"bits/m³");}
+	FUNC auto to_scientific(data_speed n, const char* f=to_scientific_format) { return _sc(f,value(n),"bit/s");}
+	FUNC auto to_scientific(data_per_area n, const char* f=to_scientific_format) { return _sc(f,value(n),"bit/m²");}
+	FUNC auto to_scientific(data_per_volume n, const char* f=to_scientific_format) { return _sc(f,value(n),"bit/m³");}
 
 	// Template to_percent()
 	// ---------------------

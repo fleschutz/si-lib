@@ -4,63 +4,64 @@
 
 #pragma once
 #include <si/internal.h>
-#define TYPE(_name, _lenExp, _massExp, _timeExp, _tempExp, _currExp, _substExp, _lumExp, _dataExp)    \
-  namespace detail { using _name ## _dimension = dimension<_lenExp, _massExp, _timeExp, _tempExp,     \
-                                                           _currExp, _substExp, _lumExp, _dataExp>; } \
-  template <class T> using _name ## _t = detail::quantity<detail:: _name ## _dimension, T>;           \
-  using _name = _name ## _t<SIdouble>;                                                                \
-  using _name ## 2 = _name ## _t<detail::vec2<SIdouble>>;                                             \
+#define TYPE(_name, _lenExp, _massExp, _timeExp, _tempExp, _currExp, _substExp, _lumExp, _dataExp, _baseUnit) \
+  namespace detail { using _name ## _dimension = dimension<_lenExp, _massExp, _timeExp, _tempExp,             \
+                                                           _currExp, _substExp, _lumExp, _dataExp>; }         \
+  template <class T> using _name ## _t = detail::quantity<detail:: _name ## _dimension, T>;                   \
+  using _name = _name ## _t<SIdouble>;                                                                        \
+  using _name ## 2 = _name ## _t<detail::vec2<SIdouble>>;                                                     \
   using _name ## 3 = _name ## _t<detail::vec3<SIdouble>>
 
 namespace si {
 
   // Base Datatypes
   // --------------
-  //       NAME                      EXPONENTS             BASE UNIT
+  //       NAME                      EXPONENTS          BASE UNIT
   //                           l  m  t  T  c  s  i  d
-  TYPE(length,                 1, 0, 0, 0, 0, 0, 0, 0); // in meters
-  TYPE(mass,                   0, 1, 0, 0, 0, 0, 0, 0); // in kilograms
-  TYPE(time,                   0, 0, 1, 0, 0, 0, 0, 0); // in seconds
-  TYPE(temperature,            0, 0, 0, 1, 0, 0, 0, 0); // in kelvins
-  TYPE(current,                0, 0, 0, 0, 1, 0, 0, 0); // in amperes
-  TYPE(substance,              0, 0, 0, 0, 0, 1, 0, 0); // in moles
-  TYPE(luminous_intensity,     0, 0, 0, 0, 0, 0, 1, 0); // in candelas
-  TYPE(data_size,              0, 0, 0, 0, 0, 0, 0, 1); // in bits
+  TYPE(length,                 1, 0, 0, 0, 0, 0, 0, 0,  "m");
+  TYPE(mass,                   0, 1, 0, 0, 0, 0, 0, 0,  "kg");
+  TYPE(time,                   0, 0, 1, 0, 0, 0, 0, 0,  "s");
+  TYPE(temperature,            0, 0, 0, 1, 0, 0, 0, 0,  "K");
+  TYPE(current,                0, 0, 0, 0, 1, 0, 0, 0,  "A");
+  TYPE(substance,              0, 0, 0, 0, 0, 1, 0, 0,  "mol");
+  TYPE(luminous_intensity,     0, 0, 0, 0, 0, 0, 1, 0,  "Cd");
+  TYPE(data_size,              0, 0, 0, 0, 0, 0, 0, 1,  "bit");
 
   // Derived Datatypes
   // -----------------
-  TYPE(area,                   2, 0, 0, 0, 0, 0, 0, 0); // in square meters
-  TYPE(volume,                 3, 0, 0, 0, 0, 0, 0, 0); // in cubic meters
-  TYPE(velocity,               1, 0,-1, 0, 0, 0, 0, 0); // in meters per second
-  TYPE(acceleration,           1, 0,-2, 0, 0, 0, 0, 0); // in meters per square second
-  TYPE(jerk,                   1, 0,-3, 0, 0, 0, 0, 0); // in meters per cubic second
-  TYPE(force,                  1, 1,-2, 0, 0, 0, 0, 0); // in newtons
-  TYPE(energy,                 2, 1,-2, 0, 0, 0, 0, 0); // in newtonmeters
-  TYPE(impulse,                1, 1,-1, 0, 0, 0, 0, 0); // in kilogram meters per second
-  TYPE(pressure,              -1, 1,-2, 0, 0, 0, 0, 0); // in pascals
-  TYPE(power,                  2, 1,-3, 0, 0, 0, 0, 0); // in watts
-  TYPE(power_intensity,        0, 1,-3, 0, 0, 0, 0, 0); // in watts per square meter
-  TYPE(density,               -3, 1, 0, 0, 0, 0, 0, 0); // in kilograms per cubic meter
-  TYPE(potential,              2, 1,-3, 0,-1, 0, 0, 0); // in volts
-  TYPE(resistance,             2, 1,-3, 0,-2, 0, 0, 0); // in ohms
-  TYPE(charge,                 0, 0, 1, 0, 1, 0, 0, 0); // in ampere-seconds
-  TYPE(mass_per_area,         -2, 1, 0, 0, 0, 0, 0, 0); // in kilograms per square meter
-  TYPE(mass_per_power,        -2, 0, 3, 0, 0, 0, 0, 0); // in kilograms per watt
-  TYPE(specific_energy,        2, 0,-2, 0, 0, 0, 0, 0); // in joules per kilogram
-  TYPE(energy_per_mol,         2, 1,-2, 0, 0, 1, 0, 0); // in joules per mol
-  TYPE(volume_per_time_squared,3, 0,-2, 0, 0, 0, 0, 0); // in cubic meters per square second
-  TYPE(per_length,            -1, 0, 0, 0, 0, 0, 0, 0); // per meter (reciprocal)
-  TYPE(per_area,              -2, 0, 0, 0, 0, 0, 0, 0); // per square meter (reciprocal)
-  TYPE(frequency,              0, 0,-1, 0, 0, 0, 0, 0); // per second (reciprocal)
-  TYPE(per_substance,          0, 0, 0, 0, 0,-1, 0, 0); // per mol (reciprocal)
-  TYPE(data_speed,             0, 0,-1, 0, 0, 0, 0, 1); // in bits per second
-  TYPE(data_per_area,         -2, 0, 0, 0, 0, 0, 0, 1); // in bits per square meter
-  TYPE(data_per_volume,       -3, 0, 0, 0, 0, 0, 0, 1); // in bits per cubic meter
+  TYPE(area,                   2, 0, 0, 0, 0, 0, 0, 0,  "m²");
+  TYPE(volume,                 3, 0, 0, 0, 0, 0, 0, 0,  "m³");
+  TYPE(velocity,               1, 0,-1, 0, 0, 0, 0, 0,  "m/s");
+  TYPE(acceleration,           1, 0,-2, 0, 0, 0, 0, 0,  "m/s²");
+  TYPE(jerk,                   1, 0,-3, 0, 0, 0, 0, 0,  "m/s³");
+  TYPE(force,                  1, 1,-2, 0, 0, 0, 0, 0,  "N");
+  TYPE(energy,                 2, 1,-2, 0, 0, 0, 0, 0,  "Nm");
+  TYPE(impulse,                1, 1,-1, 0, 0, 0, 0, 0,  "kg*m/s");
+  TYPE(pressure,              -1, 1,-2, 0, 0, 0, 0, 0,  "Pa");
+  TYPE(power,                  2, 1,-3, 0, 0, 0, 0, 0,  "W");
+  TYPE(power_intensity,        0, 1,-3, 0, 0, 0, 0, 0,  "W/m²");
+  TYPE(density,               -3, 1, 0, 0, 0, 0, 0, 0,  "kg/m³");
+  TYPE(potential,              2, 1,-3, 0,-1, 0, 0, 0,  "V");
+  TYPE(resistance,             2, 1,-3, 0,-2, 0, 0, 0,  "Ω");
+  TYPE(charge,                 0, 0, 1, 0, 1, 0, 0, 0,  "As");
+  TYPE(mass_per_area,         -2, 1, 0, 0, 0, 0, 0, 0,  "kg/m²");
+  TYPE(mass_per_power,        -2, 0, 3, 0, 0, 0, 0, 0,  "kg/W");
+  TYPE(specific_energy,        2, 0,-2, 0, 0, 0, 0, 0,  "J/kg");
+  TYPE(energy_per_mol,         2, 1,-2, 0, 0, 1, 0, 0,  "J/mol");
+  TYPE(volume_per_time_squared,3, 0,-2, 0, 0, 0, 0, 0,  "m³/s²");
+  TYPE(per_length,            -1, 0, 0, 0, 0, 0, 0, 0,  "/m");
+  TYPE(per_area,              -2, 0, 0, 0, 0, 0, 0, 0,  "/m²");
+  TYPE(per_volume,            -3, 0, 0, 0, 0, 0, 0, 0,  "/m³");
+  TYPE(frequency,              0, 0,-1, 0, 0, 0, 0, 0,  "/s");
+  TYPE(per_substance,          0, 0, 0, 0, 0,-1, 0, 0,  "/mol");
+  TYPE(data_speed,             0, 0,-1, 0, 0, 0, 0, 1,  "bit/s");
+  TYPE(data_per_area,         -2, 0, 0, 0, 0, 0, 0, 1,  "bit/m²");
+  TYPE(data_per_volume,       -3, 0, 0, 0, 0, 0, 0, 1,  "bit/m³");
 
   // Dimensionless Datatypes
   // -----------------------
+  typedef double dimensionless;                         // e.g. for factors or ratios
   typedef long double angle;                            // in radians with high precision
-  typedef double dimensionless;                         // for dimensionless numbers
 
 } // end of namespace
 
