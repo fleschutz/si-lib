@@ -147,6 +147,7 @@ namespace si {
   UDL( _Hz,      1, hertz);               // 1_Hz  (hertz)
   UDL(_mHz,   1e-3, hertz);               // 1_mHz (millihertz)
   UDL(_uHz,   1e-6, hertz);               // 1_uHz (microhertz)
+  UDL(_nHz,   1e-9, hertz);               // 1_nHz (nanohertz)
   // radioactive activity in...
   UDL(_TBq,   1e12, hertz);               // 1_TBq (terabecquerel)
   UDL(_GBq,    1e9, hertz);               // 1_GBq (gigabecquerel)
@@ -214,6 +215,8 @@ namespace si {
   UDL(_nC,    1e-9, coulombs);            // 1_nC (nanocoulomb)
   UDL(_pC,   1e-12, coulombs);            // 1_pC (picocoulomb)
   // electric charge in ampere-hours in...
+  UDL(_PAh,   1e15, ampere_hours);        // 1_PAh (petaampere-hours)
+  UDL(_TAh,   1e12, ampere_hours);        // 1_TAh (teraampere-hours)
   UDL(_GAh,    1e9, ampere_hours);        // 1_GAh (gigaampere-hours)
   UDL(_MAh,    1e6, ampere_hours);        // 1_MAh (megaampere-hours)
   UDL(_kAh,    1e3, ampere_hours);        // 1_kAh (kiloampere-hours)
@@ -233,6 +236,7 @@ namespace si {
   UDL(_mH,    1e-3, henrys);              // 1_mH  (millihenry)
   UDL(_uH,    1e-6, henrys);              // 1_uH  (microhenry)
   UDL(_nH,    1e-9, henrys);              // 1_nH  (nanohenry)
+  UDL(_pH,   1e-12, henrys);              // 1_pH  (picohenry)
   // magnetic flux in...
   UDL(_Wb,       1, webers);              // 1_Wb  (weber)
   // magnetic field in...
@@ -241,6 +245,7 @@ namespace si {
   UDL(_mT,    1e-3, teslas);              // 1_mT  (millitesla)
   UDL(_uT,    1e-6, teslas);              // 1_uT  (microtesla)
   UDL(_nT,    1e-9, teslas);              // 1_nT  (nanotesla)
+  UDL(_pT,   1e-12, teslas);              // 1_pT  (picotesla)
   // energy in joules...
   UDL(_PJ,    1e15, joules);              // 1_PJ  (petajoule)
   UDL(_TJ,    1e12, joules);              // 1_TJ  (terajoule)
@@ -271,6 +276,8 @@ namespace si {
   UDL( _W,       1, watts);               // 1_W   (watt)
   UDL(_mW,    1e-3, watts);               // 1_mW  (milliwatt)
   UDL(_uW,    1e-6, watts);               // 1_uW  (microwatt)
+  UDL(_nW,    1e-9, watts);               // 1_nW  (nanowatt)
+  UDL(_pW,   1e-12, watts);               // 1_pW  (picowatt)
   // active power per mass in...
   UDL(_kWh_per_kg, 3.6e6, joules_per_s_per_kg); // 1_kWh_per_kg (kilowatt-hour per kilogram)
   UDL(_Wh_per_kg,  3.6e3, joules_per_s_per_kg); // 1_Wh_per_kg (watt-hour per kilogram)
@@ -289,6 +296,8 @@ namespace si {
   UDL( _Pa,      1, pascals);             // 1_Pa  (pascal) 
   UDL(_mPa,   1e-3, pascals);             // 1_mPa (millipascal) 
   UDL(_uPa,   1e-6, pascals);             // 1_uPa (micropascal) 
+  UDL(_nPa,   1e-9, pascals);             // 1_nPa (nanopascal) 
+  UDL(_pPa,  1e-12, pascals);             // 1_pPa (picopascal) 
   // force in...
   UDL(_ZN,    1e21, newtons);             // 1_ZN (zettanewton)
   UDL(_EN,    1e18, newtons);             // 1_EN (exanewton)

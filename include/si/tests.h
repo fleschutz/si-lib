@@ -1,5 +1,5 @@
 /// @file      <si/tests.h>
-/// @brief     Contains 300+ unit tests
+/// @brief     Contains 350+ unit tests
 /// @details   The unit tests are executed at compile-time and on each commit by GitHub actions.
 ///            Categories are: base units, derived units, astronomical units, Imperial units, digital data units, angles, ratios, various, functions and templates, SI prefixes, and some feature.
 
@@ -23,32 +23,33 @@ namespace si {
 	TEST( 1_Mm == 1000_km );
 	TEST( 1_km == 1000_m  );
 	TEST( 1_m  == meters(1));
-	TEST( 1_m  == 10_dm   );
-	TEST( 1_dm == 10_cm   );
-	TEST( 1_cm == 10_mm   );
-	TEST( 1_mm == 1000_um );
-	SAME( 1_um,   1000_nm );
-	SAME( 1_nm,   1000_pm );
-	SAME( 1_pm,   1000_fm );
+	TEST( 1_dm == 0.1_m   );
+	TEST( 1_cm == 0.1_dm  );
+	TEST( 1_mm == 0.1_cm  );
+	SAME( 1_um,   0.001_mm);
+	SAME( 1_nm,   0.001_um);
+	SAME( 1_pm,   0.001_nm);
+	SAME( 1_fm,   0.001_pm);
 	// time in...
 	TEST( 1_w  == 7_d     );
 	TEST( 1_d  == 24_h    );
 	TEST( 1_h  == 60_min  );
 	TEST( 1_min== 60_s    );
 	TEST( 1_s  == seconds(1));
-	TEST( 1_s  == 1000_ms );
-	TEST( 1_ms == 1000_us );
-	SAME( 1_us,   1000_ns );
-	SAME( 1_ns,   1000_ps );
-	SAME( 1_ps,   1000_fs );
+	TEST( 1_ms == 0.001_s );
+	SAME( 1_us,   0.001_ms);
+	SAME( 1_ns,   0.001_us);
+	SAME( 1_ps,   0.001_ns);
+	SAME( 1_fs,   0.001_ps);
 	// mass in...
 	TEST( 1_Et == 1000_Pt );
+	TEST( 1_Pt == 1000_Tt );
+	TEST( 1_Tt == 1000_Gt );
 	TEST( 1_Gt == 1000_Mt );
 	TEST( 1_Mt == 1000_kt );
 	TEST( 1_kt == 1000_t  );
 	TEST( 1_t  == 1000_kg );
 	TEST( 1_kg == kilograms(1) );
-	TEST( 1_kg == 1000_g  );
 	TEST( 1_g  == 0.001_kg);
 	TEST( 1_mg == 0.001_g );
 	TEST( 1_ug == 0.001_mg);
@@ -63,39 +64,40 @@ namespace si {
 	TEST( 1_uK == 0.001_mK);
 	TEST( 1_nK == 0.001_uK);
 	// electric current in...
-	TEST( 1_GA == 1000_MA );
-	TEST( 1_MA == 1000_kA );
-	TEST( 1_kA == 1000_A );
-	TEST( 1_A  == 1000_mA );
-	TEST( 1_A  == amperes(1) );
-	TEST( 1_mA == 0.001_A );
+	TEST( 1_GA == 1000_MA  );
+	TEST( 1_MA == 1000_kA  );
+	TEST( 1_kA == 1000_A   );
+	TEST( 1_A  == 1000_mA  );
+	TEST( 1_A  == amperes(1));
+	TEST( 1_mA == 0.001_A  );
 	TEST( 1_uA == 0.001_mA );
 	TEST( 1_nA == 0.001_uA );
+	SAME( 1_pA,   0.001_nA );
 	// amount of substance in...
 	TEST( 1_Gmol == 1000_Mmol );
 	TEST( 1_Mmol == 1000_kmol );
-	TEST( 1_kmol == 1000_mol );
-	TEST( 1_mol  == 0.001_kmol );
-	TEST( 1_mol  == moles(1) );
+	TEST( 1_kmol == 1000_mol  );
+	TEST( 1_mol  == 0.001_kmol);
+	TEST( 1_mol  == moles(1)  );
 	TEST( 1_mmol == 0.001_mol );
-	TEST( 1_umol == 0.001_mmol );
-	TEST( 1_nmol == 0.001_umol );
+	TEST( 1_umol == 0.001_mmol);
+	TEST( 1_nmol == 0.001_umol);
 	// luminous intensity in...
-	TEST( 1_kcd == 1000_cd );
-	TEST( 1_cd  == 0.001_kcd );
-	TEST( 1_cd  == candelas(1) );
+	TEST( 1_kcd == 1000_cd    );
+	TEST( 1_cd  == 0.001_kcd  );
+	TEST( 1_cd  == candelas(1));
   }
 
   inline void check_SI_derived_units() {
 	// area in...
 	TEST( 1_km2 == 1_km * 1_km );
-	TEST( 1_km2 == 100_hm2 );
-	TEST( 1_hm2 == 10'000_m2 );
-	TEST( 1_hm2 == 100_m * 100_m );
-	TEST( 1_m2  == 10'000_cm2 );
-	TEST( 1_m2  == meters2(1) );
-	TEST( 1_cm2 == 0.0001_m2 );
-	TEST( 1_m2  == 1_m * 1_m );
+	TEST( 1_km2 == 100_hm2     );
+	TEST( 1_hm2 == 10'000_m2   );
+	TEST( 1_hm2 == 100_m * 100_m);
+	TEST( 1_m2  == 10'000_cm2  );
+	TEST( 1_m2  == meters2(1)  );
+	TEST( 1_cm2 == 0.0001_m2   );
+	TEST( 1_m2  == 1_m * 1_m   );
 	TEST( 1_cm2 == 1_cm * 1_cm );
 	TEST( 1_mm2 == 1_mm * 1_mm );
 	// volume in...
@@ -105,7 +107,7 @@ namespace si {
 	TEST( 1_m3  == meters3(1) );
 	TEST( 1_m3  == 1e6_cm3 );
 	TEST( 1_cm3 == 0.000'001_m3 );
-	// static_assert(1_cm3 == 1_cm * 1_cm * 1_cm);
+	SAME( 1_cm3,   1_cm * 1_cm * 1_cm);
 	// velocity in...
 	TEST( 1_km_per_s == 1000_m_per_s );
 	TEST( 3.6_km_per_h == 1_m_per_s );
@@ -129,58 +131,77 @@ namespace si {
 	TEST( 1_Hz  == hertz(1) );
 	TEST( 1_mHz == 0.001_Hz );
 	TEST( 1_uHz == 0.001_mHz);
-	// radioactive activity (A) in...
-	TEST(1_TBq == 1000_GBq);
-	TEST(1_GBq == 1000_MBq);
-	TEST(1_MBq == 1000_kBq);
-	TEST(1_kBq == 1000_Bq);
-	// equivalent dose (H) and effective dose (E) in...
+	TEST( 1_nHz == 0.001_uHz);
+	// radioactive activity in...
+	TEST( 1_TBq == 1000_GBq );
+	TEST( 1_GBq == 1000_MBq );
+	TEST( 1_MBq == 1000_kBq );
+	TEST( 1_kBq == 1000_Bq  );
+	TEST( 1_Bq  == hertz(1) );
+	// equivalent dose and effective dose in...
 	TEST(1_Sv  == 1000_mSv);
 	TEST(1_mSv == 1000_uSv);
 	// mass per area in...
 	TEST(1_t_per_m2 == 1000_kg_per_m2);
 	// mass per volume in...
 	TEST(1_t_per_m3 == 1000_kg_per_m3);
-	// electric potential (U) in...
-	TEST(1_GV == 1000_MV);
-	TEST(1_MV == 1000_kV);
-	TEST(1_kV == 1000_V);
-	TEST(1_V  == 1000_mV);
-	TEST(1_V  == volts(1));
-	TEST(1_mV == 1000_uV);
-	// electric resistance (R) in...
-	TEST(1_GOhm == 1000_MOhm);
-	TEST(1_MOhm == 1000_kOhm);
-	TEST(1_kOhm == 1000_Ohm);
-	TEST(1_Ohm  == 1000_mOhm);
-	TEST(1_Ohm  == ohms(1));
-	TEST(1_mOhm == 1000_uOhm);
-	// electric conductance (G) in...
+	// electric potential in...
+	TEST( 1_TV == 1000_GV  );
+	TEST( 1_GV == 1000_MV  );
+	TEST( 1_MV == 1000_kV  );
+	TEST( 1_kV == 1000_V   );
+	TEST( 1_V  == 1000_mV  );
+	TEST( 1_V  == volts(1) );
+	TEST( 1_mV == 0.001_V  );
+	TEST( 1_uV == 0.001_mV );
+	SAME( 1_nV,   0.001_uV );
+	SAME( 1_pV,   0.001_nV );
+	// electric resistance in...
+	TEST( 1_GOhm == 1000_MOhm );
+	TEST( 1_MOhm == 1000_kOhm );
+	TEST( 1_kOhm == 1000_Ohm  );
+	TEST( 1_Ohm  == 1000_mOhm );
+	TEST( 1_Ohm  == ohms(1)   );
+	TEST( 1_mOhm == 1000_uOhm );
+	// electric conductance in...
 	TEST(1_MS == 1000_kS);
 	TEST(1_kS == 1000_S);
 	TEST(1_S  == 1000_mS);
 	TEST(1_mS == 1000_uS);
-	// electric conductivity (σ) in...
+	// electric conductivity in...
 	TEST(1_MS_per_m == 1000_kS_per_m);
 	TEST(1_kS_per_m == 1000_S_per_m);
-	// electric charge (Q) in...
-	TEST(1_GAh == 1000_MAh);
-	TEST(1_MAh == 1000_kAh);
-	TEST(1_kAh == 1000_Ah);
-	TEST(1_Ah  == 1000_mAh);
-	TEST(1_mAh == 1000_uAh);
-	// electric capacitance (C) in...
-	TEST(1_F  == 1000_mF);
-	TEST(1_mF == 1000_uF);
-	TEST(1_nF == 1000_pF);
-	// electric inductance (L) in...
-	TEST(1_H   == 1000_mH);
-	TEST(1_mH  == 1000_uH);
-	// magnetic field (B) in...
-	TEST(1_T  == 1000_mT);
-	TEST(1_T  == teslas(1));
-	TEST(1_mT == 1000_uT);
-	// energy (E) in...
+	// electric charge in...
+	TEST( 1_PAh == 1000_TAh );
+	TEST( 1_TAh == 1000_GAh );
+	TEST( 1_GAh == 1000_MAh );
+	TEST( 1_MAh == 1000_kAh );
+	TEST( 1_kAh == 1000_Ah  );
+	TEST( 1_Ah  == ampere_hours(1));
+	TEST( 1_mAh == 0.001_Ah );
+	TEST( 1_uAh == 0.001_mAh);
+	SAME( 1_nAh,   0.001_uAh);
+	SAME( 1_pAh,   0.001_nAh);
+	// electric capacitance in...
+	TEST( 1_F  == farads(1));
+	TEST( 1_mF == 0.001_F  );
+	TEST( 1_uF == 0.001_mF );
+	SAME( 1_nF,   0.001_uF );
+	SAME( 1_pF,   0.001_nF );
+	// electric inductance in...
+	TEST( 1_H   == henrys(1));
+	TEST( 1_mH  == 0.001_H  );
+	TEST( 1_uH  == 0.001_mH );
+	SAME( 1_nH,    0.001_uH );
+	SAME( 1_pH,    0.001_nH );
+	// magnetic field in...
+	TEST( 1_kT == 1000_T   );
+	TEST( 1_T  == teslas(1));
+	TEST( 1_mT == 0.001_T  );
+	TEST( 1_uT == 0.001_mT );
+	SAME( 1_nT,   0.001_uT );
+	SAME( 1_pT,   0.001_nT );
+	// energy in...
 	TEST( 1_PJ == 1000_TJ );
 	TEST( 1_TJ == 1000_GJ );
 	TEST( 1_GJ == 1000_MJ );
@@ -188,33 +209,47 @@ namespace si {
 	TEST( 1_kJ == 1000_J  );
 	TEST( 1_J  == joules(1));
 	TEST( 1_mJ == 0.001_J );
-	// active power (P) in...
+	// active power in...
 	TEST( 1_TW == 1000_GW );
 	TEST( 1_GW == 1000_MW );
 	TEST( 1_MW == 1000_kW );
 	TEST( 1_kW == 1000_W  );
-	TEST( 1_W  == 1000_mW );
 	TEST( 1_W  == watts(1));
 	TEST( 1_mW == 0.001_W );
 	TEST( 1_uW == 0.001_mW);
-	// pressure (p) in...
-	TEST(1_MPa == 1000_kPa);
-	TEST(1_kPa == 1000_Pa);
-	TEST(1_Pa  == 1000_mPa);
-	TEST(1_Pa  == pascals(1));
-	TEST(1_mPa == 1000_uPa);
-	// force (F) in...
-	TEST(1_GN == 1000_MN);
-	TEST(1_MN == 1000_kN);
-	TEST(1_kN == 1000_N);
-	TEST(1_N  == 1000_mN);
-	TEST(1_N  == newtons(1));
-	TEST(1_mN == 1000_uN);
+	SAME( 1_nW,   0.001_uW);
+	SAME( 1_pW,   0.001_nW);
+	// pressure in...
+	TEST( 1_TPa == 1000_GPa );
+	TEST( 1_GPa == 1000_MPa );
+	TEST( 1_MPa == 1000_kPa );
+	TEST( 1_kPa == 1000_Pa  );
+	TEST( 1_Pa  == pascals(1));
+	TEST( 1_mPa == 0.001_Pa );
+	TEST( 1_uPa == 0.001_mPa);
+	SAME( 1_nPa,   0.001_uPa);
+	SAME( 1_pPa,   0.001_nPa);
+	// force in...
+	TEST( 1_ZN == 1000_EN );
+	TEST( 1_EN == 1000_PN );
+	TEST( 1_PN == 1000_TN );
+	TEST( 1_TN == 1000_GN );
+	TEST( 1_GN == 1000_MN );
+	TEST( 1_MN == 1000_kN );
+	TEST( 1_kN == 1000_N  );
+	TEST( 1_N  == newtons(1));
+	TEST( 1_mN == 0.001_N );
+	TEST( 1_uN == 0.001_mN);
+	SAME( 1_nN,   0.001_uN);
+	SAME( 1_pN,   0.001_nN);
 	// luminous flux per area in...
-	TEST(1_klx == 1000_lx);
-	TEST(1_lx  == 1000_mlx);
-	TEST(1_lx  == lux(1));
-	TEST(1_mlx == 1000_ulx);
+	TEST( 1_klx == 1000_lx  );
+	TEST( 1_lx  == 1000_mlx );
+	TEST( 1_lx  == lux(1)   );
+	TEST( 1_mlx == 0.001_lx );
+	TEST( 1_ulx == 0.001_mlx);
+	SAME( 1_nlx,   0.001_ulx);
+	SAME( 1_plx,   0.001_nlx);
   }
 
   inline void check_astronomical_units() {
@@ -315,23 +350,25 @@ namespace si {
 
   inline void check_various_units() {
 	// pressure in...
-	TEST( 1_bar  == 1000_mbar );
-	TEST( 1_kbar == 1000_bar  );
-	TEST( 1_Mbar == 1000_kbar );
 	TEST( 1_Gbar == 1000_Mbar );
+	TEST( 1_Mbar == 1000_kbar );
+	TEST( 1_kbar == 1000_bar  );
+	TEST( 1_bar  == 1000_mbar );
+	TEST( 1_mbar == 0.001_bar );
 	// temperature in...
-	SAME( 0_degC, 273.15_K );
-	SAME( 0_degC, 32.0_degF );
+	SAME( 0_degC, 273.15_K    );
+	SAME( 0_degC, 32.0_degF   );
 	SAME( 491.67_degR, 273.15_K );
   }
 
   inline void check_functions_and_templates() {
+	// abs()...
 	TEST(abs(-3.5_m) == 3.5_m);
 	TEST(abs(-1_m)   == 1_m);
 	TEST(abs(0_m)    == 0_m);
 	TEST(abs(1_m)    == 1_m);
 	TEST(abs(5.6_m)  == 5.6_m);
-
+	// square()...
 	TEST(square(-3_m) == 9_m2);
 	TEST(square(-1_m) == 1_m2);
 	TEST(square(-.5_m)== .25_m2);
@@ -339,9 +376,7 @@ namespace si {
 	TEST(square(.5_m) == .25_m2);
 	TEST(square(1_m)  == 1_m2);
 	TEST(square(3_m)  == 9_m2);
-
-	// static_assert(sqrt(9_m2) == 3_m);
-
+	// cube()...
 	TEST(cube(-3_m) == -27_m3);
 	TEST(cube(-1_m) == -1_m3);
 	TEST(cube(-.5_m)== -0.125_m3);
@@ -349,9 +384,7 @@ namespace si {
 	TEST(cube(.5_m) == 0.125_m3);
 	TEST(cube(1_m)  == 1_m3);
 	TEST(cube(3_m)  == 27_m3);
-
-	// static_assert(cbrt(27_m3) == 3_m);
-
+	// clamp()...
 	TEST(clamp(-2_m, -1_m,1_m) == -1_m);
 	TEST(clamp(-1_m, 0_m,1_m) == 0_m);
 	TEST(clamp(-1_m, 1_m,2_m) == 1_m);
