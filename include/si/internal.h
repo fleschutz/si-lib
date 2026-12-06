@@ -231,30 +231,22 @@ namespace si {
 		struct unit;
 
 		template <class T>
-		struct dimension_of {
-			using type = dimensionless;
-		};
+		struct dimension_of { using type = dimensionless; };
 
-		template <long Length, long Mass, long Time, long Temperature, long Current, long Substance, long Intensity, long Digital>
-		struct dimension_of<dimension<Length, Mass, Time, Temperature, Current, Substance, Intensity, Digital>> {
-			using type = dimension<Length, Mass, Time, Temperature, Current, Substance, Intensity, Digital>;
+		template <long lenExp, long massExp, long timeExp, long tempExp, long currExp, long substExp, long lumExp, long dataExp>
+		struct dimension_of<dimension<lenExp, massExp, timeExp, tempExp, currExp, substExp, lumExp, dataExp>> {
+			using type = dimension<lenExp, massExp, timeExp, tempExp, currExp, substExp, lumExp, dataExp>;
 		};
 
 		template <class Dimension, class T>
-		struct dimension_of<quantity<Dimension, T>> {
-			using type = Dimension;
-		};
+		struct dimension_of<quantity<Dimension, T>> { using type = Dimension; };
 
 		template <class Dimension, class Ratio>
-		struct dimension_of<unit<Dimension, Ratio>> {
-			using type = Dimension;
-		};
+		struct dimension_of<unit<Dimension, Ratio>> { using type = Dimension; };
 
-		// Resolves to the dimension of anything that might have a dimension (types with no dimension end up with dimensionless)
 		template <class T>
 		using dimension_of_t = typename dimension_of<std::decay_t<T>>::type;
 
-		// Checks whether the given type is/has dimensionless
 		template <class T>
 		SI_INLINE_CONSTEXPR bool is_dimensionless_v = std::is_same_v<dimensionless, dimension_of_t<T>>;
 
