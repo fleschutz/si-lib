@@ -23,7 +23,7 @@ void speed_examples() {
     cout << fall_time << endl;
 
 
-    cout << " 3. How long does the download of GTA 6 (212GB) take at 100Mbit/s? ";
+    cout << " 3. How long takes the download of GTA 6 (212GB) at 100Mbit/s? ";
     auto file_size       = 212_GB;
     auto download_speed  = 100_Mbit_per_s;
     cout << (file_size / download_speed) << endl;
@@ -53,7 +53,7 @@ void speed_examples() {
     cout << wet_distance << " or " << to_equivalent(wet_distance) << endl;
 
 
-    cout << " 8. The sum of 1m/s + 1km/s + 1km/h + 1Mach + 1kn + 1mph + 1ft/min is... ";
+    cout << " 8. What's the sum of 1m/s + 1km/s + 1km/h + 1Mach + 1kn + 1mph + 1ft/min? ";
     velocity sum = 1_m_per_s + 1_km_per_s + 1_km_per_h + 1_Mach + 1_kn + 1_mi_per_h + 1_ft_per_min;
     cout << sum << " or " << to_equivalent(sum) << endl;
 

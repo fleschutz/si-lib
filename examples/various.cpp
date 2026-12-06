@@ -22,7 +22,7 @@ void various_examples() {
     cout << c << endl;
 
 
-    cout << " 3. The kinetic energy of a mid-size 5000lb SUV at 30mph is... ";
+    cout << " 3. What's the kinetic energy of a mid-size 5000lb SUV at 30mph? ";
     auto SUV_mass   = 5000_lb; 
     auto SUV_speed  = 30_mi_per_h;
     auto SUV_energy = kinetic_energy_formula(SUV_mass, SUV_speed);
@@ -36,7 +36,7 @@ void various_examples() {
     cout << Everest_gravity << endl;
 
 
-    cout << " 5. Donald Trump's body-mass index (BMI) is... ";
+    cout << " 5. What's Donald Trump's body-mass index (BMI)? ";
     auto Donalds_weight = 102_kg;
     auto Donalds_height = 190_cm;
     cout << BMI_formula(Donalds_weight, Donalds_height) << endl;
@@ -49,13 +49,13 @@ void various_examples() {
     cout << fuel_efficiency << " (per 100km)" << endl;
 
 
-    cout << " 7. The frequency and wavelength of the high 'c' music note is...";
+    cout << " 7. What's the frequency and wavelength of the high 'c' music note? ";
     auto high_c_frequency = 1046.5_Hz;
     auto wavelength       = wavelength_formula(constant::speed_of_sound, high_c_frequency);
     cout << high_c_frequency << " and " << wavelength << " or " << to_equivalent(wavelength) << endl;
 
 
-    cout << " 8. The population density on Earth (people per km² of land area) is... ";
+    cout << " 8. What's the population density on Earth (people per km² of land area)? ";
     dimensionless Earth_population  = 8.2e9;
     auto Earth_land_area            = 148'940'000_km2;
     auto population_density         = Earth_population / Earth_land_area;
@@ -82,14 +82,14 @@ void various_examples() {
     cout << si::to_string(glide_path) << endl;
 
 
-    cout << "12. The windchill temperature of 5°C air temperature at 55km/h wind is... ";
+    cout << "12. What's the windchill temperature of 5°C air temperature at 55km/h wind? ";
     auto air_temperature  = 5_degC;
     auto wind_speed       = 55_km_per_h;
     auto windchill_temp   = windchill_temperature_formula(air_temperature, wind_speed);
     cout << windchill_temp << " or " << to_equivalent(windchill_temp) << endl;
 
 
-    cout << "13. The surface area and volume of a 30cm x 1cm pizza is... ";
+    cout << "13. What's the surface area and volume of a 30cm x 1cm pizza? ";
     auto pizza_radius  = 30_cm / 2;
     auto pizza_height  = 1_cm;
     auto pizza_area    = area_of_circle_formula(pizza_radius);
@@ -97,7 +97,7 @@ void various_examples() {
     cout << pizza_area << " and " << pizza_volume << endl;
 
 
-    cout << "14. The filament length of a 750g PLA roll with 2.85mm diameter is... ";
+    cout << "14. What's the filament length of a 750g PLA roll with 2.85mm diameter? ";
     auto filament_weight    = 750_g;
     auto filament_diameter  = 2.85_mm;
     auto density_of_PLA     = 1.24_g_per_cm3;
@@ -106,7 +106,7 @@ void various_examples() {
     cout << filament_length << " or " << to_equivalent(filament_length) << endl;
 
 
-    cout << "15. The surface area and volume of a soccer ball is... ";
+    cout << "15. What's the surface area and volume of a soccer ball? ";
     auto ball_circumference  = 70_cm; // (69-71cm for FIFA ball size 5)
     auto ball_radius         = radius_of_circumference_formula(ball_circumference);
     auto ball_area           = area_of_sphere_formula(ball_radius);
@@ -114,7 +114,7 @@ void various_examples() {
     cout << ball_area << " and " << ball_volume << endl;
 
 
-    cout << "16. The lift force of an A380 wing at sea level with 284km/h rotation speed is... ";
+    cout << "16. What's the lift force of an A380 wing at sea level with 284km/h rotation speed? ";
     auto wing_surface              = 845_m2;
     dimensionless lift_coefficient = 1.3939;
     auto air_density               = 1.2250_kg_per_m3; // at sea level at 15°C (59°F)
@@ -123,14 +123,14 @@ void various_examples() {
     cout << lift_force << endl;
 
 
-    cout << "17. The sound intensity of a 1W loudspeaker in 1m distance is... ";
+    cout << "17. What's the sound intensity of a 1W loudspeaker in 1m distance? ";
     auto loudspeaker_power     = 1_W;
     auto loudspeaker_distance  = 1_m;
     auto sound_intensity       = sound_intensity_formula(loudspeaker_power, loudspeaker_distance);
     cout << sound_intensity << " or " << to_equivalent(sound_intensity) << endl;
 
 
-    cout << "18. The max diving time in salt water in 10m depth using a 10l bottle is... ";
+    cout << "18. What's the max diving time in salt water in 10m depth using a 10l bottle? ";
     auto average_breathing  = 20_l_per_min;
     auto bottle_volume      = 10_l;
     auto bottle_pressure    = 150_bar;
@@ -142,24 +142,24 @@ void various_examples() {
     cout << max_time << endl;
 
 
-    cout << "19. The sum of 1m + 1km + 1nmi + 1ft + 1in is... ";
+    cout << "19. What's the sum of 1m + 1km + 1nmi + 1ft + 1in? ";
     auto total_length = 1_m + 1_km + 1_nmi + 1_ft + 1_in;
     cout << total_length << endl;
 
 
-    cout << "20. The sum of 1 byte + 1kB + 1MB + ... + 1QB is... ";
+    cout << "20. What's the sum of 1 byte + 1kB + 1MB + ... + 1QB? ";
     auto byte_sum = 1_byte + 1_kB + 1_MB + 1_GB + 1_TB + 1_PB + 1_EB + 1_ZB + 1_YB + 1_RB + 1_QB;
     cout << byte_sum << endl;
 
 
-    cout << "21. The radar's geometrical horizon from 30ft height is... ";
+    cout << "21. What's the radar's geometrical horizon at 30ft height? ";
     auto Earth_radius         = 6371.009_km;
     auto Radar_station_height = 30_ft;
     auto distance             = sqrt((Earth_radius + Radar_station_height) * (Earth_radius + Radar_station_height) - Earth_radius * Earth_radius);
     cout << distance << " or " << to_equivalent(distance) << endl;
 
 
-    cout << "22. The details of a 10m x 1m oak timber log are... ";
+    cout << "22. What are the details of a 10m x 1m oak timber log? ";
     auto log_length     = 10_m;
     auto log_diameter   = 1_m;
     auto dry_oak_weight = 710_kg_per_m3; 
@@ -171,7 +171,7 @@ void various_examples() {
     cout << area << " area, " << volume << " volume, " << weight << " weight, " << power << endl;
 
 
-    cout << "23. The min cable wire size for 100m copper, 230V, 30A max are... ";
+    cout << "23. What's the min cable wire size for 100m copper, 230V, 30A max? ";
     auto conductor_resistivity  = 1.7241e-8_Ohm_m; // for copper
     auto cable_length           = 100_m;
     auto max_current            = 30_A;
@@ -180,7 +180,7 @@ void various_examples() {
     cout << A << endl;
 
 
-    cout << "24. The voltage of a capacitor (5V, 0.47µF, 4.7KOhm) after 10ms is... ";
+    cout << "24. What's the voltage of a capacitor (5V, 0.47µF, 4.7KOhm) after 10ms? ";
     auto CC   = 0.47_uF;
     auto V0   = 5_V;
     auto RR   = 4.7_kOhm;
@@ -189,7 +189,7 @@ void various_examples() {
     cout << V1 << endl;
 
 
-    cout << "25. The frequencies and wavelengths of all musical notes are... ";
+    cout << "25. What are the frequencies and wavelengths of all musical notes? ";
     for (auto& note : musical_notes) {
         auto wavelength = wavelength_formula(constant::speed_of_sound, note.frequency);
         cout << note.name << (char)('0' + note.octave) << "=" << note.frequency << "," << wavelength << " ";
@@ -197,7 +197,7 @@ void various_examples() {
     cout << endl;
 
 
-    cout << "26. The power of a 15PS motorcycle with 200kg weight is... ";
+    cout << "26. What's the power of a 15PS motorcycle with 200kg weight? ";
     auto engine_power           = 15_PS;
     auto motorcycle_mass        = 200_kg;
     auto power_to_weight_ratio  = motorcycle_mass / engine_power;
@@ -211,7 +211,7 @@ void various_examples() {
     cout << number_of_bottles << endl;
 
 
-    cout << "28. The AC voltages within a tenth second are... ";
+    cout << "28. What are the 220V AC voltages within a tenth second? ";
     for (auto time = 0_s; time < 0.1_s; time += 0.005_s) {
         auto peak_voltage = 220_V;
         auto sample_rate  = 50_Hz;
@@ -262,7 +262,7 @@ void various_examples() {
     cout << dist << " or " << to_equivalent(dist) << endl;
 
 
-    cout << "34. The nearest airport neighbours are...";
+    cout << "34. Who are the nearest airport neighbours? ";
     length nearestDistance = 999999_km;
     std::string nearest1 = "", nearest2 = "";
     for (const auto& airport1 : airports) { 
