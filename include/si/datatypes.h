@@ -8,9 +8,7 @@
   namespace detail { using _name ## _dimension = dimension<_lenExp, _massExp, _timeExp, _tempExp,                 \
                                                            _currExp, _substExp, _lumExp, _dataExp>; }             \
   template <class T> using _name ## _t = detail::quantity<detail:: _name ## _dimension, T>;                       \
-  using _name = _name ## _t<SIdouble>;                                                                            \
-  using _name ## 2 = _name ## _t<detail::vec2<SIdouble>>;                                                         \
-  using _name ## 3 = _name ## _t<detail::vec3<SIdouble>>
+  using _name = _name ## _t<SIdouble>
 
 namespace si {
 
