@@ -108,7 +108,7 @@ namespace si {
 
 	/// @brief Converts a time (t) into a string using SI units, e.g. "1.2 h".
 	FUNC std::string to_string(time t, const char* fmt = to_string_format) {
-		if (t <= -365.25_d || t >= 365.25_d) return _to(fmt, t / 365.25_d, "y");
+		if (t <= -365.25_d || t >= 365.25_d) return _to(fmt, t / 365.25_d, "yr");
 		if (t <= -1_w || t >= 1_w)           return _to(fmt, t / 1_w, "w");
 		if (t <= -2_d || t >= 2_d)           return _to(fmt, t / 1_d, "d");
 		if (t <= -2_h || t >= 2_h)           return _to(fmt, t / 1_h, "h");
@@ -447,29 +447,29 @@ namespace si {
 		return std::string(buf);
 	}
 	// base datatypes...
-	FUNC auto to_scientific(length n, const char* f=to_scientific_format) { return _sc(f, meters(n), "m"); }
-	FUNC auto to_scientific(time n, const char* f=to_scientific_format) { return _sc(f, seconds(n),"s");}
-	FUNC auto to_scientific(mass n, const char* f=to_scientific_format) { return _sc(f, kilograms(n),"kg");}
-	FUNC auto to_scientific(temperature n, const char* f=to_scientific_format) {return _sc(f, kelvins(n),"K");}
-	FUNC auto to_scientific(current n, const char* f=to_scientific_format) {return _sc(f, amperes(n),"A");}
-	FUNC auto to_scientific(substance n, const char* f=to_scientific_format) {return _sc(f, moles(n),"mol");}
-	FUNC auto to_scientific(luminous_intensity n, const char* f=to_scientific_format) {return _sc(f,candelas(n),"cd");}
-	FUNC auto to_scientific(data_size n, const char* f=to_scientific_format) {return _sc(f,bits(n),"bits");}
+	FUNC auto to_scientific(length n, const char* f=to_scientific_format) { return _sc(f, value(n), "m"); }
+	FUNC auto to_scientific(time n, const char* f=to_scientific_format) { return _sc(f, value(n),"s");}
+	FUNC auto to_scientific(mass n, const char* f=to_scientific_format) { return _sc(f, value(n),"kg");}
+	FUNC auto to_scientific(temperature n, const char* f=to_scientific_format) {return _sc(f, value(n),"K");}
+	FUNC auto to_scientific(current n, const char* f=to_scientific_format) {return _sc(f, value(n),"A");}
+	FUNC auto to_scientific(substance n, const char* f=to_scientific_format) {return _sc(f, value(n),"mol");}
+	FUNC auto to_scientific(luminous_intensity n, const char* f=to_scientific_format) {return _sc(f,value(n),"cd");}
+	FUNC auto to_scientific(data_size n, const char* f=to_scientific_format) {return _sc(f,value(n),"bits");}
 	// derived datatypes...
-	FUNC auto to_scientific(area n, const char* f=to_scientific_format) { return _sc(f, meters2(n),"m²");}
-	FUNC auto to_scientific(volume n, const char* f=to_scientific_format) { return _sc(f, meters3(n),"m³");}
-	FUNC auto to_scientific(velocity n, const char* f=to_scientific_format) { return _sc(f, m_per_s(n),"m/s");}
-	FUNC auto to_scientific(acceleration n, const char* f=to_scientific_format) { return _sc(f,m_per_s2(n),"m/s²");}
-	FUNC auto to_scientific(jerk n, const char* f=to_scientific_format) { return _sc(f,m_per_s3(n),"m/s³");}
-	FUNC auto to_scientific(force n, const char* f=to_scientific_format) { return _sc(f,newtons(n),"N");}
-	FUNC auto to_scientific(energy n, const char* f=to_scientific_format) { return _sc(f,newtonmeters(n),"Nm");}
-	FUNC auto to_scientific(frequency n, const char* f=to_scientific_format) { return _sc(f,hertz(n),"Hz");}
+	FUNC auto to_scientific(area n, const char* f=to_scientific_format) { return _sc(f, value(n),"m²");}
+	FUNC auto to_scientific(volume n, const char* f=to_scientific_format) { return _sc(f, value(n),"m³");}
+	FUNC auto to_scientific(velocity n, const char* f=to_scientific_format) { return _sc(f, value(n),"m/s");}
+	FUNC auto to_scientific(acceleration n, const char* f=to_scientific_format) { return _sc(f,value(n),"m/s²");}
+	FUNC auto to_scientific(jerk n, const char* f=to_scientific_format) { return _sc(f,value(n),"m/s³");}
+	FUNC auto to_scientific(force n, const char* f=to_scientific_format) { return _sc(f,value(n),"N");}
+	FUNC auto to_scientific(energy n, const char* f=to_scientific_format) { return _sc(f,value(n),"Nm");}
+	FUNC auto to_scientific(frequency n, const char* f=to_scientific_format) { return _sc(f,value(n),"Hz");}
 
 	// Template to_percent()
 	// ---------------------
 	template <typename T>
-	FUNC std::string to_percent(T part, T total, const char* fmt = to_percent_format) {
-		return _to(fmt, (part / total) * 100.0, "%");
+	FUNC std::string to_percent(T part, T total, const char* formatString = to_percent_format) {
+		return _to(formatString, (part / total) * 100.0, "%");
 	}
 
 	// Operator <<

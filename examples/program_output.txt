@@ -13,7 +13,7 @@
 
     === ASTRONOMY EXAMPLES ===
  1. The travel time of sun light to Earth is... 8.3 min
- 2. The travel time to Alpha Centauri at 10% the speed of light takes... 43.7 y
+ 2. The travel time to Alpha Centauri at 10% the speed of light takes... 43.7 yr
  3. The attractive force between Sun and Earth is... 35.4 ZN
  4. The attractive force between Earth and Moon is... 198.2 EN
  5. The impact energy of a 50m asteroid at 50,000km/h is... 15.8 PJ or 254.5 Hiroshima bombs
@@ -24,7 +24,7 @@
 11. The ballistic max height/range/flight time of a bullet fired 45° on Moon's surface is... 154.1 km, 616.5 km, 14.5 min
 12. The sum of the masses of all moons in the solar system is... 108103.9 Pt or 1.5 Moon masses
 13. The event horizon of our galaxy's black hole (Sagittarius A*) is... 12.7 Gm or 42.3 light-seconds (Schwarzschild radius)
-14. The exact Earth's orbital period around the Sun is... 1.0 y or 3.155763×10^7 s
+14. The exact Earth's orbital period around the Sun is... 1.0 yr or 3.155763×10^7 s
 15. Calculate the details of a 1250kg satellite in 7200km height... 7.4 km/s speed, laps Earth in 101.3 min, 7.7 m/s² centripetal acceleration, gravity pulls at 9.6 kN
 
     === VARIOUS EXAMPLES ===
