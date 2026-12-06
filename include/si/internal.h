@@ -216,6 +216,7 @@ namespace si {
 			static constexpr long substance = substanceExp;
 			static constexpr long luminous = luminousExp;
 			static constexpr long data = dataExp;
+			static constexpr const char* baseUnit = "m";
 		};
 
 		template <long Value>
@@ -551,9 +552,10 @@ namespace si {
 			SI_RETURN_QUANTITY(result_dimension, std::clamp(value(x), value(min), value(max)));
 		}
 
-		template <long Num, long Den>
+		// Provides compile-time rational arithmetic support.
+		template <long num, long denom = 1>
 		struct ratio {
-			static constexpr auto factor = static_cast<SIdouble>(Num) / Den;
+			static constexpr auto factor = static_cast<SIdouble>(num) / denom;
 		};
 
 		struct tag_celsius {};
