@@ -24,7 +24,7 @@ namespace si {
 	TEST( 1_km == 1000_m  );
 	TEST( 1_m  == meters(1));
 	TEST( 1_dm == 0.1_m   );
-	SAME( 1_cm == 0.1_dm  );
+	SAME( 1_cm,   0.1_dm  );
 	TEST( 1_mm == 0.1_cm  );
 	SAME( 1_um,   0.001_mm);
 	SAME( 1_nm,   0.001_um);
