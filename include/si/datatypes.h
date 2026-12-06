@@ -37,7 +37,6 @@ namespace si {
   TYPE(force,                  1, 1,-2, 0, 0, 0, 0, 0); // in newtons
   TYPE(energy,                 2, 1,-2, 0, 0, 0, 0, 0); // in newtonmeters
   TYPE(impulse,                1, 1,-1, 0, 0, 0, 0, 0); // in kilogram meters per second
-  TYPE(torque,                 2, 1,-2, 0, 0, 0, 0, 0); // in kilogram square meters per square second
   TYPE(pressure,              -1, 1,-2, 0, 0, 0, 0, 0); // in pascals
   TYPE(power,                  2, 1,-3, 0, 0, 0, 0, 0); // in watts
   TYPE(power_intensity,        0, 1,-3, 0, 0, 0, 0, 0); // in watts per square meter
