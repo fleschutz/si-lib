@@ -207,15 +207,8 @@ namespace si {
 		// the dimension(s) of a physical quantity, specified by it's dimensional exponents.
 		template <int lenExp, int massExp, int timeExp, int tempExp, int currExp, int substExp, int lumExp, int dataExp>
 		struct dimension {
-			static constexpr int length = lenExp;
-			static constexpr int mass = massExp;
-			static constexpr int time = timeExp;
-			static constexpr int temperature = tempExp;
-			static constexpr int current = currExp;
-			static constexpr int substance = substExp;
-			static constexpr int luminous = lumExp;
-			static constexpr int data = dataExp;
-			static constexpr const char* baseUnit = "m";
+			static constexpr int length = lenExp, mass = massExp, time = timeExp, temperature = tempExp,
+					     current = currExp, substance = substExp, luminous = lumExp, data = dataExp;
 		};
 
 		template <int Value>
