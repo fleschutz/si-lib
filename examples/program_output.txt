@@ -38,7 +38,7 @@
  8. What's the population density on Earth (people per km² of land area)? 55.1 /km²
  9. How much land area would be available for each person on Earth? 1.8 hm²
 10. Which radioactive chemical elements melt above 2500K? Technetium at 2703.2 K, Rutherfordium at 2673.2 K, 
-11. An aircraft glide path on final at 10NM distance in 3000ft height is... 2.8 °
+11. What's the glide path of an aircraft on final at 10mi distance in 3000ft height? 2.8 °
 12. What's the windchill temperature of 5°C air temperature at 55km/h wind? -1.6 °C or 29.1 °F
 13. What's the surface area and volume of a 30cm x 1cm pizza? 706.9 cm² and 706.9 ml
 14. What's the filament length of a 750g PLA roll with 2.85mm diameter? 94.8 m or 103.7 yd

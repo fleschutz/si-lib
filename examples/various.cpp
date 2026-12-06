@@ -75,7 +75,7 @@ void various_examples() {
     cout << endl;
 
 
-    cout << "11. An aircraft glide path on final at 10NM distance in 3000ft height is... ";
+    cout << "11. What's the glide path of an aircraft on final at 10mi distance in 3000ft height? ";
     auto distance_on_final = 10_nmi;
     auto height_on_final   = 3000_ft;
     auto glide_path        = glide_path_formula(distance_on_final, height_on_final);
