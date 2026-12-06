@@ -697,8 +697,8 @@ namespace si {
 
 	SI_INLINE_CONSTEXPR detail::zero_t zero;
 
-	template <class Dimension, long long numerator = 1, long long denumerator = 1>
-	using unit = detail::unit<detail::dimension_of_t<Dimension>, detail::ratio<numerator, denumerator>>;
+	template <class Dimension, long long num = 1, long long denom = 1>
+	using unit = detail::unit<detail::dimension_of_t<Dimension>, detail::ratio<num, denom>>;
 
 	using detail::abs;
 	using detail::normalize;
