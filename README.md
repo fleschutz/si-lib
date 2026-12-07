@@ -1,5 +1,5 @@
-si-lib: Physical Quantities and Units in C++
-============================================
+Safe Physical Quantities and Units in C++
+=========================================
 [![CMake on multiple platforms](https://github.com/fleschutz/si-lib/actions/workflows/cmake-multi-platform.yml/badge.svg)](https://github.com/fleschutz/si-lib/actions/workflows/cmake-multi-platform.yml)
 
 Apply physics and math in C++ correct, precise, and convenient. **Features of *si-lib* are:** 
