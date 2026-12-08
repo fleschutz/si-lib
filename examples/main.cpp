@@ -18,11 +18,11 @@ int main() {
 
     cheat_sheet();                          // in cheat_sheet.cpp
 
+    sandbox();                              // in sandbox.cpp
+
     speed_examples();                       // in speeds.cpp
 
     astronomy_examples();                   // in astronomy.cpp
 
     various_examples();                     // in various.cpp
-
-    sandbox();                              // in sandbox.cpp
 }

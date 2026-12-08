@@ -16,6 +16,8 @@ void sandbox() {
     let tile_area    = hallway_length * hallway_width;
     let color_area   = hallway_length * hallway_width + 2 * hallway_length * hallway_height;
 
-    write "Tiles needed: " << tile_area << " or " << to_equivalent(tile_area);
+	let one_tile     = 18_in * 18_in;
+
+	write "Tiles needed: " << tile_area / one_tile;
     write "Color needed: " << color_area << " or " << to_equivalent(color_area);
 }
