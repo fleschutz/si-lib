@@ -9,7 +9,7 @@ Apply physics and math in C++ correct, precise, and convenient. **Features of *s
 - **Top precision**: 64-bit floating point, CODATA 2022 constants, and calculations on SI base values only.
 - **Full speed:** no runtime overhead and conversions at compile-time.
 - **Support** for units in SI, Imperial, US, digital, astronomical, historical, and user-defined.
-- **Excellent** readability and with bundled literals, constants, formulas, and datasets (optional).
+- **Excellent** readability, easy to use, and contains literals, constants, formulas, and datasets (optional).
 - **Modern C++ 17:** header-only, light-weight (143KB), own namespace, no external dependencies.
 - **Cross-platform** support for Linux (clang/gcc, x86/arm) and Windows (VS2017-VS2026).
 
@@ -30,7 +30,7 @@ int main() {   using namespace si;
 
 |                       | Example                                   | Location                                       |
 | --------------------- | ----------------------------------------- | ---------------------------------------------- |
-| Namespace             | *si*                                      | (in all header files)                          |
+| Namespace             | *si::*                                    | (in all header files)                          |
 | Datatypes             | *mass*                                    | [<si/datatypes.h>](include/si/datatypes.h)     |
 | Units                 | *kilograms*                               | [<si/units.h>](include/si/units.h)             |
 | User-defined literals | *1_kg*                                    | [<si/literals.h>](include/si/literals.h)       |
