@@ -16,6 +16,7 @@ int main() {
     si::to_string_format = "%.1Lf %s";      // e.g. "1.2 m"
     si::to_equivalent_format  = "%.1Lf %s"; // e.g. "1.2 ft"
 
+    std::cout << "    === SANDBOX FOR EXPERIMENTS ===" << std::endl;
     sandbox();                              // in sandbox.cpp
 
     speed_examples();                       // in speeds.cpp
