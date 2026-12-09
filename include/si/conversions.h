@@ -1,5 +1,5 @@
 /// @file     <si/conversions.h>
-/// @brief    Provides conversion functions, e.g. to_string()
+/// @brief    Provides conversion functions, e.g. si::to_string()
 /// @details  Defines from_string(), to_string(), to_equivalent(), to_scientific(), to_percent(), and the operator <<.
 
 #pragma once
@@ -522,5 +522,4 @@ namespace si {
 
 } // end of namespace
 
-#undef parse
 #undef FUNC

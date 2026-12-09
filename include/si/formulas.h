@@ -4,7 +4,7 @@
 
 #pragma once
 #include <si/constants.h>
-#define FN [[nodiscard]] inline
+#define FUNC [[nodiscard]] inline
 
 namespace si { 
 
@@ -12,115 +12,115 @@ namespace si {
 	// ---------------
 
 	/// @brief Calculates the hypotenuse of a right triangle, based on Pythagorean equation: a² + b² = c² 
-	FN length hypotenuse_formula(length a, length b)
+	FUNC length hypotenuse_formula(length a, length b)
 	{
 		return si::sqrt(a*a + b*b);
 	}
 
 	/// @brief Calculates the angle in a right triangle from opposite (o) and hypotenuse (h).
-	FN angle angle1_in_triangle_formula(length o, length h)
+	FUNC angle angle1_in_triangle_formula(length o, length h)
 	{
 		return arcsin(o / h);
 	}
 
 	/// @brief Calculates the angle in a right triangle from adjacent (a) and hypotenuse (h).
-	FN angle angle2_in_triangle_formula(length a, length h)
+	FUNC angle angle2_in_triangle_formula(length a, length h)
 	{
 		return arccos(a / h);
 	}
 
 	/// @brief Calculates the angle in a right triangle from adjacent (a) and opposite (o).
-	FN angle angle3_in_triangle_formula(length a, length o)
+	FUNC angle angle3_in_triangle_formula(length a, length o)
 	{
 		return arctan(o / a);
 	}
 
 	/// @brief Calculates the area of a right triangle from base (b) and height (h).
-	FN area area_of_triangle_formula(length b, length h)
+	FUNC area area_of_triangle_formula(length b, length h)
 	{
 		return 0.5 * b * h;
 	}
 
 	/// @brief Calculates the perimeter of a rectangle from length (l) and base (b).
-	FN length perimeter_of_rectangle_formula(length l, length b)
+	FUNC length perimeter_of_rectangle_formula(length l, length b)
 	{
 		return 2. * (l + b);
 	}
 
 	/// @brief Calculates the area of a rectangle from length (l) and base (b).
-	FN area area_of_rectangle_formula(length l, length b)
+	FUNC area area_of_rectangle_formula(length l, length b)
 	{
 		return l * b;
 	}
 
 	/// @brief Calculates the perimeter of a square from length (a).
-	FN length perimeter_of_square_formula(length a)
+	FUNC length perimeter_of_square_formula(length a)
 	{
 		return 4. * a;
 	}
 
 	/// @brief Calculates the area of a square from length (a).
-	FN area area_of_square_formula(length a)
+	FUNC area area_of_square_formula(length a)
 	{
 		return a * a;
 	}
 
 	/// @brief Calculates the area of a trapezoid from base 1 (b1), base 2 (b2) and height (h).
-	FN area area_of_trapezoid_formula(length b1, length b2, length h)
+	FUNC area area_of_trapezoid_formula(length b1, length b2, length h)
 	{
 		return 0.5 * (b1 + b2) * h;
 	}
 
 	/// @brief Calculates the circumference of a circle from radius (r).
-	FN length circumference_of_circle_formula(length r)
+	FUNC length circumference_of_circle_formula(length r)
 	{
 		return constant::tau * r;
 	}
 
 	/// @brief Calculates the radius of a circle from circumference (c).
-	FN length radius_of_circumference_formula(length c)
+	FUNC length radius_of_circumference_formula(length c)
 	{
 		return c / constant::tau;
 	}
 
 	/// @brief Calculates the area of a circle from radius (r).
-	FN area area_of_circle_formula(length r)
+	FUNC area area_of_circle_formula(length r)
 	{
 		return constant::pi * r * r;
 	}
 
 	/// @brief Calculates the arc length of a circle from radius (r) and central angle (a).
-	FN length arc_length_formula(length r, angle a)
+	FUNC length arc_length_formula(length r, angle a)
 	{
 		return a * r; // full formula is: (a / 360°) * 2 * PI * r
 	}
 
 	/// @brief Calculates the perimeter of an ellipse from half the long axis (a) and half the short axis (b) (Ramanujan approximation).
-	FN length perimeter_of_ellipse_formula(length a, length b)
+	FUNC length perimeter_of_ellipse_formula(length a, length b)
 	{
 		return constant::pi * (3.*(a+b) - sqrt( (3.*a + b)*(a + 3.*b)) );
 	}
 
 	/// @brief Calculates the area of an ellipse from radius (a) and (b).
-	FN area area_of_ellipse_formula(length a, length b)
+	FUNC area area_of_ellipse_formula(length a, length b)
 	{
 		return constant::pi * a * b;
 	}
 
 	/// @brief Calculates the eccentricity of an ellipse from radius (a) and (b).
-	FN dimensionless eccentricity_of_ellipse_formula(length a, length b)
+	FUNC dimensionless eccentricity_of_ellipse_formula(length a, length b)
 	{
 		return std::sqrt(1.0 - (square(b) / square(a)));
 	}
 
 	/// @brief Calculates the latus rectum of an ellipse from radius (a) and (b).
-	FN length latus_rectum_of_ellipse_formula(length a, length b)
+	FUNC length latus_rectum_of_ellipse_formula(length a, length b)
 	{
 		return 2.0 * square(b) / a;
 	}
 
 	/// @brief Calculates the shortest distance between two points in 2D.
-	FN length distance_formula(length x1, length y1, length x2, length y2)
+	FUNC length distance_formula(length x1, length y1, length x2, length y2)
 	{
 		const length dx = x2 - x1;
 		const length dy = y2 - y1;
@@ -131,67 +131,67 @@ namespace si {
 	// ---------------
 
 	/// @brief Calculates the area of a cube from length (a).
-	FN area area_of_cube_formula(length a)
+	FUNC area area_of_cube_formula(length a)
 	{
 		return 6. * a * a;
 	}
 
 	/// @brief Calculates the volume of a cube from length (a).
-	FN volume volume_of_cube_formula(length a)
+	FUNC volume volume_of_cube_formula(length a)
 	{
 		return a * a * a;
 	}
 
 	/// @brief Calculates the area of a cylinder from radius (r) and height (h).
-	FN area area_of_cylinder_formula(length r, length h)
+	FUNC area area_of_cylinder_formula(length r, length h)
 	{
 		return constant::tau * r * (r + h);
 	}
 
 	/// @brief Calculates the volume of a cylinder based on radius (r) and height (h).
-	FN volume volume_of_cylinder_formula(length r, length h)
+	FUNC volume volume_of_cylinder_formula(length r, length h)
 	{
 		return constant::pi * square(r) * h;
 	}
 
 	/// @brief Calculates the surface area of a cone from radius (r) and slant height (s).
-	FN area area_of_cone_formula(length r, length s)
+	FUNC area area_of_cone_formula(length r, length s)
 	{
 		return constant::pi * r * r + constant::pi * r * s;
 	}
 
 	/// @brief Calculates the volume of a cone from radius (r) and height (h).
-	FN volume volume_of_cone_formula(length r, length h)
+	FUNC volume volume_of_cone_formula(length r, length h)
 	{
 		return (1./3.) * constant::pi * square(r) * h;
 	}
 
 	/// @brief Calculates the area of a sphere from radius (r).
-	FN area area_of_sphere_formula(length r)
+	FUNC area area_of_sphere_formula(length r)
 	{
 		return 2. * constant::tau * square(r);
 	}
 
 	/// @brief Calculates the volume of a sphere from radius (r).
-	FN volume volume_of_sphere_formula(length r)
+	FUNC volume volume_of_sphere_formula(length r)
 	{
 		return (4./3.) * constant::pi * r * r * r;
 	}
 
 	/// @brief Calculates the volume of an ellipsoid from half of axis (a), (b), and (c).
-	FN volume volume_of_ellipsoid_formula(length a, length b, length c)
+	FUNC volume volume_of_ellipsoid_formula(length a, length b, length c)
 	{
 		return (4./3.) * constant::pi * a * b * c;
 	}
 
 	/// @brief Calculates the volume of a prism from base area (A) and height (h).
-	FN volume volume_of_prism_formula(area A, length h)
+	FUNC volume volume_of_prism_formula(area A, length h)
 	{
 		return A * h;
 	}
 
 	/// @brief Calculates the distance between two lat/long coordinates on Earth (haversine formula).
-	FN length distance_on_sphere_formula(angle lat1, angle long1,
+	FUNC length distance_on_sphere_formula(angle lat1, angle long1,
                                            angle lat2, angle long2,
 			                               length radius = 6371.0088_km) // mean Earth radius, recommended by NOAA
 	{
@@ -208,49 +208,49 @@ namespace si {
 	// ---------------------------
 
 	/// @brief Calculates the average speed from distance and duration.
-	FN velocity average_speed_formula(length distance, time duration)
+	FUNC velocity average_speed_formula(length distance, time duration)
 	{
 		return distance / duration;
 	}
 
 	/// @brief Calculates the kinetic energy of a non-rotating object of mass (m) traveling at velocity (v).
-	FN energy kinetic_energy_formula(mass m, velocity v)
+	FUNC energy kinetic_energy_formula(mass m, velocity v)
 	{
 		return 0.5 * m * square(v);
 	}
 
 	/// @brief Calculates the free fall time from the given height.
-	FN time free_fall_time_formula(length height, acceleration gravity)
+	FUNC time free_fall_time_formula(length height, acceleration gravity)
 	{
 		return sqrt((2. * height) / gravity);
 	}
 
 	/// @brief Calculates the braking distance from initial speed (v0) to target speed (v1) with deceleration (d).
-	FN length braking_distance_formula(velocity v0, velocity v1, acceleration d)
+	FUNC length braking_distance_formula(velocity v0, velocity v1, acceleration d)
 	{
 		return (square(v0) - square(v1)) / (2.0 * d);
 	}
 
 	/// @brief Calculates the acceleration needed from initial speed (v0) to target speed (v1) within distance (d).
-	FN acceleration acceleration_for_distance_formula(velocity v0, velocity v1, length d)
+	FUNC acceleration acceleration_for_distance_formula(velocity v0, velocity v1, length d)
 	{
 		return (square(v1) - square(v0)) / (2.0 * d);
 	}
 
 	/// @brief Calculates the acceleration from change in velocity (delta_v) and time interval (delta_t).
-	FN acceleration acceleration_for_speed_formula(velocity delta_v, si::time delta_t)
+	FUNC acceleration acceleration_for_speed_formula(velocity delta_v, si::time delta_t)
 	{
 		return delta_v / delta_t;
 	}
 
 	/// @brief Calculates the final velocity based on initial velocity (i) with acceleration (a) for time (t).
-	FN velocity final_velocity_formula(velocity i, acceleration a, si::time t)
+	FUNC velocity final_velocity_formula(velocity i, acceleration a, si::time t)
 	{
 		return i + a * t;
 	}
 
 	/// @brief Calculates a pendulum's swing time based on its length (L) and local gravity (g).
-	FN time pendulum_period_formula(length L, acceleration g)
+	FUNC time pendulum_period_formula(length L, acceleration g)
 	{
 		return constant::tau * sqrt(L/g);
 	}
@@ -259,25 +259,25 @@ namespace si {
 	// ---------------------
 
 	/// @brief Calculates the revolutions per minute (RPM) from velocity (v) and wheel radius (r).
-	FN dimensionless wheel_rpm_formula(velocity v, length r)
+	FUNC dimensionless wheel_rpm_formula(velocity v, length r)
 	{
 		return v / (constant::tau * r) * 60_s;
 	}
 
 	/// @brief Calculates the wheel speed from wheel radius (r) and revolutions per minute (RPM).
-	FN velocity wheel_speed_formula(length r, dimensionless RPM)
+	FUNC velocity wheel_speed_formula(length r, dimensionless RPM)
 	{
 		return constant::tau * r * (RPM / 60_s);
 	}
 
 	/// @brief Calculates the turning radius of wheeled vehicles.
-	FN length turning_radius_of_vehicle_formula(length wheelbase, angle steering_angle, length tire_width)
+	FUNC length turning_radius_of_vehicle_formula(length wheelbase, angle steering_angle, length tire_width)
 	{
 		return wheelbase / sin(steering_angle) + tire_width / 2.0;
 	}
 
 	/// @brief Calculates the G-force when accelerating from v0 to v1 within the given time.
-	FN dimensionless acceleration_g_force_formula(velocity v0, velocity v1, time t)
+	FUNC dimensionless acceleration_g_force_formula(velocity v0, velocity v1, time t)
 	{
 		return (v1 - v0) / (t * constant::g_n);
 	}
@@ -286,79 +286,79 @@ namespace si {
 	// ---------------------
 
 	/// @brief Calculates the true airspeed (TAS).
-	FN velocity true_airspeed_formula(force lift_force, dimensionless lift_coefficient, area wing_surface, density air_density)
+	FUNC velocity true_airspeed_formula(force lift_force, dimensionless lift_coefficient, area wing_surface, density air_density)
 	{
 		return sqrt((2.0 * lift_force) / (lift_coefficient * wing_surface * air_density));
 	}
 
 	/// @brief Calculates the lift force of an aircraft wing.
-	FN force lift_force_of_wing_formula(dimensionless lift_coefficient, area wing_surface, density air_density, velocity true_air_speed)
+	FUNC force lift_force_of_wing_formula(dimensionless lift_coefficient, area wing_surface, density air_density, velocity true_air_speed)
 	{
 		return 0.5 * air_density * square(true_air_speed) * wing_surface * lift_coefficient;
 	}
 
 	/// @brief Calculates the Mach number from true airspeed (TAS) and local speed of sound.
-	FN dimensionless TAS_to_Mach_formula(velocity TAS, velocity local_speed_of_sound)
+	FUNC dimensionless TAS_to_Mach_formula(velocity TAS, velocity local_speed_of_sound)
 	{
 		return TAS / local_speed_of_sound;
 	}
 
 	/// @brief Calculates the true airspeed (TAS) from Mach number and local speed of sound.
-	FN velocity Mach_to_TAS_formula(dimensionless Mach, velocity local_speed_of_sound)
+	FUNC velocity Mach_to_TAS_formula(dimensionless Mach, velocity local_speed_of_sound)
 	{
 		return Mach * local_speed_of_sound;
 	}
 
 	/// @brief Calculates the dynamic-pressure from true airspeed (TAS) and local air density.
-	FN pressure dynamic_pressure_formula(velocity TAS, density local_air_density)
+	FUNC pressure dynamic_pressure_formula(velocity TAS, density local_air_density)
 	{
 		return 0.5 * local_air_density * square(TAS);
 	}
 
 	/// @brief Calculates the ground speed from true airspeed (TAS), wind speed (W), and angle (a) between wind and intended track.
-	FN velocity ground_speed_formula(velocity TAS, velocity W, angle a)
+	FUNC velocity ground_speed_formula(velocity TAS, velocity W, angle a)
 	{
 		return sqrt(square(TAS) - square(W) * sin2(a)) - W * cos(a);
 	}
 
 	/// @brief Calculates the glide path from horizontal distance (h) and vertical height change (v).
-	FN angle glide_path_formula(length h, length v)
+	FUNC angle glide_path_formula(length h, length v)
 	{
 		return atan2(v, h);
 	}
 
 	/// @brief Calculates the vertical speed from horizontal speed (s) and glide path (GP).
-	FN velocity vertical_speed_formula(velocity s, angle GP)
+	FUNC velocity vertical_speed_formula(velocity s, angle GP)
 	{
 		return s * -arctan(GP);
 	}
 
 	/// @brief Calculates the vertical height from horizontal distance (d) and glide path (GP).
-	FN length vertical_height_formula(length d, angle GP)
+	FUNC length vertical_height_formula(length d, angle GP)
 	{
 		return d * tan(GP);
 	}
 
 	/// @brief Calculates the glide ratio from horizontal distance (h) and altitude lost (a).
-	FN dimensionless glide_ratio_formula(length h, length a)
+	FUNC dimensionless glide_ratio_formula(length h, length a)
 	{
 		return h / a;
 	}
 
 	/// @brief Calculates the glide slope from vertical speed and horizontal speed.
-	FN dimensionless glide_slope_formula(velocity vertical_speed, velocity horizontal_speed)
+	FUNC dimensionless glide_slope_formula(velocity vertical_speed, velocity horizontal_speed)
 	{
 		return atan2(vertical_speed, horizontal_speed);
 	}
 
 	/// @brief Calculates the climb rate from ground speed (GS) and climb angle (a).
-	FN velocity climb_rate_formula(velocity GS, angle a)
+	FUNC velocity climb_rate_formula(velocity GS, angle a)
 	{
 		return sin(a) * GS;
 	}
 
 	/// @brief Calculates the turn radius from ground speed (GS) and bank angle (a).
-	FN length aircraft_turn_radius_formula(velocity GS, angle a)
+	FUNC length aircraft_turn_radius_formula(velocity GS, angle a)
 	{
 		return square(GS) / (constant::g_n * tan(a));
 	}
@@ -367,31 +367,31 @@ namespace si {
 	// ------------------------
 
 	/// @brief Calculates the gravitational potential energy of a mass (m) at height (h) based on gravity (e.g. on Earth).
-	FN energy gravitational_potential_energy_formula(mass m, length h, acceleration gravity)
+	FUNC energy gravitational_potential_energy_formula(mass m, length h, acceleration gravity)
 	{
 		return m * h * gravity;
 	}
 
 	/// @brief Calculates the attractive force between two bodies of masses (m1) and (m2) with distance (d) between their centres of mass.
-	FN force gravitational_attractive_force_formula(mass m1, mass m2, length d)
+	FUNC force gravitational_attractive_force_formula(mass m1, mass m2, length d)
 	{
 		return (constant::G * m1 * m2) / square(d);
 	}
 
 	/// @brief Calculates the escape velocity from a Mass (M) of body (e.g. a planet) with radius of body (r).
-	FN velocity gravitational_escape_velocity_formula(mass M, length r)
+	FUNC velocity gravitational_escape_velocity_formula(mass M, length r)
 	{
 		return sqrt((2.0 * constant::G * M) / r);
 	}
 
 	/// @brief Calculates the flattening factor (f) of an astronomical object from radius to equator (Re) and radius to pole (Rp).
-	FN dimensionless flattening_factor_formula(length Re, length Rp)
+	FUNC dimensionless flattening_factor_formula(length Re, length Rp)
 	{
 		return (Re - Rp) / Re;
 	}
 
 	/// @brief Calculates the theoretical local gravity at latitude (lat) and height above MSL (h).
-	FN acceleration local_gravity_formula(angle lat, length h)
+	FUNC acceleration local_gravity_formula(angle lat, length h)
 	{
 		auto IGF = 9.780327_m_per_s2 * (1.0 + 0.0053024 * sin2(lat) - 0.0000058 * sin2(2.0 * lat)); // International Gravity Formula
 		auto FAC = -3.086e-6_m_per_s2 * meters(h); // Free Air Correction
@@ -399,19 +399,19 @@ namespace si {
 	}
 
 	/// @brief Calculates the Schwarzschild radius of a black hole from it's mass (M).
-	FN length Schwarzschild_radius_formula(mass M)
+	FUNC length Schwarzschild_radius_formula(mass M)
 	{
 		return (2.0 * constant::G * M) / square(constant::c);
 	}
 
 	/// @brief Calculates the orbital period from the sum of the masses of the two bodies (M) and the orbit's semi-major axis (a).
-	FN si::time Keplers_third_law_formula(mass M, length a)
+	FUNC si::time Keplers_third_law_formula(mass M, length a)
 	{
 		return 2.0 * constant::pi * sqrt(cube(a) / (constant::G * M));
 	}
 
 	/// @brief Calculates the orbital distance from the sum of the masses of the two bodies (M) and the orbital period (T).
-	FN length Keplers_third_law_formula(mass M, time T)
+	FUNC length Keplers_third_law_formula(mass M, time T)
 	{
 		return root<3>( (constant::G * M * square(T)) / (4 * square(constant::pi)));
 	}
@@ -420,19 +420,19 @@ namespace si {
 	// ----------------
 
 	/// @brief Calculates the wavelength from velocity (v) and frequency (f).
-	FN length wavelength_formula(velocity v, frequency f)
+	FUNC length wavelength_formula(velocity v, frequency f)
 	{
 		return v / f;
 	}
 
 	/// @brief Calculates V(t) from peak voltage (V0), frequency (f), and time (t).
-	FN potential sine_wave_formula(potential V0, frequency f, si::time t)
+	FUNC potential sine_wave_formula(potential V0, frequency f, si::time t)
 	{
 		return V0 * sin(constant::tau * f * t);
 	}
 
 	/// @brief Calculates the speed of sound in air based on temperature (T).
-	FN velocity speed_of_sound_in_air_formula(temperature T)
+	FUNC velocity speed_of_sound_in_air_formula(temperature T)
 	{
 		double adiabatic_index = 1.4; // for air
 		auto M = 0.0289645_kg_per_mol; // molar mass of the gas
@@ -440,30 +440,30 @@ namespace si {
 	}
 
 	/// @brief Calculates the fluid pressure from density (p) in depth (h) and gravity (g).
-	FN pressure fluid_pressure_formula(density p, length h, acceleration g)
+	FUNC pressure fluid_pressure_formula(density p, length h, acceleration g)
 	{
 		return p * h * g;
 	}
 
 	/// @brief Calculates the drag force based on mass density of the fluid (p), flow velocity (u), drag coefficient (cd) and reference area (A).
-	FN force drag_in_fluid_formula(density p, velocity u, dimensionless cd, area A)
+	FUNC force drag_in_fluid_formula(density p, velocity u, dimensionless cd, area A)
 	{
 		return 0.5 * p * (u * u) * cd * A;
 	}
 
 	/// @brief Calculates the frequency of a chromatic music note.
-	FN frequency frequency_of_chromatic_note_formula(int note, int reference_note, frequency reference_frequency)
+	FUNC frequency frequency_of_chromatic_note_formula(int note, int reference_note, frequency reference_frequency)
 	{
 		return std::pow(std::pow(2., 1. / 12.), note - reference_note) * reference_frequency;
 	}
 
-	FN auto Newtons_motion_formula(length s0, velocity v0, acceleration a, time t)
+	FUNC auto Newtons_motion_formula(length s0, velocity v0, acceleration a, time t)
 	{
 		return s0 + v0 * t + 0.5 * a * t * t;
 	}
 
 	/// @brief Calculates the wind chill (feels like temperature, 2001 North American formula).
-	FN temperature windchill_temperature_formula(temperature air_temperature, velocity wind_speed)
+	FUNC temperature windchill_temperature_formula(temperature air_temperature, velocity wind_speed)
 	{
 		auto T = celsius(air_temperature); // dry-bulb air temperature in °C
 		auto V = wind_speed / 1_km_per_h;  // wind speed at 10 m in km/h
@@ -471,13 +471,13 @@ namespace si {
 	}
 
 	/// @ brief Calculates the wind speed 10m above the surface from Beaufort scale (0=calm to 12=hurricane) 
-	FN velocity Beaufort_wind_speed_formula(dimensionless B)
+	FUNC velocity Beaufort_wind_speed_formula(dimensionless B)
 	{
 		return m_per_s(0.836 * std::pow(B, 3./2.));
 	}
 
 	/// @brief Returns the temperature gradient per kilometer for the given geopotential altitude.
-	FN temperature temperature_gradient_formula(length altitude)
+	FUNC temperature temperature_gradient_formula(length altitude)
 	{
 		if (altitude <= 11_km)
 			return -6.5_K;
@@ -495,82 +495,82 @@ namespace si {
 	}
 
 	/// @brief Calculates the density of dry air.
-	FN density density_of_dry_air_formula(pressure air_pressure, temperature air_temperature)
+	FUNC density density_of_dry_air_formula(pressure air_pressure, temperature air_temperature)
 	{
 		return air_pressure / (constant::R_dry_air * air_temperature);
 	}
 
 	/// @brief Calculates the density from mass (m) and volume (V).
-	FN density density_formula(mass m, volume V)
+	FUNC density density_formula(mass m, volume V)
 	{
 		return m / V;
 	}
 
 	/// @brief Calculates the mass from density (p) and volume (V).
-	FN mass mass_formula(density p, volume V)
+	FUNC mass mass_formula(density p, volume V)
 	{
 		return p * V;
 	}
 
 	/// @brief Calculates the volume from mass (m) and density (p).
-	FN volume volume_formula(mass m, density p)
+	FUNC volume volume_formula(mass m, density p)
 	{
 		return m / p;
 	}
 
 	/// @brief Calculates the human body-mass index (BMI) from body mass (m) and standing height (h).
-	FN dimensionless BMI_formula(mass m, length h)
+	FUNC dimensionless BMI_formula(mass m, length h)
 	{
 		return (m / square(h)) / 1_kg_per_m2;
 	}
 
 	/// @brief Calculates the consumed electrical power of a current (I) and potential (U).
-	FN auto consumed_electrical_power_formula(current I, potential U)
+	FUNC auto consumed_electrical_power_formula(current I, potential U)
 	{
 		return I * U;
 	}
 
 	/// @brief Calculates the sound intensity of a sound source from a distance.
-	FN auto sound_intensity_formula(power power_of_sound_source, length distance_from_sound_source)
+	FUNC auto sound_intensity_formula(power power_of_sound_source, length distance_from_sound_source)
 	{
 		return power_of_sound_source / (2. * constant::tau * square(distance_from_sound_source));
 	}
 
 	/// @brief Calculates the max height of a bullet (without force of drag, wind, etc.), based on:
 	///        initial launch velocity (v0), initial height (h), launch angle (a), and gravitation (g).
-	FN length ballistic_max_height_formula(velocity v0, length h, angle a, acceleration g)
+	FUNC length ballistic_max_height_formula(velocity v0, length h, angle a, acceleration g)
 	{
 		return h + square(v0 * sin(a)) / (2.0 * g);
 	}
 
 	/// @brief Calculates the max range of a bullet (without force of drag, wind, etc.), based on:
 	///        initial launch velocity (v0), initial height (h), launch angle (a), and gravitation (g).
-	FN length ballistic_max_range_formula(velocity v0, length h, angle a, acceleration g)
+	FUNC length ballistic_max_range_formula(velocity v0, length h, angle a, acceleration g)
 	{
 		return ((v0 * sin(a) + sqrt(square(v0 * sin(a)) + 2.0 * g * h)) / g) * cos(a) * v0;
 	}
 
 	/// @brief Calculates the flight time of a bullet (without force of drag, wind, etc.), based on:
 	///        initial launch velocity (v0), initial height (h), launch angle (a), and gravitation (g).
-	FN time ballistic_travel_time_formula(velocity v0, length h, angle a, acceleration g)
+	FUNC time ballistic_travel_time_formula(velocity v0, length h, angle a, acceleration g)
 	{
 		return (v0 * sin(a) + sqrt(square(v0 * sin(a)) + 2.0 * g * h)) / g;
 	}
 
 	/// @brief Calculates the amount of energy absorbed (E) from a source of radiation by some material per mass (m).
-	FN specific_energy absorbed_dose_formula(energy E, mass m)
+	FUNC specific_energy absorbed_dose_formula(energy E, mass m)
 	{
 		return E / m;
 	}
 
 	/// @brief Calculates the wind turbine power output from air density (p), area of the disc (A), wind speed at hub height (v), and a ratio (0.35-0.45 for a good modern rot).
-	FN power wind_turbine_power_formula(density p, area A, velocity v, dimensionless Cp)
+	FUNC power wind_turbine_power_formula(density p, area A, velocity v, dimensionless Cp)
 	{
 		return 0.5 * p * A * cube(v) * Cp;
 	}
 
 	/// @brief Returns the minimum velocity in the given array.
-	FN velocity min_of_array(velocity arr[], int n)
+	FUNC velocity min_of_array(velocity arr[], int n)
 	{
 		if (n < 1)
 			return m_per_s(0);
@@ -582,7 +582,7 @@ namespace si {
 	}
 
 	/// @brief Returns the maximum velocity in the given array.
-	FN velocity max_of_array(velocity arr[], int n)
+	FUNC velocity max_of_array(velocity arr[], int n)
 	{
 		if (n < 1)
 			return m_per_s(0);
@@ -594,7 +594,7 @@ namespace si {
 	}
 
 	/// @brief Returns the average velocity in the given array.
-	FN velocity avg_of_array(velocity arr[], int n)
+	FUNC velocity avg_of_array(velocity arr[], int n)
 	{
 		if (n < 1)
 			return m_per_s(0);
@@ -605,7 +605,7 @@ namespace si {
 	}
 
 	/// @brief Returns the sum of all velocities in the given array.
-	FN velocity sum_of_array(velocity arr[], int n)
+	FUNC velocity sum_of_array(velocity arr[], int n)
 	{
 		velocity sum = m_per_s(0);
 		for (int i = 0; i < n; ++i)
@@ -630,4 +630,4 @@ namespace si {
 
 } // end of namespace
  
-#undef FN
+#undef FUNC
