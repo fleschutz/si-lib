@@ -1,5 +1,6 @@
 var NAVTREEINDEX4 =
 {
+"namespacesi_1_1detail.html#a968bd701e510d4389690ce5d26fe2892":[1,0,0,2,49],
 "namespacesi_1_1detail.html#aa0b1e21cdd632df146981ad2a5e4d89a":[1,0,0,2,65],
 "namespacesi_1_1detail.html#aa29df85a84c19bcba17c9a247c6a9169":[1,0,0,2,32],
 "namespacesi_1_1detail.html#aa86919eb2d10323ed478241bb1e67768":[1,0,0,2,47],
@@ -248,6 +249,5 @@ var NAVTREEINDEX4 =
 "structsi_1_1internal_1_1vec_3_013_00_01detail_1_1vec__trivally__constructible_3_01T_01_4_01_4.html":[1,0,0,1,5],
 "structsi_1_1internal_1_1vec_3_013_00_01detail_1_1vec__trivally__constructible_3_01T_01_4_01_4.html":[2,0,0,0,5],
 "structsi_1_1internal_1_1vec_3_013_00_01detail_1_1vec__trivally__constructible_3_01T_01_4_01_4.html#a1ebe001191e0e500c809c55fedac81bb":[1,0,0,1,5,0],
-"structsi_1_1internal_1_1vec_3_013_00_01detail_1_1vec__trivally__constructible_3_01T_01_4_01_4.html#a1ebe001191e0e500c809c55fedac81bb":[2,0,0,0,5,0],
-"structsi_1_1internal_1_1vec_3_013_00_01detail_1_1vec__trivally__constructible_3_01T_01_4_01_4.html#a460cde47708cc92af54faae82e9dd881":[1,0,0,1,5,6]
+"structsi_1_1internal_1_1vec_3_013_00_01detail_1_1vec__trivally__constructible_3_01T_01_4_01_4.html#a1ebe001191e0e500c809c55fedac81bb":[2,0,0,0,5,0]
 };

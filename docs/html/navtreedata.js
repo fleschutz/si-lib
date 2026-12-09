@@ -60,10 +60,10 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "annotated.html",
-"namespacesi.html#a332bba8fb232e7992a4563f254e98355",
-"namespacesi.html#a858549ce807a93b2baefd1554126ebed",
-"namespacesi.html#ad008ac28036c5e614cc2480bf972bad0",
-"namespacesi_1_1detail.html#aa0b1e21cdd632df146981ad2a5e4d89a",
+"namespacesi.html#a2e740c62e39c8ff3529091a4099cfede",
+"namespacesi.html#a81a573afed539e1d00d6a588739ff7de",
+"namespacesi.html#acccd59ebb7f618aef8c595e60885d70e",
+"namespacesi_1_1detail.html#a968bd701e510d4389690ce5d26fe2892",
 "structsi_1_1internal_1_1vec_3_013_00_01detail_1_1vec__trivally__constructible_3_01T_01_4_01_4.html#a460cde47708cc92af54faae82e9dd881"
 ];
 

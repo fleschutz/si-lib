@@ -7,5 +7,5 @@ var searchData=
   ['hertz_5fper_5fvolt_4',['hertz_per_volt',['../namespacesi.html#aebf1efacdb035e8692e13bec87841c26',1,'si']]],
   ['historic_2eh_5',['historic.h',['../historic_8h.html',1,'']]],
   ['hours_6',['hours',['../namespacesi.html#a6d6b3d6e31180509e2004ccec6a11518',1,'si']]],
-  ['hypotenuse_5fformula_7',['hypotenuse_formula',['../namespacesi.html#a6927e39291f382fbb86e5379efa0600a',1,'si']]]
+  ['hypotenuse_5fformula_7',['hypotenuse_formula',['../namespacesi.html#a116bbef303844e8ce69be661331ad7e9',1,'si']]]
 ];

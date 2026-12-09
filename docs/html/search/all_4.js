@@ -6,8 +6,8 @@ var searchData=
   ['deangle_3',['deangle',['../namespacesi_1_1detail.html#a89c947d1d9ad955ab0f7829d30331bd3',1,'si::detail::deangle()'],['../namespacesi.html#a89c947d1d9ad955ab0f7829d30331bd3',1,'si::deangle(const quantity&lt; Dimension, T &gt; &amp;x)']]],
   ['deca_4',['deca',['../namespacesi.html#afdccef55f2b52bc6839f1e77464854cf',1,'si']]],
   ['deci_5',['deci',['../namespacesi.html#a23a141b1fdfc29ae3fc113277ad82809',1,'si']]],
-  ['density_5fformula_6',['density_formula',['../namespacesi.html#a54e43332f920a5f3aa8970e9929ecd0f',1,'si']]],
-  ['density_5fof_5fdry_5fair_5fformula_7',['density_of_dry_air_formula',['../namespacesi.html#a8dfe302a3fe771d9a4a5cff0db0bb7a0',1,'si']]],
+  ['density_5fformula_6',['density_formula',['../namespacesi.html#ac3b0bd2dcef5a54bfea7dc83367de8cc',1,'si']]],
+  ['density_5fof_5fdry_5fair_5fformula_7',['density_of_dry_air_formula',['../namespacesi.html#a1e28e7e901d1b72fda0f6a606eceade6',1,'si']]],
   ['dim_5foperator_8',['DIM_OPERATOR',['../internal_8h.html#a4bff8ce91efbd22b27902b28de36de9f',1,'internal.h']]],
   ['dimension_9',['dimension',['../structsi_1_1detail_1_1dimension.html',1,'si::detail']]],
   ['dimension_3c_20value_2c_20value_2c_20value_2c_20value_2c_20value_2c_20value_2c_20value_2c_20value_20_3e_10',['dimension&lt; Value, Value, Value, Value, Value, Value, Value, Value &gt;',['../structsi_1_1detail_1_1dimension.html',1,'si::detail']]],
@@ -29,9 +29,9 @@ var searchData=
   ['dimension_5ftype_26',['dimension_type',['../structsi_1_1detail_1_1quantity.html#ae2b21966666c305601361f78bd8c3eee',1,'si::detail::quantity']]],
   ['dimensionless_27',['dimensionless',['../namespacesi.html#aba273f6c272de77e9478a9e4c3146285',1,'si::dimensionless'],['../namespacesi_1_1detail.html#a4b54713772b6c0e69342c1b3d00c2db1',1,'si::detail::dimensionless']]],
   ['distance_28',['distance',['../namespacesi_1_1internal.html#aa0315d3f07b4324382a7a72f2d1a6d48',1,'si::internal::distance(const vec2&lt; T &gt; &amp;a, const vec2&lt; U &gt; &amp;b)'],['../namespacesi_1_1internal.html#a2eb2f92ee22bc6253bff5c73795adfae',1,'si::internal::distance(const vec3&lt; T &gt; &amp;a, const vec3&lt; U &gt; &amp;b)'],['../namespacesi_1_1detail.html#ac8bfa4dbd1113f190f996d10f01b0255',1,'si::detail::distance()'],['../namespacesi.html#ac8bfa4dbd1113f190f996d10f01b0255',1,'si::distance(const quantity&lt; dimension&lt; 1, 0, 0, 0, 0, 0, 0, 0 &gt;, T &gt; &amp;a, const quantity&lt; dimension&lt; 1, 0, 0, 0, 0, 0, 0, 0 &gt;, T &gt; &amp;b)']]],
-  ['distance_5fformula_29',['distance_formula',['../namespacesi.html#a3950761bc3c14a005452fe9b9fafa49c',1,'si']]],
-  ['distance_5fon_5fsphere_5fformula_30',['distance_on_sphere_formula',['../namespacesi.html#a0f928026dee26fb0017aecdfca4e79e9',1,'si']]],
+  ['distance_5fformula_29',['distance_formula',['../namespacesi.html#a2511f3bd2c75e668d058eaabfeae33b8',1,'si']]],
+  ['distance_5fon_5fsphere_5fformula_30',['distance_on_sphere_formula',['../namespacesi.html#a9c14b2c4cb9737000e2f6325d89b88cb',1,'si']]],
   ['dot_31',['dot',['../namespacesi_1_1internal.html#ab283c94faf1f8dc0ee7385f4e3546d1d',1,'si::internal::dot(const vec2&lt; T &gt; &amp;lhs, const vec2&lt; U &gt; &amp;rhs)'],['../namespacesi_1_1internal.html#a66b477183095ba48517162c348b36850',1,'si::internal::dot(const vec3&lt; T &gt; &amp;lhs, const vec3&lt; U &gt; &amp;rhs)'],['../namespacesi_1_1detail.html#aa86919eb2d10323ed478241bb1e67768',1,'si::detail::dot()'],['../namespacesi.html#aa86919eb2d10323ed478241bb1e67768',1,'si::dot(const Lhs &amp;lhs, const Rhs &amp;rhs)']]],
-  ['drag_5fin_5ffluid_5fformula_32',['drag_in_fluid_formula',['../namespacesi.html#a6225d00d2b684b1da24cf4265d314572',1,'si']]],
-  ['dynamic_5fpressure_5fformula_33',['dynamic_pressure_formula',['../namespacesi.html#ad92d3c26946e70d176655f9fd5e13f25',1,'si']]]
+  ['drag_5fin_5ffluid_5fformula_32',['drag_in_fluid_formula',['../namespacesi.html#a8a20da05c590471411227a83ef121781',1,'si']]],
+  ['dynamic_5fpressure_5fformula_33',['dynamic_pressure_formula',['../namespacesi.html#ac186fd0e51f2a3dc15b6c39d8bac04d1',1,'si']]]
 ];

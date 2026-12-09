@@ -17,14 +17,14 @@ var searchData=
   ['vec_5ftrivally_5fconstructible_14',['vec_trivally_constructible',['../structsi_1_1internal_1_1detail_1_1vec__trivally__constructible.html',1,'si::internal::detail']]],
   ['vec_5fvalue_5ftype_15',['vec_value_type',['../structsi_1_1internal_1_1detail_1_1vec__value__type.html',1,'si::internal::detail']]],
   ['vec_5fvalue_5ftype_3c_20vec_5ftrivally_5fconstructible_3c_20t_20_3e_20_3e_16',['vec_value_type&lt; vec_trivally_constructible&lt; T &gt; &gt;',['../structsi_1_1internal_1_1detail_1_1vec__value__type_3_01vec__trivally__constructible_3_01T_01_4_01_4.html',1,'si::internal::detail']]],
-  ['vertical_5fheight_5fformula_17',['vertical_height_formula',['../namespacesi.html#ace6964ef61cb06e8565f727b20a3cc83',1,'si::vertical_height_formula(length d, angle GP)'],['../namespacesi.html#a12a278fcd515c7432ce91ff434422920',1,'si::vertical_height_formula(angle glide_path, length horizontal_distance)']]],
-  ['vertical_5fspeed_5fformula_18',['vertical_speed_formula',['../namespacesi.html#afe27b95eeb1cd1b78e06b262cae2e5eb',1,'si']]],
+  ['vertical_5fheight_5fformula_17',['vertical_height_formula',['../namespacesi.html#aafb6a27f9214c7458efb63bdb64c4a84',1,'si']]],
+  ['vertical_5fspeed_5fformula_18',['vertical_speed_formula',['../namespacesi.html#aafbc0ffbeb5fbf63660b2a5bb110d185',1,'si']]],
   ['volts_19',['volts',['../namespacesi.html#a7d8f3572c4f8f3dc6820970036b242b1',1,'si']]],
-  ['volume_5fformula_20',['volume_formula',['../namespacesi.html#a2ae387ae0a5d0096f886a0520ae30d8f',1,'si']]],
-  ['volume_5fof_5fcone_5fformula_21',['volume_of_cone_formula',['../namespacesi.html#ad94b470ebdfcb05e26c665b2f59d18f2',1,'si']]],
-  ['volume_5fof_5fcube_5fformula_22',['volume_of_cube_formula',['../namespacesi.html#aa187b2046f7b2b360670f80e64b32fab',1,'si']]],
-  ['volume_5fof_5fcylinder_5fformula_23',['volume_of_cylinder_formula',['../namespacesi.html#a3b49bb9f36fd6a26809fefecd325cb77',1,'si']]],
-  ['volume_5fof_5fellipsoid_5fformula_24',['volume_of_ellipsoid_formula',['../namespacesi.html#a6ac27fe44cc983901787c633c0258236',1,'si']]],
-  ['volume_5fof_5fprism_5fformula_25',['volume_of_prism_formula',['../namespacesi.html#ac11853b50f2730e515d8a8b2788bcdfe',1,'si']]],
-  ['volume_5fof_5fsphere_5fformula_26',['volume_of_sphere_formula',['../namespacesi.html#a23104a9e1397e7c4edb56b78b6ef3541',1,'si']]]
+  ['volume_5fformula_20',['volume_formula',['../namespacesi.html#aacac792db9716375b502cca1ad1f57bb',1,'si']]],
+  ['volume_5fof_5fcone_5fformula_21',['volume_of_cone_formula',['../namespacesi.html#ab58e73ee35be1b8cdd22777912fc0ffd',1,'si']]],
+  ['volume_5fof_5fcube_5fformula_22',['volume_of_cube_formula',['../namespacesi.html#abc34fcec942ab4a9f056d4eaad0bfbc7',1,'si']]],
+  ['volume_5fof_5fcylinder_5fformula_23',['volume_of_cylinder_formula',['../namespacesi.html#abbfc0351c1d1f522da2cd00c2616085e',1,'si']]],
+  ['volume_5fof_5fellipsoid_5fformula_24',['volume_of_ellipsoid_formula',['../namespacesi.html#a974eb909fb016d9538539d2810784f8f',1,'si']]],
+  ['volume_5fof_5fprism_5fformula_25',['volume_of_prism_formula',['../namespacesi.html#a51c42e7ff5d14cb9f27673f4c1acfc43',1,'si']]],
+  ['volume_5fof_5fsphere_5fformula_26',['volume_of_sphere_formula',['../namespacesi.html#adb269b77130870d2e228ee89e4898414',1,'si']]]
 ];

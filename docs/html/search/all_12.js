@@ -1,7 +1,7 @@
 var searchData=
 [
   ['radians_0',['radians',['../namespacesi.html#a3a9016cb16bde662a899daea4dc60889',1,'si']]],
-  ['radius_5fof_5fcircumference_5fformula_1',['radius_of_circumference_formula',['../namespacesi.html#aff797d23174e72bbcf1694642805f977',1,'si']]],
+  ['radius_5fof_5fcircumference_5fformula_1',['radius_of_circumference_formula',['../namespacesi.html#a7e22ca68d7f8960c3605130f7ad1c2de',1,'si']]],
   ['ratio_2',['ratio',['../structsi_1_1detail_1_1ratio.html',1,'si::detail']]],
   ['ratio_5fproduct_3',['ratio_product',['../structsi_1_1detail_1_1ratio__product.html',1,'si::detail']]],
   ['ratio_5fquotient_4',['ratio_quotient',['../structsi_1_1detail_1_1ratio__quotient.html',1,'si::detail']]],

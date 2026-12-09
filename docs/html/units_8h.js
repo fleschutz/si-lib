@@ -7,6 +7,7 @@ var units_8h =
     [ "si::arctan", "namespacesi.html#a53e1b69e95ab06a7bd903f039c44e0ab", null ],
     [ "si::atan2", "namespacesi.html#af1e4eb447f2c61db29077be34999620f", null ],
     [ "si::atan2", "namespacesi.html#a81a573afed539e1d00d6a588739ff7de", null ],
+    [ "si::atan2", "namespacesi.html#a0da56541a0f06f582903c68d451dcf37", null ],
     [ "si::clamp", "namespacesi.html#a50291ece69c501e57f4d9b61e845910e", null ],
     [ "si::cos", "namespacesi.html#a5dbcdf4bf2994c6abdf29147a75cf8eb", null ],
     [ "si::cos2", "namespacesi.html#a58c4cbf64f64226d7e16660fc2a9611a", null ],
