@@ -8,7 +8,8 @@ using namespace si;
 
 void astronomy_examples() {
 
-    cout << "    === ASTRONOMY EXAMPLES ===" << endl;
+    cout << endl << "    === ASTRONOMY EXAMPLES ===" << endl;
+
     cout << " 1. What's the travel time of sun light to Earth? ";
     cout << (Earth.mean_distance_to_Sun / constant::c) << endl;
 
@@ -106,7 +107,7 @@ void astronomy_examples() {
     auto orbital_period      = (2. * constant::pi * orbital_radius) / orbital_speed;
     auto centripetal_accel   = square(orbital_speed) / orbital_radius;
     auto gravitational_force = satellite_mass * centripetal_accel;
-    cout << orbital_speed << " speed, laps Earth in " << orbital_period << ", " << centripetal_accel << " centripetal acceleration, Earth gravity pulls at " << gravitational_force << endl << endl;
+    cout << orbital_speed << " speed, laps Earth in " << orbital_period << ", " << centripetal_accel << " centripetal acceleration, Earth gravity pulls at " << gravitational_force << endl;
 
 
 //    cout << "15. Which exoplanets are life-friendly and quite near? ";

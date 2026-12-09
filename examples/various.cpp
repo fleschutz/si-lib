@@ -8,7 +8,7 @@ using namespace si;
 
 void various_examples() {
 
-    cout << "    === VARIOUS EXAMPLES ===" << endl;
+    cout << endl << "    === VARIOUS EXAMPLES ===" << endl;
 
     mass m   = 1_kg;
     energy E = m * square(constant::c);
@@ -204,7 +204,7 @@ void various_examples() {
     cout << engine_power << " and " << power_to_weight_ratio << endl;
 
 
-    cout << "27. How many wine bottles are needed for 1 hectoliter? ";
+    cout << "27. How many wine bottles (750ml) are needed for 1 hectoliter? ";
     auto total_volume       = 1_hl;
     auto volume_per_bottle  = 750_ml;
     auto number_of_bottles  = total_volume / volume_per_bottle;
@@ -277,5 +277,5 @@ void various_examples() {
             nearest2 = airport2.name;
         }
     }
-    cout << nearest1 << " and " << nearest2 << " with only " << nearestDistance << " in between" << endl << endl;
+    cout << nearest1 << " and " << nearest2 << " with only " << nearestDistance << " in between" << endl;
 }

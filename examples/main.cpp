@@ -16,8 +16,6 @@ int main() {
     si::to_string_format = "%.1Lf %s";      // e.g. "1.2 m"
     si::to_equivalent_format  = "%.1Lf %s"; // e.g. "1.2 ft"
 
-    cheat_sheet();                          // in cheat_sheet.cpp
-
     sandbox();                              // in sandbox.cpp
 
     speed_examples();                       // in speeds.cpp
@@ -25,4 +23,6 @@ int main() {
     astronomy_examples();                   // in astronomy.cpp
 
     various_examples();                     // in various.cpp
+
+    cheat_sheet();                          // in cheat_sheet.cpp
 }

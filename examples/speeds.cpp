@@ -8,7 +8,7 @@ using namespace si;
 
 void speed_examples() {
 
-    cout << "    === SPEED EXAMPLES ===" << endl;
+    cout << endl << endl << "    === SPEED EXAMPLES ===" << endl;
 
     cout << " 1. What was the average speed of Sabastian Sawe's marathon world record? ";
     auto marathon_distance = 42.195_km;
@@ -72,6 +72,5 @@ void speed_examples() {
     for (; downloaded < total; downloaded += 100_MB, duration += 1_s) {
 	    cout << to_percent(downloaded, total) << ", ";
     }
-    cout << downloaded << " downloaded in " << duration << endl << endl;
-
+    cout << downloaded << " downloaded in " << duration << endl;
 }

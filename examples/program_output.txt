@@ -1,4 +1,7 @@
-42.0 m
+
+    === SANDBOX FOR EXPERIMENTS ===
+We need 20 tiles and color for 23.7 m² or 28.3 yd²
+
     === SPEED EXAMPLES ===
  1. What was the average speed of Sabastian Sawe's marathon world record? 21.2 km/h or 13.2 mph
  2. What's the free-fall time from Burj Khalifa tower (2716ft)? 13.0 s
@@ -62,8 +65,4 @@
 32. What's the data density of a 4GB/8platter/2.5'' hardisk? 16.4 MB/cm²
 33. What's the direct distance between Singapore and Tokyo? 5311.2 km or 3300.2 mi
 34. Who are the nearest airport neighbours? Confer's Place Airport and Dick's Strip with only 30.0 m in between
-
-
-    === SANDBOX FOR YOUR EXPERIMENTS ===
-Tiles needed: 4.2 m² or 5.0 yd²
-Color needed: 23.7 m² or 28.3 yd²
+42.0 m
