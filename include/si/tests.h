@@ -1,7 +1,7 @@
 /// @file      <si/tests.h>
 /// @brief     Contains 350+ unit tests
-/// @details   The unit tests are executed at compile-time and on each commit by GitHub actions.
-///            Categories are: base units, derived units, astronomical units, Imperial units, digital data units, angles, ratios, various, functions and templates, SI prefixes, and some feature.
+/// @details   It gets executed at compile-time and on each commit by GitHub actions.
+///            Categories are: SI base units, SI derived units, astronomical units, Imperial units, data units, angles, ratios, various, functions and templates, SI prefixes, and some feature.
 
 #pragma once
 #include <cassert>
@@ -100,25 +100,25 @@ namespace si {
 	TEST( 1_mm2 == 1_mm * 1_mm );
 	// volume in...
 	TEST( 1_km3 == 1_km * 1_km * 1_km );
-	TEST( 1_km3 == 1e9_m3 );
-	TEST( 1_m3  == 1_m * 1_m * 1_m );
-	TEST( 1_m3  == meters3(1) );
-	TEST( 1_m3  == 1e6_cm3 );
-	TEST( 1_cm3 == 0.000'001_m3 );
-	SAME( 1_cm3,   1_cm * 1_cm * 1_cm);
+	TEST( 1_km3 == 1e9_m3             );
+	TEST( 1_m3  == 1_m * 1_m * 1_m    );
+	TEST( 1_m3  == meters3(1)         );
+	TEST( 1_m3  == 1e6_cm3            );
+	TEST( 1_cm3 == 0.000'001_m3       );
+	SAME( 1_cm3,   1_cm * 1_cm * 1_cm );
 	// velocity in...
-	TEST( 1_km_per_s == 1000_m_per_s );
-	TEST( 3.6_km_per_h == 1_m_per_s );
-	TEST( 1_km_per_h == 1_km / 1_h );
-	TEST( 1_km_per_h == 1000_m / 1_h );
-	TEST( 1_km_per_h == 1_km / 60_min );
+	TEST( 1_km_per_s == 1000_m_per_s    );
+	TEST( 3.6_km_per_h == 1_m_per_s     );
+	TEST( 1_km_per_h == 1_km / 1_h      );
+	TEST( 1_km_per_h == 1000_m / 1_h    );
+	TEST( 1_km_per_h == 1_km / 60_min   );
 	TEST( 1_km_per_h == 1000_m / 60_min );
-	TEST( 1_km_per_h == 1_km / 3600_s );
+	TEST( 1_km_per_h == 1_km / 3600_s   );
 	TEST( 1_km_per_h == 1000_m / 3600_s );
-	TEST( 1_km_per_h == 500_m / 1800_s );
+	TEST( 1_km_per_h == 500_m / 1800_s  );
 	// acceleration in...
-	TEST(1_km_per_s2 == 1000_m_per_s2);
-	TEST(0.001_km_per_s2 == 1_m_per_s2);
+	TEST(1_km_per_s2 == 1000_m_per_s2  );
+	TEST(0.001_km_per_s2 == 1_m_per_s2 );
 	// frequency in...
 	TEST( 1_EHz == 1000_PHz );
 	TEST( 1_PHz == 1000_THz );
@@ -162,13 +162,13 @@ namespace si {
 	TEST( 1_Ohm  == ohms(1)   );
 	TEST( 1_mOhm == 1000_uOhm );
 	// electric conductance in...
-	TEST(1_MS == 1000_kS);
-	TEST(1_kS == 1000_S);
-	TEST(1_S  == 1000_mS);
-	TEST(1_mS == 1000_uS);
+	TEST( 1_MS == 1000_kS );
+	TEST( 1_kS == 1000_S  );
+	TEST( 1_S  == 1000_mS );
+	TEST( 1_mS == 1000_uS );
 	// electric conductivity in...
-	TEST(1_MS_per_m == 1000_kS_per_m);
-	TEST(1_kS_per_m == 1000_S_per_m);
+	TEST( 1_MS_per_m == 1000_kS_per_m );
+	TEST( 1_kS_per_m == 1000_S_per_m  );
 	// electric charge in...
 	TEST( 1_PAh == 1000_TAh );
 	TEST( 1_TAh == 1000_GAh );
@@ -279,7 +279,7 @@ namespace si {
 	TEST( 1_degF== fahrenheit(1) );
   }
 
-  inline void check_digital_data_units() {
+  inline void check_data_units() {
 	// bits...
 	TEST(1_Ebit == 1000_Pbit);
 	TEST(1_Pbit == 1000_Tbit);
