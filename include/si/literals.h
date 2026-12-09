@@ -1,7 +1,6 @@
 /// @file     <si/literals.h>
-/// @brief    Defines 300+ user-defined literals, e.g. 24_h
-/// @details  User-defined literals (UDL) are supported since C++11.
-///           Categories are: SI base units, SI derived units, Imperial units, astronomical units, digital data units, and various.
+/// @brief    Defines 300+ user-defined literals (UDL), e.g. si::24_h
+/// @details  Categories are: SI base units, SI derived units, Imperial units, astronomical units, data units, various, and references (user-defined literals are supported since C++11).
 
 #pragma once
 #include <si/units.h>
@@ -11,8 +10,8 @@
 
 namespace si {
 
-  // SI Base Units
-  // -------------     (https://en.wikipedia.org/wiki/International_System_of_Units as of 2026)
+  // SI Base Units [1]
+  // ------------- 
 
   // SYMBOL FACTOR  BASE UNIT             EXAMPLE (sorting: big to small quantity)
   // -----------------------------------------------------------------------------
@@ -88,7 +87,7 @@ namespace si {
   UDL(_kcd,    1e3, candelas);            // 1_kcd (kilocandela)
   UDL( _cd,      1, candelas);            // 1_cd  (candela)
 
-  // SI Derived Units
+  // SI Derived Units [1]
   // ----------------
   // area in...
   UDL(_km2,    1e6, meters2);             // 1_km2 (square kilometer)
@@ -347,8 +346,8 @@ namespace si {
   UDL(_kg_per_W, 1, kg_per_watt);         // 1_kg_per_W (kg/W)
   UDL(_kg_per_kW,1e-3, kg_per_watt);      // 1_kg_per_kW (kg/kW)
 
-  // Imperial and US Units
-  // ---------------------      (https://en.wikipedia.org/wiki/Imperial_units as of 2026)
+  // Imperial and US Units [2]
+  // ---------------------
   // length in...
   UDL(_nmi,                         1852, meters); // 1_nmi   (nautical mile, about one arc minute)
   UDL(_mi,                     1'609.344, meters); // 1_mi    (statute mile, 1760 yd or 80 chains)
@@ -390,8 +389,8 @@ namespace si {
   // thermodynamic temperature in...
   UDL(_degF,                           1, fahrenheit); // 1_degF (°Fahrenheit absolute!)
 
-  // Astronomical Units
-  // ------------------       (IAU 2012, https://en.wikipedia.org/wiki/Astronomical_system_of_units)
+  // Astronomical Units  (IAU 2012) [3]
+  // ------------------
   UDL(_Gpc,     30'856'775'814'913'673e9, meters);   // 1_Gpc    (gigaparsec)
   UDL(_Mpc,     30'856'775'814'913'673e6, meters);   // 1_Mpc    (megaparsec)
   UDL(_kpc,     30'856'775'814'913'673e3, meters);   // 1_kpc    (kiloparsec)
@@ -407,8 +406,8 @@ namespace si {
   UDL(_Mearth,                 5.9722e24, kilograms);// 1_Mearth (Earth mass)
   UDL(_Mmoon,              7.34767309e22, kilograms);// 1_Mmoon  (Moon mass)
 
-  // Digital Data Units
-  // ------------------
+  // Data Units
+  // ----------
   // bits...
   UDL(_Ebit,                        1e18, bits); // 1_Ebit (exabit)
   UDL(_Pbit,                        1e15, bits); // 1_Pbit (petabit)
@@ -491,6 +490,12 @@ namespace si {
   UDL(_PS,                     735.49875, watts);    // 1_PS   ('Pferdestärke', german horsepower)
   UDL(_Ang,                        1e-10, meters);   // 1_Ang  (angstrom)
   UDL(_bpm,                     1.0/60.0, hertz);    // 1_bpm  (beats per minute)
+						     //
+  // References
+  // ----------
+  // 1. https://en.wikipedia.org/wiki/International_System_of_Units
+  // 2. https://en.wikipedia.org/wiki/Imperial_units
+  // 3. https://en.wikipedia.org/wiki/Astronomical_system_of_units
 
 } // end of namespace
 
