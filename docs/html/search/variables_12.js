@@ -6,5 +6,5 @@ var searchData=
   ['sieverts_3',['sieverts',['../namespacesi.html#a2ec4a7bb28c19e3411a70646e4f5f4e4',1,'si']]],
   ['statute_5fmiles_4',['statute_miles',['../namespacesi.html#ae3778f82fc8b74d6dae365bbb97e0c50',1,'si']]],
   ['steradians_5',['steradians',['../namespacesi.html#a2d3cb2e1736f742de9154600051875d9',1,'si']]],
-  ['substance_6',['substance',['../structsi_1_1detail_1_1dimension.html#aaf09f40342fe39517732573d2cd55bfa',1,'si::detail::dimension']]]
+  ['substance_6',['substance',['../structsi_1_1detail_1_1dimension.html#aee1a214b6aec8428659eaf6d61f97b75',1,'si::detail::dimension']]]
 ];

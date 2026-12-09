@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['func_0',['FUNC',['../conversions_8h.html#a587e21dda1f72be700a6206023ad681b',1,'FUNC:&#160;conversions.h'],['../formulas_8h.html#a587e21dda1f72be700a6206023ad681b',1,'FUNC:&#160;formulas.h']]]
+  ['datatype_0',['DATATYPE',['../datatypes_8h.html#a140068720b6baebc62fbd3dc438c6198',1,'datatypes.h']]],
+  ['dim_5foperator_1',['DIM_OPERATOR',['../internal_8h.html#a4bff8ce91efbd22b27902b28de36de9f',1,'internal.h']]]
 ];

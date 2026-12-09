@@ -7,9 +7,9 @@ var hierarchy =
       [ "si::detail::is_si< quantity< Dimension, T > >", "structsi_1_1detail_1_1is__si_3_01quantity_3_01Dimension_00_01T_01_4_01_4.html", null ],
       [ "si::detail::is_si< zero_t >", "structsi_1_1detail_1_1is__si_3_01zero__t_01_4.html", null ]
     ] ],
-    [ "si::detail::dimension&lt; lengthExp, massExp, timeExp, temperatureExp, currentExp, substanceExp, intensityExp, digitalExp &gt;", "structsi_1_1detail_1_1dimension.html", null ],
+    [ "si::detail::dimension&lt; lenExp, massExp, timeExp, tempExp, currExp, substExp, lumExp, dataExp &gt;", "structsi_1_1detail_1_1dimension.html", null ],
     [ "si::detail::dimension_of&lt; T &gt;", "structsi_1_1detail_1_1dimension__of.html", null ],
-    [ "si::detail::dimension_of&lt; dimension&lt; Length, Mass, Time, Temperature, Current, Substance, Intensity, Digital &gt; &gt;", "structsi_1_1detail_1_1dimension__of_3_01dimension_3_01Length_00_01Mass_00_01Time_00_01Temperature380af53f34f9b2bc390914a050a72fe.html", null ],
+    [ "si::detail::dimension_of&lt; dimension&lt; lenExp, massExp, timeExp, tempExp, currExp, substExp, lumExp, dataExp &gt; &gt;", "structsi_1_1detail_1_1dimension__of_3_01dimension_3_01lenExp_00_01massExp_00_01timeExp_00_01tempcdd931b2f6a351dcf567b9aa5e1918a6.html", null ],
     [ "si::detail::dimension_of&lt; quantity&lt; Dimension, T &gt; &gt;", "structsi_1_1detail_1_1dimension__of_3_01quantity_3_01Dimension_00_01T_01_4_01_4.html", null ],
     [ "si::detail::dimension_of&lt; unit&lt; Dimension, Ratio &gt; &gt;", "structsi_1_1detail_1_1dimension__of_3_01unit_3_01Dimension_00_01Ratio_01_4_01_4.html", null ],
     [ "std::integral_constant", null, [
@@ -24,7 +24,7 @@ var hierarchy =
     [ "si::detail::quantity_storage&lt; Dimension, T &gt;", "classsi_1_1detail_1_1quantity__storage.html", [
       [ "si::detail::quantity< Dimension, T >", "structsi_1_1detail_1_1quantity.html", null ]
     ] ],
-    [ "si::detail::ratio&lt; Num, Den &gt;", "structsi_1_1detail_1_1ratio.html", null ],
+    [ "si::detail::ratio&lt; num, denom &gt;", "structsi_1_1detail_1_1ratio.html", null ],
     [ "si::detail::ratio_product&lt; Lhs, Rhs &gt;", "structsi_1_1detail_1_1ratio__product.html", null ],
     [ "si::detail::ratio_quotient&lt; Lhs, Rhs &gt;", "structsi_1_1detail_1_1ratio__quotient.html", null ],
     [ "si::detail::scalar_value_type&lt; T &gt;", "structsi_1_1detail_1_1scalar__value__type.html", null ],

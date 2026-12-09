@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['value_0',['value',['../classsi_1_1detail_1_1quantity__storage.html#adaa6da895dea4aea5390d1b5c3f32fc7',1,'si::detail::quantity_storage::value(const quantity_storage &amp;x)'],['../classsi_1_1detail_1_1quantity__storage.html#a2c64da0852cbf598f7f6cec098283691',1,'si::detail::quantity_storage::value(quantity_storage &amp;x)']]]
+  ['value_0',['value',['../classsi_1_1detail_1_1quantity__storage.html#a44a31e8687ae6d212ceeb5eb2c58f807',1,'si::detail::quantity_storage::value(const quantity_storage &amp;x)'],['../classsi_1_1detail_1_1quantity__storage.html#a2aa07b1543c7ee944abbae2c2539274e',1,'si::detail::quantity_storage::value(quantity_storage &amp;x)']]]
 ];

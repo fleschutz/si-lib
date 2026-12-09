@@ -75,6 +75,7 @@ var units_8h =
     [ "si::m_per_h", "namespacesi.html#aa221497e34123fdf565bd30ebaeafe9f", null ],
     [ "si::m_per_s", "namespacesi.html#aac5a54136e2feb6423ffb1b4ec184655", null ],
     [ "si::m_per_s2", "namespacesi.html#a7073359878fd7a192b4092b87f85b677", null ],
+    [ "si::m_per_s3", "namespacesi.html#ad16e1a1de915ad4572c6fc58f06b935a", null ],
     [ "si::meter_kelvins", "namespacesi.html#a36276c094e0f122954651eb2c8baa960", null ],
     [ "si::meters", "namespacesi.html#a784e53905360b54e3255ca04b8f7de7a", null ],
     [ "si::meters2", "namespacesi.html#ace615e955268114f3e3b1637cc8f3c72", null ],
