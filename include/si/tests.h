@@ -1,6 +1,6 @@
 /// @file      <si/tests.h>
 /// @brief     Contains 350+ unit tests
-/// @details   It gets executed at compile-time and on each commit by GitHub actions.
+/// @details   Tests are executed at compile-time and on each commit by GitHub actions.
 ///            Categories are: SI base units, SI derived units, astronomical units, Imperial units, data units, angles, ratios, various, functions and templates, SI prefixes, and some feature.
 
 #pragma once
