@@ -8,9 +8,7 @@
 #include <si/literals.h>
 #include <si/prefixes.h>
 #define TEST(_condition) static_assert(_condition)
-
-// check for nearly equal due to rounding errors in floating point:
-#define SAME(_a, _b) static_assert((_a) * 1.000000001 >= (_b) && (_a) <= (_b) * 1.000000001)
+#define SAME(_a, _b)     static_assert((_a) * 1.000000001 >= (_b) && (_a) <= (_b) * 1.000000001) // nearly equal due to rounding errors in floating point
 
 namespace si {
 
