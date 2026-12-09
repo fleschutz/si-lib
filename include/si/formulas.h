@@ -225,16 +225,16 @@ namespace si {
 		return sqrt((2. * height) / gravity);
 	}
 
-	/// @brief Calculates the braking distance to brake from v0 to v1 with the given deceleration.
-	FN length braking_distance_formula(velocity v0, velocity v1, acceleration deceleration)
+	/// @brief Calculates the braking distance from initial speed (v0) to target speed (v1) with deceleration (d).
+	FN length braking_distance_formula(velocity v0, velocity v1, acceleration d)
 	{
-		return (square(v0) - square(v1)) / (2.0 * deceleration);
+		return (square(v0) - square(v1)) / (2.0 * d);
 	}
 
-	/// @brief Calculates the acceleration necessary to accelerate from v0 to v1 within the given distance.
-	FN acceleration acceleration_for_distance_formula(velocity v0, velocity v1, length distance)
+	/// @brief Calculates the acceleration needed from initial speed (v0) to target speed (v1) within distance (d).
+	FN acceleration acceleration_for_distance_formula(velocity v0, velocity v1, length d)
 	{
-		return (square(v1) - square(v0)) / (2.0 * distance);
+		return (square(v1) - square(v0)) / (2.0 * d);
 	}
 
 	/// @brief Calculates the acceleration from change in velocity (delta_v) and time interval (delta_t).
@@ -345,22 +345,22 @@ namespace si {
 		return h / a;
 	}
 
-	/// @brief Calculates the vertical height for the given glide path and horizontal distance.
-	FN length vertical_height_formula(angle glide_path, length horizontal_distance)
+	/// @brief Calculates the glide slope from vertical speed and horizontal speed.
+	FN dimensionless glide_slope_formula(velocity vertical_speed, velocity horizontal_speed)
 	{
-		return horizontal_distance * tan(glide_path);
+		return atan2(vertical_speed, horizontal_speed);
 	}
 
-	/// @brief Calculates the climb rate for the given speed and climb angle.
-	FN velocity climb_rate_formula(velocity ground_speed, angle climb_angle)
+	/// @brief Calculates the climb rate from ground speed (GS) and climb angle (a).
+	FN velocity climb_rate_formula(velocity GS, angle a)
 	{
-		return sin(climb_angle) * ground_speed;
+		return sin(a) * GS;
 	}
 
-	/// @brief Calculates the turn radius at the given speed and bank angle.
-	FN length turn_radius_formula(velocity ground_speed, angle bank_angle)
+	/// @brief Calculates the turn radius from ground speed (GS) and bank angle (a).
+	FN length aircraft_turn_radius_formula(velocity GS, angle a)
 	{
-		return (ground_speed * ground_speed) / (constant::g_n * tan(bank_angle));
+		return square(GS) / (constant::g_n * tan(a));
 	}
 
 	// Formulas for Gravitation

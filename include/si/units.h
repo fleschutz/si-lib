@@ -148,11 +148,10 @@ namespace si {
   [[nodiscard]] inline angle arccos(dimensionless a) { return std::acosl(a); }
   [[nodiscard]] inline angle arctan(dimensionless a) { return std::atanl(a); }
 
-  /// @brief Calculates the atangens of two angles.
+  /// @brief Calculates the atangens of two angles/length/speed.
   [[nodiscard]] inline angle atan2(angle y, angle x) { return std::atan2l(y, x); }
-
-  /// @brief Calculates the angle between the positive x-axis and a point (x, y).
   [[nodiscard]] inline angle atan2(length y, length x) { return std::atan2(meters(y), meters(x)); }
+  [[nodiscard]] inline angle atan2(velocity y, velocity x) { return std::atan2(m_per_s(y), m_per_s(x)); }
 
   /// @brief Calculates sin²x or cos²x.
   [[nodiscard]] inline angle sin2(angle x) { return 0.5 * (1. - std::cosl(2. * x)); }
