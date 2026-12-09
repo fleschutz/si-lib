@@ -8,8 +8,8 @@
 
 namespace si { namespace constant {                             // singular for better code readability
 
-  // Defined Constants
-  // -----------------                                          // CODATA 2022 constants (source: https://codata.org)
+  // Defined Constants (CODATA 2022 [1])
+  // -----------------
   SET(caesium_frequency,     9'192'631'770, hertz);             // the unperturbed ground state hyperfine transition frequency of the ceesium-133 atom
   SET(c,                     299'792'458.0, m_per_s);           // the speed of light in vacuum (symbol: c)
   SET(h,                  6.626'070'15e-34, jouleseconds);      // Planck constant (symbol: h)
@@ -21,8 +21,8 @@ namespace si { namespace constant {                             // singular for 
   SET(atm,                         101'325, pascals);           // standard atmosphere
   SET(ssp,                         100'000, pascals);           // standard-state pressure
 
-  // Universal Constants
-  // -------------------                                        // CODATA 2022 constants (source: https://codata.org)
+  // Universal Constants (CODATA 2022 [1])
+  // -------------------
   SET(G,                       6.67430e-11, m3_per_kg_per_s2);  // Newtonian constant of gravitation (symbol: G)
   SET(Z_0,                 376.730'313'412, ohms);              // characteristic impedance of vacuum (symbol: Z0)
   SET(epsilon_0,        8.854'187'8188e-12, farads_per_m);      // vacuum electric permittivity (symbol: ε0)
@@ -33,8 +33,8 @@ namespace si { namespace constant {                             // singular for 
   SET(h_bar,             1.054'571'817e-34, jouleseconds);      // reduced Planck constant
   SET(mu_0,            1.256'637'061'27e-6, newtons_per_A2);    // vacuum magnetic permeability
 
-  // Electromagnetic Constants
-  // -------------------------                                  // CODATA 2022 constants (source: https://codata.org)
+  // Electromagnetic Constants (CODATA 2022 [1])
+  // -------------------------
   SET(G_0,                7.748'091'729e-5, siemens);           // conductance quantum
   SET(G_0_inv,                 12906.40372, ohms);              // inverse conductance quantum
   SET(K_J,                 483'597.848'4e9, hertz_per_volt);    // Josephson constant
@@ -44,8 +44,8 @@ namespace si { namespace constant {                             // singular for 
   SET(R_K,                   25'812.807'45, ohms);              // von Klitzing constant
   SET(R_Km90,                    25812.807, ohms);              // conventional value of von Klitzing constant
 
-  // Physico-chemical Constants
-  // --------------------------                                 // CODATA 2022 constants (source: https://codata.org)
+  // Physico-chemical Constants (CODATA 2022 [1])
+  // --------------------------
   SET(R,                     8.314'462'618, joules_per_K_per_mol); // molar gas constant
   SET(R_dry_air,              287.050'0676, joules_per_kg_per_K); // specific gas constant for dry air
   SET(b,                    2.897771955e-3, meter_kelvins);     // Wien wavelength displacement law constant
@@ -57,8 +57,8 @@ namespace si { namespace constant {                             // singular for 
   SET(S_0_by_R,             -1.15170753706, dimensionless);     // Sackur–Tetrode constant
   SET(V_m,                22.710'954'64e-3, m3_per_mol);        // molar volume of ideal gas (273.15K, 100kPa)
 
-  // Atomic & Nuclear Constants
-  // --------------------------                                 // CODATA 2022 constants (source: https://codata.org)
+  // Atomic & Nuclear Constants (CODATA 2022 [1])
+  // --------------------------
   SET(a_0,            5.291'772'105'44e-11, meters);            // Bohr radius
   SET(alpha,                  7.2973525e-3, dimensionless);     // fine-structure constant
   SET(alpha_inv,           137.035'999'177, dimensionless);     // inverse fine-structure constant
@@ -76,8 +76,8 @@ namespace si { namespace constant {                             // singular for 
   SET(sin2Theta_W,                 0.22290, dimensionless);     // weak mixing angle
   SET(sigma_e,               6.6524587e-29, meters2);           // Thomson cross section (symbol: σ_e)
 
-  // Mathematical Constants 
-  // ----------------------        (source: https://en.wikipedia.org/wiki/Mathematical_constant as of 2026)
+  // Mathematical Constants [2]
+  // ----------------------
   SET(euler,        2.71828182845904523536, dimensionless);     // Euler's number (symbol: e)
   SET(ln_2,         0.69314718055994530941, dimensionless);     // natural logarithm of 2
   SET(pi,           3.14159265358979323846L,radians);           // Archimedes' constant (symbol: π)
@@ -89,8 +89,8 @@ namespace si { namespace constant {                             // singular for 
   SET(sqrt_5,       2.23606797749978969640, dimensionless);     // square root of 5
   SET(tau,          6.28318530717958647692L,radians);           // The full circle constant (symbol: τ)
 
-  // Astronomical Constants
-  // ----------------------        (source: https://en.wikipedia.org/wiki/Astronomical_constant as of 2026)
+  // Astronomical Constants [3]
+  // ----------------------
   SET(AU,                  149'597'870'700, meters);            // one astronomical unit (symbol: au, IAU 2009)
   SET(parsec,       30'856'775'814'913'673, meters);            // one Parsec (symbol: pc, IAU 2015)
   SET(lightyear,     9'460'730'472'580'800, meters);            // one light-year (symbol: ly, IAU 2009)
@@ -98,13 +98,20 @@ namespace si { namespace constant {                             // singular for 
   SET(Lsun,                       3.828e26, watts);             // Solar luminosity, IAU nominal value (symbol: L☉)
   SET(F1AU,                         1366.1, watts_per_m2);      // total solar irradiance at 1 AU (solar constant)
 
-  // Various Constants
+  // Various Constants [4]
   // -----------------
   SET(T0,                                0, kelvins);           // absolute zero (0K, the lowest possible temperature)
   SET(speed_of_sound,                  343, m_per_s);           // speed of sound in dry air at 20°C (68°F)
   SET(speed_of_sound_in_fresh_water,  1481, m_per_s);           // at 20°C (68°F)
   SET(speed_of_sound_in_iron,         5120, m_per_s);
   SET(speed_of_sound_in_diamonds,   12'000, m_per_s);
+ 
+  // References
+  // ---------- 
+  // 1. https://codata.org
+  // 2. https://en.wikipedia.org/wiki/Mathematical_constant 
+  // 3. https://en.wikipedia.org/wiki/Astronomical_constant
+  // 4. https://en.wikipedia.org/wiki/Speed_of_sound
 
 } } // end of namespaces
 
