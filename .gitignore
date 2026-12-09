@@ -16,3 +16,8 @@ program
 
 # Visual Studio
 .vs/
+
+# Documentation
+docs/CMakeDoxyfile.in
+docs/CMakeDoxygenDefaults.cmake
+docs/Doxyfile.docs
