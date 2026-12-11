@@ -61,7 +61,7 @@ int main() {   using namespace si;
 
 **What are numbers like 1.2e3?** It's the scientific notation in C/C++ for 1.2 x 10³, the letter 'e' or 'E' represents the 'times 10 to the power of' part.
 
-**Where are the list of references?** References are always listed at the end of each source code file.
+**Where are the list of references?** Please find the references at the end of each source code file.
 
 
 🤝 Contributing
