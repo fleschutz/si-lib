@@ -73,4 +73,4 @@ int main() {   using namespace si;
 
 📜 License & Copyright
 -----------------------
-This open source project is licensed under the CC0-1.0 license. All trademarks are the property of their respective owners.
+This open source project is licensed under the MIT license. All trademarks are the property of their respective owners.
