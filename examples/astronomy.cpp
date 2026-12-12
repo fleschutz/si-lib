@@ -100,14 +100,14 @@ void astronomy_examples() {
     cout << Earth_orbital_period << " or " << to_scientific(Earth_orbital_period) << endl;
 
 
-    cout << "14. Calculate the details of a 1250kg satellite in 7200km height... ";
-    auto satellite_mass      = 1250_kg;
-    auto orbital_radius      = 7200_km;
+    cout << "14. What are the orbital details of the International Space Station (ISS)? ";
+    auto ISS_mass            = 420'000_kg;
+    auto orbital_radius      = Earth.mean_radius + 408.0_km; // above ground level
     auto orbital_speed       = sqrt((constant::G * Earth.mass) / orbital_radius);
     auto orbital_period      = (2. * constant::pi * orbital_radius) / orbital_speed;
     auto centripetal_accel   = square(orbital_speed) / orbital_radius;
-    auto gravitational_force = satellite_mass * centripetal_accel;
-    cout << orbital_speed << " speed, laps Earth in " << orbital_period << ", " << centripetal_accel << " centripetal acceleration, Earth gravity pulls at " << gravitational_force << endl;
+    auto gravitational_force = ISS_mass * centripetal_accel;
+    cout << orbital_speed << ", " << orbital_period << "/lap, " << (24_h / orbital_period) << " laps/24h, " << centripetal_accel << " centripetal acceleration, Earth attractive force is " << gravitational_force << endl;
 
 
 //    cout << "15. Which exoplanets are life-friendly and quite near? ";

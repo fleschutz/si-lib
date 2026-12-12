@@ -191,7 +191,7 @@ namespace si {
 
 	/// @brief Converts a velocity (v) into a string using SI units, e.g. "1.2 m/s".
 	FUNC std::string to_string(velocity v, const char* fmt = to_string_format) {
-		if (v <= -1_km_per_s || v >= 1_km_per_s)      return _to(fmt, v / 1_km_per_s, "km/s");
+		if (v <= -9_km_per_s || v >= 9_km_per_s)      return _to(fmt, v / 1_km_per_s, "km/s");
 		if (v <= -1_km_per_h || v >= 1_km_per_h)      return _to(fmt, v / 1_km_per_h, "km/h");
 		if (v <= -1_m_per_s  || v >= 1_m_per_s || !v) return _to(fmt, v / 1_m_per_s, "m/s");
 		return _to(fmt, v / 1_mm_per_h, "mm/h");
