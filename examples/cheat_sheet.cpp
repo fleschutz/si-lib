@@ -47,10 +47,10 @@ void cheat_sheet() {   using namespace si;
 
     // Trigonometric Functions
     // -----------------------
-    dimensionless sum = sin(0_deg) + cos(1_deg) + tan(3_deg); // sin, cos, tan
-    angle sub = arcsin(1) - arccos(2) - arctan(3);            // inverse sin, cos, tan
-    angle mul = sin2(0_deg) * sin2(1_deg) * tan2(2_deg);      // sin²x, cos²x, or tan²x
-    angle div = arctan2(1_m, 2_m) / arctan2(3_deg, 4_deg);    // 2-argument arctangent
+    auto t1 = sin(1_deg) + cos(2_deg) + tan(3_deg);      // sin, cos, tan
+    auto t2 = arcsin(1) + arccos(2) + arctan(3);         // inverse sin, cos, tan
+    auto t3 = sin2(1_deg) + sin2(2_deg) + tan2(3_deg);   // sin²x, cos²x, or tan²x
+    auto t4 = arctan2(1_m, 1_m) + arctan2(2_deg, 2_deg); // 2-argument arctangent
 
     // Ratios
     // ------
