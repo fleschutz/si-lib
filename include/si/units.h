@@ -137,12 +137,12 @@ namespace si {
 
   // Trigonometric Functions
   // -----------------------
-  /// @brief Calculates sin(), cos(), or tan() of an angle.
+  /// @brief Calculates sine, cosine, or tangens of an angle.
   [[nodiscard]] inline dimensionless sin(angle a) { return std::sinl(a); }
   [[nodiscard]] inline dimensionless cos(angle a) { return std::cosl(a); }
   [[nodiscard]] inline dimensionless tan(angle a) { return std::tanl(a); }
 
-  /// @brief Calculates arcsin(), arccos(), or arctan() to an angle.
+  /// @brief Calculates inverse sine, cosine, or tangens to an angle.
   [[nodiscard]] inline angle arcsin(dimensionless a) { return std::asinl(a); }
   [[nodiscard]] inline angle arccos(dimensionless a) { return std::acosl(a); }
   [[nodiscard]] inline angle arctan(dimensionless a) { return std::atanl(a); }
@@ -153,9 +153,9 @@ namespace si {
   [[nodiscard]] inline angle tan2(angle x) { return std::tanl(x) * std::tanl(x); }
 
   /// @brief Calculates the atangens of two angles/length/speed.
-  [[nodiscard]] inline angle atan2(angle y, angle x) { return std::atan2l(y, x); }
-  [[nodiscard]] inline angle atan2(length y, length x) { return std::atan2(meters(y), meters(x)); }
-  [[nodiscard]] inline angle atan2(velocity y, velocity x) { return std::atan2(m_per_s(y), m_per_s(x)); }
+  [[nodiscard]] inline angle arctan2(angle y, angle x) { return std::atan2l(y, x); }
+  [[nodiscard]] inline angle arctan2(length y, length x) { return std::atan2(meters(y), meters(x)); }
+  [[nodiscard]] inline angle arctan2(velocity y, velocity x) { return std::atan2(m_per_s(y), m_per_s(x)); }
 
   // Helper Functions and Templates
   // -----------------------------

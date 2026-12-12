@@ -199,7 +199,7 @@ namespace si {
 		angle dLong = long1 - long2; // difference in longitude
 
 		angle a = sin2(dLat / 2.) + cos(lat1) * cos(lat2) * sin2(dLong / 2.); // Haversine intermediate
-		auto  c = 2. * atan2(sqrt(a), sqrt(1. - a)); // central angle 
+		auto  c = 2. * arctan2(sqrt(a), sqrt(1. - a)); // central angle 
 
 		return c * radius;
 	}
@@ -324,7 +324,7 @@ namespace si {
 	/// @brief Calculates the glide path from horizontal distance (h) and vertical height change (v).
 	FUNC angle glide_path_formula(length h, length v)
 	{
-		return atan2(v, h);
+		return arctan2(v, h);
 	}
 
 	/// @brief Calculates the vertical speed from horizontal speed (s) and glide path (GP).
@@ -348,7 +348,7 @@ namespace si {
 	/// @brief Calculates the glide slope from vertical speed and horizontal speed.
 	FUNC dimensionless glide_slope_formula(velocity vertical_speed, velocity horizontal_speed)
 	{
-		return atan2(vertical_speed, horizontal_speed);
+		return arctan2(vertical_speed, horizontal_speed);
 	}
 
 	/// @brief Calculates the climb rate from ground speed (GS) and climb angle (a).
