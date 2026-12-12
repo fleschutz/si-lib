@@ -9,8 +9,8 @@ Apply physics and math in C++ correct, precise, and convenient. **Features of *s
 - **Top precision**: 64-bit floating point, CODATA 2022 constants, and calculations on SI base values only.
 - **Full speed:** no runtime overhead and conversions at compile-time.
 - **Support** for units in SI, Imperial, US, digital, astronomical, historical, and user-defined.
-- **Excellent** readability, easy to use, and with literals, constants, formulas, and datasets (optional).
 - **Modern C++ 17:** header-only, light-weight (143KB), own namespace, no external dependencies.
+- **Excellent** readability, with 300+ literals, 70+ constants, 90+ formulas, and many datasets.
 - **Cross-platform** support for Linux (clang/gcc, x86/arm) and Windows (VS2017-VS2026).
 
 🔎 Example
