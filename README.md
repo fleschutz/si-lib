@@ -71,6 +71,6 @@ int main() {   using namespace si;
 * Create a [Pull Request](https://github.com/fleschutz/si-lib/pulls) if you'd like to improve something.
 
 
-📜 License & Copyright
------------------------
-This open source project is licensed under the MIT license. All trademarks are the property of their respective owners.
+📜 License
+-----------
+*si-lib* is released under the MIT License. [LICENSE](LICENSE) carries the full text.
