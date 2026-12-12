@@ -2,7 +2,7 @@ Physical Quantities and Units in Modern C++
 ===========================================
 [![CMake on multiple platforms](https://github.com/fleschutz/si-lib/actions/workflows/cmake-multi-platform.yml/badge.svg)](https://github.com/fleschutz/si-lib/actions/workflows/cmake-multi-platform.yml)
 
-Apply physics and math in C++ correct, precise, and convenient. **Features of *si-lib* are:** 
+[si-lib](https://fleschutz.github.io/si-lib/) is a C++ library providing physical quantities to apply physics and math correct, precise, and convenient. **Features are:** 
 
 - **Type-safety** for datatypes, constants, literals, and calculations (e.g. mass + length = error).
 - **Test-safety** based on 300+ unit tests, executed at compile-time and on each commit.
