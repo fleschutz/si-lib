@@ -296,7 +296,7 @@ namespace si {
 		template <class Dimension, class T>
 		struct quantity final : quantity_storage<Dimension, T>
 		{
-			static_assert(!is_dimensionless_v<Dimension>); // make sure we are not creating quantities with dimensionless (dimensionlesss should be plain arithmetic types)
+			static_assert(!is_dimensionless_v<Dimension>);
 			using value_type = T;
 			using dimension_type = Dimension;
 

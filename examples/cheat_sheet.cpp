@@ -45,6 +45,13 @@ void cheat_sheet() {   using namespace si;
     angle a6 = 648000_arcsec;      // or as arcseconds
     angle a7 = radians(3.14);      // or constructed from number
 
+    // Trigonometric Functions
+    // -----------------------
+    dimensionless sum = sin(0_deg) + cos(1_deg) + tan(3_deg); // sin, cos, tan
+    angle sub = arcsin(1) - arccos(2) - arctan(3);            // inverse sin, cos, tan
+    angle mul = sin2(0_deg) * sin2(1_deg) * tan2(2_deg);      // sin²x, cos²x, or tan²x
+    angle div = atan2(1_m, 2_m) / atan2(3_deg, 4_deg);        // 2-argument arctangent
+
     // Ratios
     // ------
     dimensionless r1 = 0.1;        // 1/10

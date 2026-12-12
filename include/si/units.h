@@ -135,9 +135,8 @@ namespace si {
   UNIT celsius           = detail::unit<detail::temperature_dimension, detail::tag_celsius>();
   typedef angle radians;
 
-  // Helper Functions and Templates
-  // -----------------------------
- 
+  // Trigonometric Functions
+  // -----------------------
   /// @brief Calculates sin(), cos(), or tan() of an angle.
   [[nodiscard]] inline dimensionless sin(angle a) { return std::sinl(a); }
   [[nodiscard]] inline dimensionless cos(angle a) { return std::cosl(a); }
@@ -148,14 +147,18 @@ namespace si {
   [[nodiscard]] inline angle arccos(dimensionless a) { return std::acosl(a); }
   [[nodiscard]] inline angle arctan(dimensionless a) { return std::atanl(a); }
 
+  /// @brief Calculates sin²x, cos²x, or tan²x of an angle.
+  [[nodiscard]] inline angle sin2(angle x) { return 0.5 * (1. - std::cosl(2. * x)); }
+  [[nodiscard]] inline angle cos2(angle x) { return 0.5 * (1. + std::cosl(2. * x)); }
+  [[nodiscard]] inline angle tan2(angle x) { return std::tanl(x) * std::tanl(x); }
+
   /// @brief Calculates the atangens of two angles/length/speed.
   [[nodiscard]] inline angle atan2(angle y, angle x) { return std::atan2l(y, x); }
   [[nodiscard]] inline angle atan2(length y, length x) { return std::atan2(meters(y), meters(x)); }
   [[nodiscard]] inline angle atan2(velocity y, velocity x) { return std::atan2(m_per_s(y), m_per_s(x)); }
 
-  /// @brief Calculates sin²x or cos²x.
-  [[nodiscard]] inline angle sin2(angle x) { return 0.5 * (1. - std::cosl(2. * x)); }
-  [[nodiscard]] inline angle cos2(angle x) { return 0.5 * (1. + std::cosl(2. * x)); }
+  // Helper Functions and Templates
+  // -----------------------------
 
   /// @brief Raise any number <x> to power of 2 (x² or x*x).
   template <typename T>
