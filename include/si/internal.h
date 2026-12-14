@@ -373,65 +373,65 @@ namespace si {
 
 		template <class T, class Dimension, class U>
 		inline constexpr quantity<Dimension, T>& operator+=(quantity<Dimension, T>& lhs, const U& rhs) {
-			static_assert(has_common_dimension_v<Dimension, U>, "incompatible SI dimensions");
+			static_assert(has_common_dimension_v<Dimension, U>, "Units do not match");
 			value(lhs) += value(rhs);
 			return lhs;
 		}
 
 		template <class T, class Dimension, class U>
 		inline constexpr quantity<Dimension, T>& operator-=(quantity<Dimension, T>& lhs, const U& rhs) {
-			static_assert(has_common_dimension_v<Dimension, U>, "incompatible SI dimensions");
+			static_assert(has_common_dimension_v<Dimension, U>, "Units do not match");
 			value(lhs) -= value(rhs);
 			return lhs;
 		}
 
 		template <class T, class Dimension, class U>
 		inline constexpr quantity<Dimension, T>& operator*=(quantity<Dimension, T>& lhs, const U& rhs) {
-			static_assert(is_dimensionless_v<U>, "incompatible SI dimensions");
+			static_assert(is_dimensionless_v<U>, "Units do not match");
 			value(lhs) *= value(rhs);
 			return lhs;
 		}
 
 		template <class T, class Dimension, class U>
 		inline constexpr quantity<Dimension, T>& operator/=(quantity<Dimension, T>& lhs, const U& rhs) {
-			static_assert(is_dimensionless_v<U>, "incompatible SI dimensions");
+			static_assert(is_dimensionless_v<U>, "Units do not match");
 			value(lhs) /= value(rhs);
 			return lhs;
 		}
 
 		template <class Lhs, class Rhs, class = enable_for_si<Lhs, Rhs>>
 		inline constexpr auto operator<(const Lhs& lhs, const Rhs& rhs) {
-			static_assert(has_common_dimension_v<Lhs, Rhs>, "incompatible SI dimensions");
+			static_assert(has_common_dimension_v<Lhs, Rhs>, "Units do not match");
 			return value2(lhs, rhs) < value2(rhs, lhs);
 		}
 
 		template <class Lhs, class Rhs, class = enable_for_si<Lhs, Rhs>>
 		inline constexpr auto operator<=(const Lhs& lhs, const Rhs& rhs) {
-			static_assert(has_common_dimension_v<Lhs, Rhs>, "incompatible SI dimensions");
+			static_assert(has_common_dimension_v<Lhs, Rhs>, "Units do not match");
 			return value2(lhs, rhs) <= value2(rhs, lhs);
 		}
 
 		template <class Lhs, class Rhs, class = enable_for_si<Lhs, Rhs>>
 		inline constexpr auto operator>(const Lhs& lhs, const Rhs& rhs) {
-			static_assert(has_common_dimension_v<Lhs, Rhs>, "incompatible SI dimensions");
+			static_assert(has_common_dimension_v<Lhs, Rhs>, "Units do not match");
 			return value2(lhs, rhs) > value2(rhs, lhs);
 		}
 
 		template <class Lhs, class Rhs, class = enable_for_si<Lhs, Rhs>>
 		inline constexpr auto operator>=(const Lhs& lhs, const Rhs& rhs) {
-			static_assert(has_common_dimension_v<Lhs, Rhs>, "incompatible SI dimensions");
+			static_assert(has_common_dimension_v<Lhs, Rhs>, "Units do not match");
 			return value2(lhs, rhs) >= value2(rhs, lhs);
 		}
 
 		template <class Lhs, class Rhs, class = enable_for_si<Lhs, Rhs>>
 		inline constexpr auto operator==(const Lhs& lhs, const Rhs& rhs) {
-			static_assert(has_common_dimension_v<Lhs, Rhs>, "incompatible SI dimensions");
+			static_assert(has_common_dimension_v<Lhs, Rhs>, "Units do not match");
 			return value2(lhs, rhs) == value2(rhs, lhs);
 		}
 
 		template <class Lhs, class Rhs, class = enable_for_si<Lhs, Rhs>>
 		inline constexpr auto operator!=(const Lhs& lhs, const Rhs& rhs) {
-			static_assert(has_common_dimension_v<Lhs, Rhs>, "incompatible SI dimensions");
+			static_assert(has_common_dimension_v<Lhs, Rhs>, "Units do not match");
 			return value2(lhs, rhs) != value2(rhs, lhs);
 		}
 
@@ -442,14 +442,14 @@ namespace si {
 
 		template <class Lhs, class Rhs, class = enable_for_si<Lhs, Rhs>>
 		inline constexpr auto operator+(const Lhs& lhs, const Rhs& rhs) {
-			static_assert(has_common_dimension_v<Lhs, Rhs>, "incompatible SI dimensions");
+			static_assert(has_common_dimension_v<Lhs, Rhs>, "Units do not match");
 			using result_dimension = dimension_common<Lhs, Rhs>;
 			RETURN_QUANTITY(result_dimension, value2(lhs, rhs) + value2(rhs, lhs));
 		}
 
 		template <class Lhs, class Rhs, class = enable_for_si<Lhs, Rhs>>
 		inline constexpr auto operator-(const Lhs& lhs, const Rhs& rhs) {
-			static_assert(has_common_dimension_v<Lhs, Rhs>, "incompatible SI dimensions");
+			static_assert(has_common_dimension_v<Lhs, Rhs>, "Units do not match");
 			using result_dimension = dimension_common<Lhs, Rhs>;
 			RETURN_QUANTITY(result_dimension, value2(lhs, rhs) - value2(rhs, lhs));
 		}
@@ -530,8 +530,8 @@ namespace si {
 
 		template <class Value, class Min, class Max>
 		inline constexpr auto clamp(const Value& x, const Min& min, const Max& max) {
-			static_assert(has_common_dimension_v<Value, Min>, "incompatible SI dimensions");
-			static_assert(has_common_dimension_v<Value, Max>, "incompatible SI dimensions");
+			static_assert(has_common_dimension_v<Value, Min>, "Units do not match");
+			static_assert(has_common_dimension_v<Value, Max>, "Units do not match");
 			using result_dimension = dimension_of_t<Value>;
 			RETURN_QUANTITY(result_dimension, std::clamp(value(x), value(min), value(max)));
 		}

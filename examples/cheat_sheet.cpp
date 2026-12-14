@@ -9,7 +9,7 @@ void cheat_sheet() {   using namespace si;
     length c = meters(3);          // construct from number
     length d = 3 * 1_m;            // multiply with a quantity
     length e = to_length("3m");    // string to length conversion
-    // length bad = 1_kg;          // ERROR: incompatible dimensions
+    // length bad = 1_kg;          // ERROR: Units do not match
 
     // Calculations
     // ------------
@@ -29,7 +29,7 @@ void cheat_sheet() {   using namespace si;
     // Comparisons
     // -----------
     bool good = (1_m > 1_ft);      // correct 
-    // bool bad = (1_m > 1_kg);    // ERROR: incompatible dimensions
+    // bool bad = (1_m > 1_kg);    // ERROR: Units do not match
 	length lo = min(1_m, 2_m);     // minimum of two quantities
 	length hi = max(1_m, 2_m);     // maximum of two quantities
 	length in = clamp(hi, 0_m, 5_m); // clamp between two quantities
