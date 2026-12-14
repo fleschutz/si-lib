@@ -32,6 +32,9 @@ void cheat_sheet() {   using namespace si;
     // bool bad = (1_m > 1_kg);    // ERROR: incompatible dimensions
 	length lo = min(1_m, 2_m);     // minimum of 2 quantities
 	length hi = max(1_m, 2_m);     // maximum of 2 quantities
+	std::vector<length> v = { 1_m, 2_m, 3_m };
+	length low = min(v);           // minimum in vector
+	length high = max(v);          // maximum in vector
 	length in = clamp(hi, 0_m, 5_m); // clamp between min and max
 
     // Loops
@@ -54,6 +57,11 @@ void cheat_sheet() {   using namespace si;
     auto t2 = arcsin(1) + arccos(2) + arctan(3);                // inverse sin, cos, tan
     auto t3 = sin2(1_deg) + sin2(2_deg) + tan2(3_deg);          // sin²x, cos²x, or tan²x
     auto t4 = arctan2(1_m, 1_m) + arctan2(2_deg, 2_deg);        // 2-argument arctangent
+
+	// Interpolation Functions
+	// -----------------------
+	auto i1 = lerp(1_m, 2_m, 0.7); // linearly interpolate
+	auto i2 = mean(v);             // arithmetic mean of vector
 
     // Ratios
     // ------

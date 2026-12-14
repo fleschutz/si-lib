@@ -3,6 +3,7 @@
 /// @details  Categories are: SI base units, SI derived, Imperial, digital data, and various.
 
 #pragma once
+#include <vector>
 #include <si/datatypes.h>
 #define UNIT inline constexpr auto
 
@@ -159,13 +160,13 @@ namespace si {
 
   // Comparison-based Functions
   // --------------------------
-  /// @brief Returns the minimum of both values.
+  /// @brief Returns the minimum of two values.
   template <typename T>
   [[nodiscard]] inline constexpr auto min(T x, T y) {
 	  return (x < y) ? x : y;
   }
 
-  /// @brief Returns the maximum of both values.
+  /// @brief Returns the maximum of two values.
   template <typename T>
   [[nodiscard]] inline constexpr auto max(T x, T y) {
 	  return (x > y) ? x : y;
@@ -177,6 +178,52 @@ namespace si {
       if (x < min) return min;
       if (x > max) return max;
       return x;
+  }
+
+  /// @brief Returns the minimum of values in a vector.
+  template <typename T>
+  [[nodiscard]] inline constexpr auto min(std::vector<T> const& vec) {
+    auto minimum = vec[0];
+	for (auto item : vec)
+		if (item < minimum)
+			minimum = item;
+    return minimum;
+  }
+
+  /// @brief Returns the maximum of values in a vector.
+  template <typename T>
+  [[nodiscard]] inline constexpr auto max(std::vector<T> const& vec) {
+    auto maximum = vec[0];
+	for (auto item : vec)
+		if (item > maximum)
+			maximum = item;
+    return maximum;
+  }
+
+  /// @brief Returns the sum of values in a vector.
+  template <typename T>
+  [[nodiscard]] inline constexpr auto sum(std::vector<T> const& vec) {
+    auto total = vec[0] - vec[0];
+	for (auto item : vec)
+		total += item;
+    return total;
+  }
+
+  /// @brief Returns the arithmetic mean of values in a vector.
+  template <typename T>
+  [[nodiscard]] inline constexpr auto mean(std::vector<T> const& vec) {
+    auto total = vec[0] - vec[0];
+	for (auto item : vec)
+		total += item;
+    return total / vec.size();
+  }
+
+  // Interpolation Functions
+  // -----------------------
+  /// @brief Computes the linear interpolation between a and b, if the parameter t is inside [0, 1].
+  template <typename T>
+  [[nodiscard]] inline constexpr auto lerp(T a, T b, double t) {
+	  return a + t * (b - a);
   }
 
   // Helper Functions and Templates

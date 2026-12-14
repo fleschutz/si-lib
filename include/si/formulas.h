@@ -569,50 +569,6 @@ namespace si {
 		return 0.5 * p * A * cube(v) * Cp;
 	}
 
-	/// @brief Returns the minimum velocity in the given array.
-	FUNC velocity min_of_array(velocity arr[], int n)
-	{
-		if (n < 1)
-			return m_per_s(0);
-		velocity minimum = arr[0];
-		for (int i = 1; i < n; ++i)
-			if (arr[i] < minimum)
-				minimum = arr[i];
-		return minimum;
-	}
-
-	/// @brief Returns the maximum velocity in the given array.
-	FUNC velocity max_of_array(velocity arr[], int n)
-	{
-		if (n < 1)
-			return m_per_s(0);
-		velocity maximum = arr[0];
-		for (int i = 1; i < n; ++i)
-			if (arr[i] > maximum)
-				maximum = arr[i];
-		return maximum;
-	}
-
-	/// @brief Returns the average velocity in the given array.
-	FUNC velocity avg_of_array(velocity arr[], int n)
-	{
-		if (n < 1)
-			return m_per_s(0);
-		velocity sum = m_per_s(0);
-		for (int i = 0; i < n; ++i)
-			sum += arr[i];
-		return sum / n;
-	}
-
-	/// @brief Returns the sum of all velocities in the given array.
-	FUNC velocity sum_of_array(velocity arr[], int n)
-	{
-		velocity sum = m_per_s(0);
-		for (int i = 0; i < n; ++i)
-			sum += arr[i];
-		return sum;
-	}
-
 	// References
 	// ----------
 	// 1. https://en.wikipedia.org/wiki/Turning_radius
