@@ -30,12 +30,12 @@ void cheat_sheet() {   using namespace si;
     // -----------
     bool good = (1_m > 1_ft);      // correct 
     // bool bad = (1_m > 1_kg);    // ERROR: incompatible dimensions
-	length lo = min(1_m, 2_m);     // minimum of 2 quantities
-	length hi = max(1_m, 2_m);     // maximum of 2 quantities
+	length lo = min(1_m, 2_m);     // minimum of two quantities
+	length hi = max(1_m, 2_m);     // maximum of two quantities
+	length in = clamp(hi, 0_m, 5_m); // clamp between two quantities
 	std::vector<length> v = { 1_m, 2_m, 3_m };
 	length low = min(v);           // minimum in vector
 	length high = max(v);          // maximum in vector
-	length in = clamp(hi, 0_m, 5_m); // clamp between min and max
 
     // Loops
     // -----
