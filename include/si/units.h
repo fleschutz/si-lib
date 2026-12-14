@@ -157,6 +157,28 @@ namespace si {
   [[nodiscard]] inline angle arctan2(length y, length x) { return std::atan2(meters(y), meters(x)); }
   [[nodiscard]] inline angle arctan2(velocity y, velocity x) { return std::atan2(m_per_s(y), m_per_s(x)); }
 
+  // Comparison-based Functions
+  // --------------------------
+  /// @brief Returns the minimum of both values.
+  template <typename T>
+  [[nodiscard]] inline constexpr auto min(T x, T y) {
+	  return (x < y) ? x : y;
+  }
+
+  /// @brief Returns the maximum of both values.
+  template <typename T>
+  [[nodiscard]] inline constexpr auto max(T x, T y) {
+	  return (x > y) ? x : y;
+  }
+
+  /// @brief Clamp any number <x> between <min> and <max> value.
+  template <typename T>
+  [[nodiscard]] inline constexpr auto clamp(T x, T min, T max) {
+      if (x < min) return min;
+      if (x > max) return max;
+      return x;
+  }
+
   // Helper Functions and Templates
   // -----------------------------
 
@@ -171,13 +193,6 @@ namespace si {
   /// @brief Calculates the square root of an angle (a).
   [[nodiscard]] inline angle sqrt(angle a) { return std::sqrtl(a); }
 
-  /// @brief Clamp any number <x> between <min> and <max> value.
-  template <typename T>
-  [[nodiscard]] inline constexpr auto clamp(T x, T min, T max) {
-      if (x < min) return min;
-      if (x > max) return max;
-      return x;
-  }
 
 } // end of namespace
 
