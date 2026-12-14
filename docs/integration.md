@@ -11,11 +11,11 @@ Pull it at configure time — no vendored copy in your tree. Add to the `CMakeLi
 cmake_minimum_required(VERSION 3.11) # FetchContent requires version 3.11 or newer
 
 include(FetchContent)
-
 FetchContent_Declare(si-lib
     GIT_REPOSITORY https://github.com/fleschutz/si-lib.git
-    GIT_TAG        v0.7)            # pin a release tag
-
+    GIT_TAG        "main"  # or pin to a specific release tag
+    EXCLUDE_FROM_ALL
+)
 FetchContent_MakeAvailable(si-lib)
 
 target_link_libraries(your_target si-lib::si)
