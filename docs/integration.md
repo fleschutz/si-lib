@@ -12,7 +12,7 @@ cmake_minimum_required(VERSION 3.11) # FetchContent requires version 3.11 or new
 
 include(FetchContent)
 FetchContent_Declare(si-lib
-    GIT_REPOSITORY https://github.com/fleschutz/si-lib.git
+    GIT_REPOSITORY https://github.com/fleschutz/si-lib
     GIT_TAG        "main"  # or pin to a specific release tag
     EXCLUDE_FROM_ALL
 )
