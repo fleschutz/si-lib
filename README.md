@@ -1,6 +1,6 @@
 Physical Quantities and Units in C++
 ====================================
-[![CMake on multiple platforms](https://github.com/fleschutz/si-lib/actions/workflows/cmake-multi-platform.yml/badge.svg)](https://github.com/fleschutz/si-lib/actions/workflows/cmake-multi-platform.yml)
+[![CMake on multiple platforms](https://github.com/fleschutz/si-lib/actions/workflows/cmake-multi-platform.yml/badge.svg)](https://github.com/fleschutz/si-lib/actions/workflows/cmake-multi-platform.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/fleschutz/si-lib/blob/master/LICENSE)
 
 Apply physics in C++ correct, precise, and convenient by using [si-lib](https://fleschutz.github.io/si-lib/)'s physical quantities. **Features are:** 
 
