@@ -23,7 +23,6 @@ void cheat_sheet() {   using namespace si;
     resistance R = 1_V / 1_A;      // electrical resistance from volt per ampere
     temperature T = 10_degC + 5_K; // different units
     auto DS = 5_TB / 1_s;          // data speed from data size per time
-    energy E = 1_kg * square(constant::c); // with a constant
     length W = wavelength_formula(constant::c, 100_Hz); // using a formula
 
     // Comparisons
@@ -72,21 +71,22 @@ void cheat_sheet() {   using namespace si;
     auto e6 = to_percent(len,84_m);// convert to a string as percentage (="50%")
     std::cout << len << std::endl; // output in SI units ("42.0 m", uses to_string())
 
-    // Trigonometric Functions
-    // -----------------------
-    auto t1 = si::sin(1_deg) + si::cos(2_deg) + si::tan(3_deg); // sin, cos, tan
-    auto t2 = arcsin(1) + arccos(2) + arctan(3);                // inverse sin, cos, tan
-    auto t3 = sin2(1_deg) + sin2(2_deg) + tan2(3_deg);          // sin²x, cos²x, or tan²x
-    auto t4 = arctan2(1_m, 1_m) + arctan2(2_deg, 2_deg);        // 2-argument arctangent
-
-    // Interpolation Functions
-    // -----------------------
-    auto i1 = lerp(1_m, 2_m, 0.7); // linearly interpolate
-    auto i2 = mean(v);             // arithmetic mean of vector
+    // Math Functions
+    // --------------
+    auto m1 = square(3_ft);        // results in 9 ft²
+    auto m2 = sqrt(9_ft2);         // results in 3 ft
+    auto m3 = cube(3_ft);          // results in 27 ft³
+    auto m4 = si::sin(1_deg) + si::cos(2_deg) + si::tan(3_deg); // sin, cos, tan
+    auto m5 = arcsin(1) + arccos(2) + arctan(3);                // inverse sin, cos, tan
+    auto m6 = sin2(1_deg) + sin2(2_deg) + tan2(3_deg);          // sin²x, cos²x, or tan²x
+    auto m7 = arctan2(1_m, 1_m) + arctan2(2_deg, 2_deg);        // 2-argument arctangent
+    auto m8 = lerp(1_m, 2_m, 0.7); // linearly interpolate
+    auto m9 = mean(v);             // arithmetic mean of vector
 
     // Helper Functions
     // ----------------
-    swap(i1, i2);                  // swap the content
+    length h1 = abs(-10.0_m);      // quantity as absolute value 
+    swap(m8, m9);                  // swap the content
 
     // Own Units
     // ---------

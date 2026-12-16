@@ -164,29 +164,8 @@ namespace si {
 		template <class T, class U> [[nodiscard]] inline constexpr vec2<detail::vec_common_type_t<T, U>> max(const vec2<T>& lhs, const vec2<U>& rhs) { return { max(lhs.x, rhs.x), max(lhs.y, rhs.y) }; }
 		template <class T, class U> [[nodiscard]] inline constexpr vec3<detail::vec_common_type_t<T, U>> max(const vec3<T>& lhs, const vec3<U>& rhs) { return { max(lhs.x, rhs.x), max(lhs.y, rhs.y), max(lhs.z, rhs.z) }; }
 
-		// clamping (componentwise)
-		template <class T, class U, class V> [[nodiscard]] inline constexpr std::enable_if_t<std::is_arithmetic_v<T>, std::common_type_t<T, U, V>> clamp(T value, U min, V max) { return (min > value) ? min : (max < value) ? max : value; }
-		template <class T, class U, class V> [[nodiscard]] inline constexpr vec2<detail::vec_common_type_t<T, U, V>> clamp(const vec2<T>& value, U min, V max) { return { clamp(value.x, min, max), clamp(value.y, min, max) }; }
-		template <class T, class U, class V> [[nodiscard]] inline constexpr vec2<detail::vec_common_type_t<T, U, V>> clamp(const vec2<T>& value, const vec2<U>& min, const vec2<V>& max) { return { clamp(value.x, min.x, max.x), clamp(value.y, min.y, max.y) }; }
-		template <class T, class U, class V> [[nodiscard]] inline constexpr vec3<detail::vec_common_type_t<T, U, V>> clamp(const vec3<T>& value, U min, V max) { return { clamp(value.x, min, max), clamp(value.y, min, max), clamp(value.z, min, max) }; }
-		template <class T, class U, class V> [[nodiscard]] inline constexpr vec3<detail::vec_common_type_t<T, U, V>> clamp(const vec3<T>& value, const vec3<U>& min, const vec3<V>& max) { return { clamp(value.x, min.x, max.x), clamp(value.y, min.y, max.y), clamp(value.z, min.z, max.z) }; }
-
-		// dot product / inner product of two vectors
-		template <class T, class U> [[nodiscard]] inline constexpr auto dot(const vec2<T>& lhs, const vec2<U>& rhs) { return lhs.x * rhs.x + lhs.y * rhs.y; }
-		template <class T, class U> [[nodiscard]] inline constexpr auto dot(const vec3<T>& lhs, const vec3<U>& rhs) { return lhs.x * rhs.x + lhs.y * rhs.y + lhs.z * rhs.z; }
-
-		// Euclidean length of a vector
-		template <class T> [[nodiscard]] inline auto length(const vec2<T>& v) { return std::sqrt(dot(v, v)); }
-		template <class T> [[nodiscard]] inline auto length(const vec3<T>& v) { return std::sqrt(dot(v, v)); }
-
 		// normalization (returns null vector when given null vectors for robustness)
 		// multiplies with the inverse sqrt to be 1:1 compatible to GLM (avoids minimal, but noticeable deviations)
-		template <class T> [[nodiscard]] inline auto normalize(const vec2<T>& v) { auto l = length(v); return v * (l ? (1 / l) : 0); }
-		template <class T> [[nodiscard]] inline auto normalize(const vec3<T>& v) { auto l = length(v); return v * (l ? (1 / l) : 0); }
-
-		// Euclidean distance between to vectors / points
-		template <class T, class U> [[nodiscard]] inline auto distance(const vec2<T>& a, const vec2<U>& b) { return length(b - a); }
-		template <class T, class U> [[nodiscard]] inline auto distance(const vec3<T>& a, const vec3<U>& b) { return length(b - a); }
 
 		// cross product / outer product of two vectors
 		template <class T, class U> [[nodiscard]] inline constexpr vec3<detail::vec_common_type_t<T, U>> cross(const vec3<T>& lhs, const vec3<U>& rhs) { return { lhs.y * rhs.z - rhs.y * lhs.z, lhs.z * rhs.x - rhs.z * lhs.x, lhs.x * rhs.y - rhs.x * lhs.y }; }
@@ -466,33 +445,6 @@ namespace si {
 			RETURN_QUANTITY(result_dimension, value2(lhs, rhs) / value2(rhs, lhs));
 		}
 
-		// Computes the absolute value of x.
-		template <class Dimension, class T>
-		inline constexpr quantity<Dimension, T> abs(const quantity<Dimension, T>& x) {
-			return value(x) < 0.0 ? -x : x;
-		}
-
-		template <class Lhs, class Rhs, class = enable_for_si<Lhs, Rhs>>
-		inline constexpr auto dot(const Lhs& lhs, const Rhs& rhs) {
-			using result_dimension = dimension_add<Lhs, Rhs>;
-			RETURN_QUANTITY(result_dimension, dot(value(lhs), value(rhs)));
-		}
-
-		template <class Dimension, class T>
-		inline auto normalize(const quantity<Dimension, T>& x) {
-			return normalize(value(x));
-		}
-
-		template <class Dimension, class T>
-		inline auto norm(const quantity<Dimension, T>& x) {
-			return quantity{ Dimension(), length(value(x)) };
-		}
-
-		template <class T>
-		inline auto distance(const quantity<dimension<1, 0, 0, 0, 0, 0, 0, 0>, T>& a, const quantity<dimension<1, 0, 0, 0, 0, 0, 0, 0>, T>& b) {
-			return quantity{ dimension<1, 0, 0, 0, 0, 0, 0, 0>(), distance(value(a), value(b)) };
-		}
-
 		template <long Exponent, class Dimension, class T>
 		inline auto pow(const quantity<Dimension, T>& x) {
 			using std::pow;
@@ -516,25 +468,11 @@ namespace si {
 			RETURN_QUANTITY(result_dimension, sqrt(value(x)));
 		}
 
-		template <class Dimension, class T>
-		inline constexpr auto deangle(const quantity<Dimension, T>& x) {
-			using result_dimension = dimension<Dimension::length, Dimension::mass, Dimension::time, Dimension::temperature, Dimension::current, Dimension::substance, Dimension::luminous, Dimension::data>;
-			RETURN_QUANTITY(result_dimension, value(x));
-		}
-
 		template <class T> struct element_count : std::integral_constant<int, 1> {};
 		template <class Dimension, class T> struct element_count<quantity<Dimension, T>> : element_count<T> {};
 
 		template <class T>
 		inline constexpr long element_count_v = element_count<T>::value;
-
-		template <class Value, class Min, class Max>
-		inline constexpr auto clamp(const Value& x, const Min& min, const Max& max) {
-			static_assert(has_common_dimension_v<Value, Min>, "Units do not match");
-			static_assert(has_common_dimension_v<Value, Max>, "Units do not match");
-			using result_dimension = dimension_of_t<Value>;
-			RETURN_QUANTITY(result_dimension, std::clamp(value(x), value(min), value(max)));
-		}
 
 		// Provides compile-time rational arithmetic support.
 		template <long num, long denom = 1>
@@ -693,16 +631,9 @@ namespace si {
 	template <class Dimension, long long num = 1, long long denom = 1>
 	using unit = detail::unit<detail::dimension_of_t<Dimension>, detail::ratio<num, denom>>;
 
-	using detail::abs;
-	using detail::normalize;
-	using detail::norm;
-	using detail::distance;
 	using detail::pow;
 	using detail::root;
 	using detail::sqrt;
-	using detail::dot;
-	using detail::clamp;
-	using detail::deangle;
 	using detail::is_si;
 	using detail::is_si_v;
 } // end of namespace

@@ -136,28 +136,6 @@ namespace si {
   UNIT celsius           = detail::unit<detail::temperature_dimension, detail::tag_celsius>();
   typedef angle radians;
 
-  // Trigonometric Functions
-  // -----------------------
-  /// @brief Calculates sine, cosine, or tangens of an angle.
-  [[nodiscard]] inline dimensionless sin(angle a) { return std::sinl(a); }
-  [[nodiscard]] inline dimensionless cos(angle a) { return std::cosl(a); }
-  [[nodiscard]] inline dimensionless tan(angle a) { return std::tanl(a); }
-
-  /// @brief Calculates inverse sine, cosine, or tangens to an angle.
-  [[nodiscard]] inline angle arcsin(dimensionless a) { return std::asinl(a); }
-  [[nodiscard]] inline angle arccos(dimensionless a) { return std::acosl(a); }
-  [[nodiscard]] inline angle arctan(dimensionless a) { return std::atanl(a); }
-
-  /// @brief Calculates sin²x, cos²x, or tan²x of an angle.
-  [[nodiscard]] inline angle sin2(angle x) { return 0.5 * (1. - std::cosl(2. * x)); }
-  [[nodiscard]] inline angle cos2(angle x) { return 0.5 * (1. + std::cosl(2. * x)); }
-  [[nodiscard]] inline angle tan2(angle x) { return std::tanl(x) * std::tanl(x); }
-
-  /// @brief Calculates the atangens of two angles/length/speed.
-  [[nodiscard]] inline angle arctan2(angle y, angle x) { return std::atan2l(y, x); }
-  [[nodiscard]] inline angle arctan2(length y, length x) { return std::atan2(meters(y), meters(x)); }
-  [[nodiscard]] inline angle arctan2(velocity y, velocity x) { return std::atan2(m_per_s(y), m_per_s(x)); }
-
   // Comparison-based Functions
   // --------------------------
   /// @brief Returns the minimum of two values.
@@ -218,8 +196,39 @@ namespace si {
       return total / vec.size();
   }
 
-  // Interpolation Functions
-  // -----------------------
+  // Math Functions
+  // --------------
+  /// @brief Raise any number <x> to power of 2 (x² or x*x).
+  template <typename T>
+  [[nodiscard]] inline constexpr auto square(T x) { return x * x; }
+
+  /// @brief Calculates the square root of an angle (a).
+  [[nodiscard]] inline angle sqrt(angle a) { return std::sqrtl(a); }
+
+  /// @brief Raise any number <x> to power of 3 (x³ or x*x*x).
+  template <typename T>
+  [[nodiscard]] inline constexpr auto cube(T x) { return x * x * x; }
+
+  /// @brief Calculates sine, cosine, or tangens of an angle.
+  [[nodiscard]] inline dimensionless sin(angle a) { return std::sinl(a); }
+  [[nodiscard]] inline dimensionless cos(angle a) { return std::cosl(a); }
+  [[nodiscard]] inline dimensionless tan(angle a) { return std::tanl(a); }
+
+  /// @brief Calculates inverse sine, cosine, or tangens to an angle.
+  [[nodiscard]] inline angle arcsin(dimensionless a) { return std::asinl(a); }
+  [[nodiscard]] inline angle arccos(dimensionless a) { return std::acosl(a); }
+  [[nodiscard]] inline angle arctan(dimensionless a) { return std::atanl(a); }
+
+  /// @brief Calculates sin²x, cos²x, or tan²x of an angle.
+  [[nodiscard]] inline angle sin2(angle x) { return 0.5 * (1. - std::cosl(2. * x)); }
+  [[nodiscard]] inline angle cos2(angle x) { return 0.5 * (1. + std::cosl(2. * x)); }
+  [[nodiscard]] inline angle tan2(angle x) { return std::tanl(x) * std::tanl(x); }
+
+  /// @brief Calculates the atangens of two angles/length/speed.
+  [[nodiscard]] inline angle arctan2(angle y, angle x) { return std::atan2l(y, x); }
+  [[nodiscard]] inline angle arctan2(length y, length x) { return std::atan2(meters(y), meters(x)); }
+  [[nodiscard]] inline angle arctan2(velocity y, velocity x) { return std::atan2(m_per_s(y), m_per_s(x)); }
+
   /// @brief Computes the linear interpolation between a and b, if the parameter t is inside [0, 1].
   template <typename T>
   [[nodiscard]] inline constexpr auto lerp(T a, T b, double t) {
@@ -228,17 +237,9 @@ namespace si {
 
   // Helper Functions
   // ----------------
-
-  /// @brief Raise any number <x> to power of 2 (x² or x*x).
+  /// @brief Computes the absolute value of x.
   template <typename T>
-  [[nodiscard]] inline constexpr auto square(T x) { return x * x; }
-
-  /// @brief Raise any number <x> to power of 3 (x³ or x*x*x).
-  template <typename T>
-  [[nodiscard]] inline constexpr auto cube(T x) { return x * x * x; }
-
-  /// @brief Calculates the square root of an angle (a).
-  [[nodiscard]] inline angle sqrt(angle a) { return std::sqrtl(a); }
+  [[nodiscard]] inline constexpr auto abs(const T x) { return (x < si::zero) ? -x : x; }
 
   /// @brief Swap the content of two quantities.
   template<typename T>
