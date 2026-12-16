@@ -11,6 +11,20 @@ void cheat_sheet() {   using namespace si;
     length e = to_length("3m");    // string to length conversion
     // length bad = 1_kg;          // ERROR: Units do not match
 
+    // Comparisons
+    // -----------
+    bool good = (1_m > 1_ft);      // correct 
+    // bool bad = (1_m > 1_kg);    // ERROR: Units do not match
+    if (a) { }                     // check for non-zero
+    if (!a) { }                    // check for zero
+    if (a > si::zero) { }          // universal zero check
+    length lo = min(1_m, 2_m);     // minimum of two quantities
+    length hi = max(1_m, 2_m);     // maximum of two quantities
+    length in = clamp(a, 0_m, 5_m);// clamp between two quantities
+    std::vector<length> v = { 1_m, 2_m, 3_m };
+    length low = min(v);           // min quantity in vector
+    length high = max(v);          // max quantity in vector
+
     // Calculations
     // ------------
     auto t = 1_h + 7_min + 9_s;    // time added
@@ -24,18 +38,6 @@ void cheat_sheet() {   using namespace si;
     temperature T = 10_degC + 5_K; // different units
     auto DS = 5_TB / 1_s;          // data speed from data size per time
     length W = wavelength_formula(constant::c, 100_Hz); // using a formula
-
-    // Comparisons
-    // -----------
-    bool good = (1_m > 1_ft);      // correct 
-    // bool bad = (1_m > 1_kg);    // ERROR: Units do not match
-    bool none = (0_m == si::zero); // check if zero
-    length lo = min(1_m, 2_m);     // minimum of two quantities
-    length hi = max(1_m, 2_m);     // maximum of two quantities
-    length in = clamp(hi, 0_m, 5_m); // clamp between two quantities
-    std::vector<length> v = { 1_m, 2_m, 3_m };
-    length low = min(v);           // minimum in vector
-    length high = max(v);          // maximum in vector
 
     // Loops
     // -----
