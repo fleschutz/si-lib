@@ -28,7 +28,7 @@ int main() {   using namespace si;
 🧱 Building Blocks
 -------------------
 
-|                       | Example                                   | Location                                       |
+|   Component           | Example                                   | Location                                       |
 | --------------------- | ----------------------------------------- | ---------------------------------------------- |
 | Namespace             | *si::*                                    | (in all header files)                          |
 | Datatypes             | *mass*                                    | [<si/datatypes.h>](include/si/datatypes.h)     |
