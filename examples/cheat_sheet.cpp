@@ -30,12 +30,13 @@ void cheat_sheet() {   using namespace si;
     // -----------
     bool good = (1_m > 1_ft);      // correct 
     // bool bad = (1_m > 1_kg);    // ERROR: Units do not match
-	length lo = min(1_m, 2_m);     // minimum of two quantities
-	length hi = max(1_m, 2_m);     // maximum of two quantities
-	length in = clamp(hi, 0_m, 5_m); // clamp between two quantities
-	std::vector<length> v = { 1_m, 2_m, 3_m };
-	length low = min(v);           // minimum in vector
-	length high = max(v);          // maximum in vector
+    bool none = (0_m == si::zero); // check if zero
+    length lo = min(1_m, 2_m);     // minimum of two quantities
+    length hi = max(1_m, 2_m);     // maximum of two quantities
+    length in = clamp(hi, 0_m, 5_m); // clamp between two quantities
+    std::vector<length> v = { 1_m, 2_m, 3_m };
+    length low = min(v);           // minimum in vector
+    length high = max(v);          // maximum in vector
 
     // Loops
     // -----
@@ -50,18 +51,6 @@ void cheat_sheet() {   using namespace si;
     angle a5 = 10800_arcmin;       // or as arcminutes
     angle a6 = 648000_arcsec;      // or as arcseconds
     angle a7 = radians(3.14);      // or constructed from number
-
-    // Trigonometric Functions
-    // -----------------------
-    auto t1 = si::sin(1_deg) + si::cos(2_deg) + si::tan(3_deg); // sin, cos, tan
-    auto t2 = arcsin(1) + arccos(2) + arctan(3);                // inverse sin, cos, tan
-    auto t3 = sin2(1_deg) + sin2(2_deg) + tan2(3_deg);          // sin²x, cos²x, or tan²x
-    auto t4 = arctan2(1_m, 1_m) + arctan2(2_deg, 2_deg);        // 2-argument arctangent
-
-	// Interpolation Functions
-	// -----------------------
-	auto i1 = lerp(1_m, 2_m, 0.7); // linearly interpolate
-	auto i2 = mean(v);             // arithmetic mean of vector
 
     // Ratios
     // ------
@@ -82,6 +71,22 @@ void cheat_sheet() {   using namespace si;
     auto e5 = to_scientific(len);  // convert to a string in scientific notation (="4.200×10^1 m)
     auto e6 = to_percent(len,84_m);// convert to a string as percentage (="50%")
     std::cout << len << std::endl; // output in SI units ("42.0 m", uses to_string())
+
+    // Trigonometric Functions
+    // -----------------------
+    auto t1 = si::sin(1_deg) + si::cos(2_deg) + si::tan(3_deg); // sin, cos, tan
+    auto t2 = arcsin(1) + arccos(2) + arctan(3);                // inverse sin, cos, tan
+    auto t3 = sin2(1_deg) + sin2(2_deg) + tan2(3_deg);          // sin²x, cos²x, or tan²x
+    auto t4 = arctan2(1_m, 1_m) + arctan2(2_deg, 2_deg);        // 2-argument arctangent
+
+    // Interpolation Functions
+    // -----------------------
+    auto i1 = lerp(1_m, 2_m, 0.7); // linearly interpolate
+    auto i2 = mean(v);             // arithmetic mean of vector
+
+    // Helper Functions
+    // ----------------
+    swap(i1, i2);                  // swap the content
 
     // Own Units
     // ---------

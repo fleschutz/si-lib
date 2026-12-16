@@ -58,9 +58,9 @@ void speed_examples() {
     cout << speed_sum << " or " << to_equivalent(speed_sum) << endl;
 
 
-    cout << " 9. What's the min/max/mean/sum of some speed values? ";
+    cout << " 9. What's the min/max/mean/sum of the same speed values? ";
     std::vector<velocity> speeds = { 1_m_per_s, 1_km_per_s, 1_km_per_h, 1_Mach, 1_kn, 1_mi_per_h, 1_ft_per_min };
-    cout << " min=" << min(speeds) << " max=" << max(speeds) << " mean=" << mean(speeds) << " sum=" << sum(speeds) << endl;
+    cout << min(speeds) << " min, " << max(speeds) << " max, " << mean(speeds) << " avg, " << sum(speeds) << " total" << endl;
 
 
     cout << "10. Simulate a 1GB download at 100MB/s...";

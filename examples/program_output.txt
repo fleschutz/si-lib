@@ -11,7 +11,7 @@ We need 20 tiles and color for 23.7 m² or 28.3 yd²
  6. A car's braking distance from 100km/h on dry asphalt is... 48.2 m or 52.7 yd
  7. A car's braking distance from 100km/h on wet asphalt is... 64.3 m or 70.3 yd
  8. What's the sum of 1m/s + 1km/s + 1km/h + 1Mach + 1kn + 1mph + 1ft/min? 4796.1 km/h or 4.0 Mach
- 9. The min/max/average/sum of an array of speeds is... min=18288.0 mm/h max=3600.0 km/h avg=685.2 km/h sum=4796.1 km/h
+ 9. What's the min/max/mean/sum of the same speed values? 18.3 m/h min, 3600.0 km/h max, 685.2 km/h avg, 4796.1 km/h total
 10. Simulate a 1GB download at 100MB/s...0%, 10%, 20%, 30%, 40%, 50%, 60%, 70%, 80%, 90%, 1.0 GB downloaded in 10.0 s
 
     === ASTRONOMY EXAMPLES ===

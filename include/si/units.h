@@ -163,13 +163,13 @@ namespace si {
   /// @brief Returns the minimum of two values.
   template <typename T>
   [[nodiscard]] inline constexpr auto min(T x, T y) {
-	  return (x < y) ? x : y;
+      return (x < y) ? x : y;
   }
 
   /// @brief Returns the maximum of two values.
   template <typename T>
   [[nodiscard]] inline constexpr auto max(T x, T y) {
-	  return (x > y) ? x : y;
+      return (x > y) ? x : y;
   }
 
   /// @brief Clamp any number <x> between <min> and <max> value.
@@ -183,39 +183,39 @@ namespace si {
   /// @brief Returns the minimum of values in a vector.
   template <typename T>
   [[nodiscard]] inline constexpr auto min(std::vector<T> const& vec) {
-    auto minimum = vec[0];
-	for (auto item : vec)
-		if (item < minimum)
-			minimum = item;
-    return minimum;
+      auto minimum = vec[0];
+      for (auto item : vec)
+          if (item < minimum)
+              minimum = item;
+      return minimum;
   }
 
   /// @brief Returns the maximum of values in a vector.
   template <typename T>
   [[nodiscard]] inline constexpr auto max(std::vector<T> const& vec) {
-    auto maximum = vec[0];
-	for (auto item : vec)
-		if (item > maximum)
-			maximum = item;
+      auto maximum = vec[0];
+      for (auto item : vec)
+          if (item > maximum)
+              maximum = item;
     return maximum;
   }
 
   /// @brief Returns the sum of values in a vector.
   template <typename T>
   [[nodiscard]] inline constexpr auto sum(std::vector<T> const& vec) {
-    auto total = vec[0] - vec[0];
-	for (auto item : vec)
-		total += item;
-    return total;
+      auto total = vec[0] - vec[0];
+      for (auto item : vec)
+          total += item;
+      return total;
   }
 
   /// @brief Returns the arithmetic mean of values in a vector.
   template <typename T>
   [[nodiscard]] inline constexpr auto mean(std::vector<T> const& vec) {
-    auto total = vec[0] - vec[0];
-	for (auto item : vec)
-		total += item;
-    return total / vec.size();
+      auto total = vec[0] - vec[0];
+      for (auto item : vec)
+          total += item;
+      return total / vec.size();
   }
 
   // Interpolation Functions
@@ -223,11 +223,11 @@ namespace si {
   /// @brief Computes the linear interpolation between a and b, if the parameter t is inside [0, 1].
   template <typename T>
   [[nodiscard]] inline constexpr auto lerp(T a, T b, double t) {
-	  return a + t * (b - a);
+      return a + t * (b - a);
   }
 
-  // Helper Functions and Templates
-  // -----------------------------
+  // Helper Functions
+  // ----------------
 
   /// @brief Raise any number <x> to power of 2 (x² or x*x).
   template <typename T>
@@ -240,6 +240,9 @@ namespace si {
   /// @brief Calculates the square root of an angle (a).
   [[nodiscard]] inline angle sqrt(angle a) { return std::sqrtl(a); }
 
+  /// @brief Swap the content of two quantities.
+  template<typename T>
+  inline void swap(T& a, T& b) { T temp = a; a = b; b = temp; }
 
 } // end of namespace
 
