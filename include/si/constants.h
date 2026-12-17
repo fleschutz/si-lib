@@ -16,8 +16,8 @@ namespace si { namespace constant {                             // singular for 
   SET(e,                 1.602'176'634e-19, coulombs);          // the elementary charge (symbol: e)
   SET(k_B,                   1.380'649e-23, joules_per_K);      // Boltzmann constant (symbol: k)
   SET(N_A,                   6.02214076e23, per_mol);           // Avogadro constant (symbol: N_A)
-  SET(K_cd,                            683, lumens_per_watt);   // the luminous efficacy of monochromatic radiation of frequency 540 THz
-  SET(g_n,                        9.806'65, m_per_s2);          // standard acceleration of gravity
+  SET(K_cd,                            683, lumens_per_W);      // the luminous efficacy of monochromatic radiation of frequency 540 THz
+  SET(g_n,                        9.806'65, m_per_s2);          // standard acceleration of gravity (symbol: g_n)
   SET(atm,                         101'325, pascals);           // standard atmosphere
   SET(ssp,                         100'000, pascals);           // standard-state pressure
 

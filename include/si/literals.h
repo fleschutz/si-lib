@@ -313,7 +313,7 @@ namespace si {
   // luminous flux in...
   UDL(_lm,       1, lumens);              // 1_lm       (lumen)
   UDL(_lm_s,     1, lumenseconds);        // 1_lm_s     (lumen second)
-  UDL(_lm_per_W, 1, lumens_per_watt);     // 1_lm_per_W (lumen per watt)
+  UDL(_lm_per_W, 1, lumens_per_W);        // 1_lm_per_W (lumen per watt)
   // luminous flux per area in...
   UDL(_klx,    1e3, lux);                 // 1_klx (kilolux)
   UDL( _lx,      1, lux);                 // 1_lx  (lux)
@@ -343,8 +343,8 @@ namespace si {
   UDL(_Nm,       1, newtonmeters);        // 1_Nm  (newtonmeter)
   UDL(_km3_per_s2,1e9, m3_per_s2);        // 1_km3_per_s2 (km³/s²)
   UDL(_kg_per_mol,1, kg_per_mol);         // 1_kg_per_mol (kg/mol)
-  UDL(_kg_per_W, 1, kg_per_watt);         // 1_kg_per_W (kg/W)
-  UDL(_kg_per_kW,1e-3, kg_per_watt);      // 1_kg_per_kW (kg/kW)
+  UDL(_kg_per_W, 1, kg_per_W);            // 1_kg_per_W (kg/W)
+  UDL(_kg_per_kW,1e-3, kg_per_W);         // 1_kg_per_kW (kg/kW)
 
   // Imperial and US Units [2]
   // ---------------------

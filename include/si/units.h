@@ -97,7 +97,7 @@ namespace si {
   UNIT steradians     = unit<detail::dimensionless>();
   UNIT lumens         = candelas * steradians;
   UNIT lumenseconds   = lumens * seconds;
-  UNIT lumens_per_watt = lumens / watts;
+  UNIT lumens_per_W   = lumens / watts;
   UNIT lux            = lumens / (meters * meters);
 
   UNIT kg_per_mol     = kilograms / moles;
@@ -106,7 +106,7 @@ namespace si {
   UNIT mols_per_s     = moles / seconds;
   UNIT per_mol        = unit<per_substance>();
 
-  UNIT kg_per_watt    = kilograms / watts;
+  UNIT kg_per_W       = kilograms / watts;
 
   // Imperial Units
   // --------------
