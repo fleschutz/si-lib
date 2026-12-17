@@ -7,7 +7,5 @@ var searchData=
   ['newtons_4',['newtons',['../namespacesi.html#a1de972070ce55fe49f2f845d599c47b8',1,'si']]],
   ['newtons_5fmotion_5fformula_5',['Newtons_motion_formula',['../namespacesi.html#a8774e5c560af92b2bf1116f52ef33a69',1,'si']]],
   ['newtons_5fper_5fa2_6',['newtons_per_A2',['../namespacesi.html#aa0bb3ba4e5870a7f409304cefb76a92e',1,'si']]],
-  ['newtonseconds_7',['newtonseconds',['../namespacesi.html#adbc9d1489f9461cfa3450283f525df9e',1,'si']]],
-  ['norm_8',['norm',['../namespacesi_1_1detail.html#a968bd701e510d4389690ce5d26fe2892',1,'si::detail::norm()'],['../namespacesi.html#a968bd701e510d4389690ce5d26fe2892',1,'si::norm()']]],
-  ['normalize_9',['normalize',['../namespacesi_1_1internal.html#a65c55b321ece6a1562fdaaf8c6d7cdfc',1,'si::internal::normalize(const vec2&lt; T &gt; &amp;v)'],['../namespacesi_1_1internal.html#ac88258871c8ece31dfd67619d91c0617',1,'si::internal::normalize(const vec3&lt; T &gt; &amp;v)'],['../namespacesi_1_1detail.html#a44eade38a956fac2e945f6c03c399236',1,'si::detail::normalize()'],['../namespacesi.html#a44eade38a956fac2e945f6c03c399236',1,'si::normalize()']]]
+  ['newtonseconds_7',['newtonseconds',['../namespacesi.html#adbc9d1489f9461cfa3450283f525df9e',1,'si']]]
 ];

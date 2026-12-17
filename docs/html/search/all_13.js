@@ -28,5 +28,6 @@ var searchData=
   ['statute_5fmiles_25',['statute_miles',['../namespacesi.html#ae3778f82fc8b74d6dae365bbb97e0c50',1,'si']]],
   ['steradians_26',['steradians',['../namespacesi.html#a2d3cb2e1736f742de9154600051875d9',1,'si']]],
   ['substance_27',['substance',['../structsi_1_1detail_1_1dimension.html#aee1a214b6aec8428659eaf6d61f97b75',1,'si::detail::dimension']]],
-  ['sum_5fof_5farray_28',['sum_of_array',['../namespacesi.html#a2bfc3a7b4036257a5043bf185432447d',1,'si']]]
+  ['sum_28',['sum',['../namespacesi.html#a57bab565fa2127806dbdfd271c9d6247',1,'si']]],
+  ['swap_29',['swap',['../namespacesi.html#a71c460727c49eb2f9d35cdae53c6effd',1,'si']]]
 ];

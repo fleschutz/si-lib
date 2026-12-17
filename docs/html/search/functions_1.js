@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['abs_0',['abs',['../namespacesi_1_1internal.html#a2c4a3fdcf4973b7a2dfceb6e2d63c8bf',1,'si::internal::abs(const vec2&lt; T &gt; &amp;v)'],['../namespacesi_1_1internal.html#a53245177fe315466202289872d94df85',1,'si::internal::abs(const vec3&lt; T &gt; &amp;v)'],['../namespacesi_1_1detail.html#ad4b7fd244df033e64c0440a82b3b0c48',1,'si::detail::abs()'],['../namespacesi.html#ad4b7fd244df033e64c0440a82b3b0c48',1,'si::abs(const quantity&lt; Dimension, T &gt; &amp;x)']]],
+  ['abs_0',['abs',['../namespacesi_1_1internal.html#a2c4a3fdcf4973b7a2dfceb6e2d63c8bf',1,'si::internal::abs(const vec2&lt; T &gt; &amp;v)'],['../namespacesi_1_1internal.html#a53245177fe315466202289872d94df85',1,'si::internal::abs(const vec3&lt; T &gt; &amp;v)'],['../namespacesi.html#a9e180a177b5b0159ceac650199902ff0',1,'si::abs(const T x)']]],
   ['absorbed_5fdose_5fformula_1',['absorbed_dose_formula',['../namespacesi.html#a1373dc79b9e5e9dc982936662e70c632',1,'si']]],
   ['acceleration_5ffor_5fdistance_5fformula_2',['acceleration_for_distance_formula',['../namespacesi.html#aab7b6e0d861b7e88a8c9408d39785dfd',1,'si']]],
   ['acceleration_5ffor_5fspeed_5fformula_3',['acceleration_for_speed_formula',['../namespacesi.html#a049dda28603643f3fa4c8d962498eab0',1,'si']]],
@@ -13,17 +13,16 @@ var searchData=
   ['arccos_10',['arccos',['../namespacesi.html#a651403fca00b514631d7410e1a4903ea',1,'si']]],
   ['arcsin_11',['arcsin',['../namespacesi.html#a16f66c0578703a2f8d9ed1e7486fbad1',1,'si']]],
   ['arctan_12',['arctan',['../namespacesi.html#a53e1b69e95ab06a7bd903f039c44e0ab',1,'si']]],
-  ['area_5fof_5fcircle_5fformula_13',['area_of_circle_formula',['../namespacesi.html#ab299a1abdf31ee07f426e6039757d229',1,'si']]],
-  ['area_5fof_5fcone_5fformula_14',['area_of_cone_formula',['../namespacesi.html#a1c15211090f8953c408a5ef078bc708e',1,'si']]],
-  ['area_5fof_5fcube_5fformula_15',['area_of_cube_formula',['../namespacesi.html#ab29dcf01ca421aa64bfe2bf5de7a6412',1,'si']]],
-  ['area_5fof_5fcylinder_5fformula_16',['area_of_cylinder_formula',['../namespacesi.html#ae8944b803ea47ea16842cbb651e53b3c',1,'si']]],
-  ['area_5fof_5fellipse_5fformula_17',['area_of_ellipse_formula',['../namespacesi.html#a2385401fc0638aba5945284430a811e1',1,'si']]],
-  ['area_5fof_5frectangle_5fformula_18',['area_of_rectangle_formula',['../namespacesi.html#a36c43b123f246756f5ff227f533c039e',1,'si']]],
-  ['area_5fof_5fsphere_5fformula_19',['area_of_sphere_formula',['../namespacesi.html#aaab351c924e18b68a7653f6a246d784a',1,'si']]],
-  ['area_5fof_5fsquare_5fformula_20',['area_of_square_formula',['../namespacesi.html#aa59ae0f6664db24be353367fbebfeea5',1,'si']]],
-  ['area_5fof_5ftrapezoid_5fformula_21',['area_of_trapezoid_formula',['../namespacesi.html#a4193defc3cdec39f9d2d8ab1d5cf41d5',1,'si']]],
-  ['area_5fof_5ftriangle_5fformula_22',['area_of_triangle_formula',['../namespacesi.html#a71789a9cd6ce9928b69acea1af878b67',1,'si']]],
-  ['atan2_23',['atan2',['../namespacesi.html#af1e4eb447f2c61db29077be34999620f',1,'si::atan2(angle y, angle x)'],['../namespacesi.html#a81a573afed539e1d00d6a588739ff7de',1,'si::atan2(length y, length x)'],['../namespacesi.html#a0da56541a0f06f582903c68d451dcf37',1,'si::atan2(velocity y, velocity x)']]],
-  ['average_5fspeed_5fformula_24',['average_speed_formula',['../namespacesi.html#a2ebd9cc4faddb75a36ce1f2e3c50f92a',1,'si']]],
-  ['avg_5fof_5farray_25',['avg_of_array',['../namespacesi.html#a767cb096f4049fcd7845b8687a96d428',1,'si']]]
+  ['arctan2_13',['arctan2',['../namespacesi.html#ab9c4422f6fd120b3a46aa46e42590edd',1,'si::arctan2(angle y, angle x)'],['../namespacesi.html#aecf5e1baffd2376c617dd0dce1c39b53',1,'si::arctan2(length y, length x)'],['../namespacesi.html#a655f3f5d7b5cf870806c135b71b0c36d',1,'si::arctan2(velocity y, velocity x)']]],
+  ['area_5fof_5fcircle_5fformula_14',['area_of_circle_formula',['../namespacesi.html#ab299a1abdf31ee07f426e6039757d229',1,'si']]],
+  ['area_5fof_5fcone_5fformula_15',['area_of_cone_formula',['../namespacesi.html#a1c15211090f8953c408a5ef078bc708e',1,'si']]],
+  ['area_5fof_5fcube_5fformula_16',['area_of_cube_formula',['../namespacesi.html#ab29dcf01ca421aa64bfe2bf5de7a6412',1,'si']]],
+  ['area_5fof_5fcylinder_5fformula_17',['area_of_cylinder_formula',['../namespacesi.html#ae8944b803ea47ea16842cbb651e53b3c',1,'si']]],
+  ['area_5fof_5fellipse_5fformula_18',['area_of_ellipse_formula',['../namespacesi.html#a2385401fc0638aba5945284430a811e1',1,'si']]],
+  ['area_5fof_5frectangle_5fformula_19',['area_of_rectangle_formula',['../namespacesi.html#a36c43b123f246756f5ff227f533c039e',1,'si']]],
+  ['area_5fof_5fsphere_5fformula_20',['area_of_sphere_formula',['../namespacesi.html#aaab351c924e18b68a7653f6a246d784a',1,'si']]],
+  ['area_5fof_5fsquare_5fformula_21',['area_of_square_formula',['../namespacesi.html#aa59ae0f6664db24be353367fbebfeea5',1,'si']]],
+  ['area_5fof_5ftrapezoid_5fformula_22',['area_of_trapezoid_formula',['../namespacesi.html#a4193defc3cdec39f9d2d8ab1d5cf41d5',1,'si']]],
+  ['area_5fof_5ftriangle_5fformula_23',['area_of_triangle_formula',['../namespacesi.html#a71789a9cd6ce9928b69acea1af878b67',1,'si']]],
+  ['average_5fspeed_5fformula_24',['average_speed_formula',['../namespacesi.html#a2ebd9cc4faddb75a36ce1f2e3c50f92a',1,'si']]]
 ];

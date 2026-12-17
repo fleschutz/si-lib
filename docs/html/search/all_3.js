@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['c_0',['Physical Quantities and Units in Modern C++',['../index.html',1,'']]],
+  ['c_0',['Physical Quantities and Units in C++',['../index.html',1,'']]],
   ['candelas_1',['candelas',['../namespacesi.html#ab9c40fe5359daa52b822a38e2cfa6586',1,'si']]],
   ['celsius_2',['celsius',['../namespacesi.html#a01aab11d4cbdbce286c609c0e9ac239a',1,'si']]],
   ['centi_3',['centi',['../namespacesi.html#aeba08646202490865610cb8f6f6a176a',1,'si']]],
@@ -17,19 +17,18 @@ var searchData=
   ['check_5fsome_5ffeatures_14',['check_some_features',['../namespacesi.html#ac3c4c5f8e73b47938f1dae6bd9f9d3bb',1,'si']]],
   ['check_5fvarious_5funits_15',['check_various_units',['../namespacesi.html#aa8762e9d8197afc9765df2ed68494288',1,'si']]],
   ['circumference_5fof_5fcircle_5fformula_16',['circumference_of_circle_formula',['../namespacesi.html#a79ca0c308177a632bfe18de20e78c839',1,'si']]],
-  ['clamp_17',['clamp',['../namespacesi_1_1internal.html#a46269ade0028550829527ff3cb51c971',1,'si::internal::clamp(T value, U min, V max)'],['../namespacesi_1_1internal.html#a2757ab7379ff9b76bd6f85eb5e0038c2',1,'si::internal::clamp(const vec2&lt; T &gt; &amp;value, U min, V max)'],['../namespacesi_1_1internal.html#a6b707d06c2c990a04598a6c831e80b00',1,'si::internal::clamp(const vec2&lt; T &gt; &amp;value, const vec2&lt; U &gt; &amp;min, const vec2&lt; V &gt; &amp;max)'],['../namespacesi_1_1internal.html#a8c74205119aef1f79b2df883d14ff811',1,'si::internal::clamp(const vec3&lt; T &gt; &amp;value, U min, V max)'],['../namespacesi_1_1internal.html#a8f1b4cd56db2bb2d4d558ec9b65a5cfe',1,'si::internal::clamp(const vec3&lt; T &gt; &amp;value, const vec3&lt; U &gt; &amp;min, const vec3&lt; V &gt; &amp;max)'],['../namespacesi_1_1detail.html#a19a76a20eaa3208c168c5d86d2c735f7',1,'si::detail::clamp()'],['../namespacesi.html#a50291ece69c501e57f4d9b61e845910e',1,'si::clamp(T x, T min, T max)'],['../namespacesi.html#a19a76a20eaa3208c168c5d86d2c735f7',1,'si::clamp(const Value &amp;x, const Min &amp;min, const Max &amp;max)']]],
+  ['clamp_17',['clamp',['../namespacesi.html#a50291ece69c501e57f4d9b61e845910e',1,'si']]],
   ['climb_5frate_5fformula_18',['climb_rate_formula',['../namespacesi.html#a4529c3eeb18c02da07cef39525d3711a',1,'si']]],
   ['constants_2eh_19',['constants.h',['../constants_8h.html',1,'']]],
   ['consumed_5felectrical_5fpower_5fformula_20',['consumed_electrical_power_formula',['../namespacesi.html#a0c5f1a407b2cf2984ea03232880ffda9',1,'si']]],
   ['contributing_21',['🤝 Contributing',['../index.html#autotoc_md3',1,'']]],
   ['conversions_2eh_22',['conversions.h',['../conversions_8h.html',1,'']]],
-  ['copyright_23',['📜 License &amp;amp; Copyright',['../index.html#autotoc_md4',1,'']]],
-  ['core_2eh_24',['core.h',['../core_8h.html',1,'']]],
-  ['cos_25',['cos',['../namespacesi.html#a5dbcdf4bf2994c6abdf29147a75cf8eb',1,'si']]],
-  ['cos2_26',['cos2',['../namespacesi.html#a58c4cbf64f64226d7e16660fc2a9611a',1,'si']]],
-  ['coulombs_27',['coulombs',['../namespacesi.html#a97c7baf4105431af8347f64c596d71ca',1,'si']]],
-  ['coulombs_5fper_5fmol_28',['coulombs_per_mol',['../namespacesi.html#a230d44fd69bbbeaec5caf438a4c9b52f',1,'si']]],
-  ['cross_29',['cross',['../namespacesi_1_1internal.html#ade4caa81aab658eacff44ef3d4fd8b02',1,'si::internal']]],
-  ['cube_30',['cube',['../namespacesi.html#a644b606b4503df18073f1ec08ef85b29',1,'si']]],
-  ['current_31',['current',['../structsi_1_1detail_1_1dimension.html#a42955999ef8393a81005d047df2a7bc9',1,'si::detail::dimension']]]
+  ['core_2eh_23',['core.h',['../core_8h.html',1,'']]],
+  ['cos_24',['cos',['../namespacesi.html#a5dbcdf4bf2994c6abdf29147a75cf8eb',1,'si']]],
+  ['cos2_25',['cos2',['../namespacesi.html#a58c4cbf64f64226d7e16660fc2a9611a',1,'si']]],
+  ['coulombs_26',['coulombs',['../namespacesi.html#a97c7baf4105431af8347f64c596d71ca',1,'si']]],
+  ['coulombs_5fper_5fmol_27',['coulombs_per_mol',['../namespacesi.html#a230d44fd69bbbeaec5caf438a4c9b52f',1,'si']]],
+  ['cross_28',['cross',['../namespacesi_1_1internal.html#ade4caa81aab658eacff44ef3d4fd8b02',1,'si::internal']]],
+  ['cube_29',['cube',['../namespacesi.html#a644b606b4503df18073f1ec08ef85b29',1,'si']]],
+  ['current_30',['current',['../structsi_1_1detail_1_1dimension.html#a42955999ef8393a81005d047df2a7bc9',1,'si::detail::dimension']]]
 ];

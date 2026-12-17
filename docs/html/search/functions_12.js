@@ -10,5 +10,6 @@ var searchData=
   ['speed_5fof_5fsound_5fin_5fair_5fformula_7',['speed_of_sound_in_air_formula',['../namespacesi.html#a8ba72c85b5c861cf2c3e275fb24cfad2',1,'si']]],
   ['sqrt_8',['sqrt',['../namespacesi_1_1detail.html#a18cb73202ac834d54f52467b376b9d19',1,'si::detail::sqrt()'],['../namespacesi.html#a6e219a6ac4218f08b863332f2b53f647',1,'si::sqrt(angle a)'],['../namespacesi.html#a18cb73202ac834d54f52467b376b9d19',1,'si::sqrt(const quantity&lt; Dimension, T &gt; &amp;x)']]],
   ['square_9',['square',['../namespacesi.html#a2e6e36e0042def7dc4611c246dfd34a5',1,'si']]],
-  ['sum_5fof_5farray_10',['sum_of_array',['../namespacesi.html#a2bfc3a7b4036257a5043bf185432447d',1,'si']]]
+  ['sum_10',['sum',['../namespacesi.html#a57bab565fa2127806dbdfd271c9d6247',1,'si']]],
+  ['swap_11',['swap',['../namespacesi.html#a71c460727c49eb2f9d35cdae53c6effd',1,'si']]]
 ];

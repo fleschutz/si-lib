@@ -25,7 +25,7 @@
 var NAVTREE =
 [
   [ "API Reference", "index.html", [
-    [ "Physical Quantities and Units in Modern C++", "index.html", "index" ],
+    [ "Physical Quantities and Units in C++", "index.html", "index" ],
     [ "Namespaces", "namespaces.html", [
       [ "Namespace List", "namespaces.html", "namespaces_dup" ],
       [ "Namespace Members", "namespacemembers.html", [
@@ -60,11 +60,11 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "annotated.html",
-"namespacesi.html#a2e740c62e39c8ff3529091a4099cfede",
-"namespacesi.html#a81a573afed539e1d00d6a588739ff7de",
+"namespacesi.html#a2ebd9cc4faddb75a36ce1f2e3c50f92a",
+"namespacesi.html#a819ecdee5159666dba2652624bb31b9a",
 "namespacesi.html#acccd59ebb7f618aef8c595e60885d70e",
-"namespacesi_1_1detail.html#a968bd701e510d4389690ce5d26fe2892",
-"structsi_1_1internal_1_1vec_3_013_00_01detail_1_1vec__trivally__constructible_3_01T_01_4_01_4.html#a460cde47708cc92af54faae82e9dd881"
+"namespacesi_1_1detail.html#ab1c1a18529e4b0553d5a85120be072d9",
+"tests_8h.html#a5e98925c480bc9cecf9971b6a6ca1d86"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

@@ -9,7 +9,7 @@ var indexSectionsWithContent =
   6: "adeprstuv",
   7: "v",
   8: "dfrstu",
-  9: "abceilmpqu💡📜🔎🤝🧱"
+  9: "abceilpqu💡📜🔎🤝🧱"
 };
 
 var indexSectionNames =

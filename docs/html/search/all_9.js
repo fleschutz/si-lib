@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['in_20modern_20c_0',['Physical Quantities and Units in Modern C++',['../index.html',1,'']]],
+  ['in_20c_0',['Physical Quantities and Units in C++',['../index.html',1,'']]],
   ['inches_1',['inches',['../namespacesi.html#abaebd601a7997a760ab5b9366d2dba56',1,'si']]],
   ['infinity_2',['infinity',['../structsi_1_1detail_1_1quantity.html#ade0951128a967328a63b777c17ed916e',1,'si::detail::quantity']]],
   ['internal_2eh_3',['internal.h',['../internal_8h.html',1,'']]],

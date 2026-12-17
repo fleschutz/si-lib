@@ -7,6 +7,6 @@ var searchData=
   ['unit_3c_20dimension_2c_20ratio_3c_20n_2c_20n_20_3e_20_3e_4',['unit&lt; Dimension, ratio&lt; N, N &gt; &gt;',['../structsi_1_1detail_1_1unit_3_01Dimension_00_01ratio_3_01N_00_01N_01_4_01_4.html',1,'si::detail']]],
   ['unit_3c_20dimensionless_2c_20ratio_20_3e_5',['unit&lt; dimensionless, Ratio &gt;',['../structsi_1_1detail_1_1unit_3_01dimensionless_00_01Ratio_01_4.html',1,'si::detail']]],
   ['unit_3c_20dimensionless_2c_20ratio_3c_20n_2c_20n_20_3e_20_3e_6',['unit&lt; dimensionless, ratio&lt; N, N &gt; &gt;',['../structsi_1_1detail_1_1unit_3_01dimensionless_00_01ratio_3_01N_00_01N_01_4_01_4.html',1,'si::detail']]],
-  ['units_20in_20modern_20c_7',['Physical Quantities and Units in Modern C++',['../index.html',1,'']]],
+  ['units_20in_20c_7',['Physical Quantities and Units in C++',['../index.html',1,'']]],
   ['units_2eh_8',['units.h',['../units_8h.html',1,'']]]
 ];
