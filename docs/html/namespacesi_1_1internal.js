@@ -65,8 +65,5 @@ var namespacesi_1_1internal =
     [ "operator/=", "namespacesi_1_1internal.html#ad0b3120ceb5564ecc7f756968585b4f6", null ],
     [ "operator/=", "namespacesi_1_1internal.html#ae6fcfa21af27a256eacc94690a35f808", null ],
     [ "operator==", "namespacesi_1_1internal.html#abcd97cf13ce9ea29afb681d05b226697", null ],
-    [ "operator==", "namespacesi_1_1internal.html#a2d922183a53decb5eeece19d8f3b0292", null ],
-    [ "sign", "namespacesi_1_1internal.html#a86e76886963813a9d4e701a06147b9a0", null ],
-    [ "sign", "namespacesi_1_1internal.html#afb5379fb4fa6b778fafb45ed9eb2a19d", null ],
-    [ "sign", "namespacesi_1_1internal.html#a54ad0e888b0b80dc7c862f4e6b6fff13", null ]
+    [ "operator==", "namespacesi_1_1internal.html#a2d922183a53decb5eeece19d8f3b0292", null ]
 ];

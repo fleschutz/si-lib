@@ -8,7 +8,7 @@ var searchData=
   ['literals_2eh_5',['literals.h',['../literals_8h.html',1,'']]],
   ['local_5fgravity_5fformula_6',['local_gravity_formula',['../namespacesi.html#a490bd48e011d0bd6b6f6b1d68b35ad10',1,'si']]],
   ['lumens_7',['lumens',['../namespacesi.html#a9e93ce1802e06ed74737a26054c5baed',1,'si']]],
-  ['lumens_5fper_5fwatt_8',['lumens_per_watt',['../namespacesi.html#a79dde57672b4885dd464441a79480f57',1,'si']]],
+  ['lumens_5fper_5fw_8',['lumens_per_W',['../namespacesi.html#a9e5116b71b37b1ef44e2a8e04c8a6c3c',1,'si']]],
   ['lumenseconds_9',['lumenseconds',['../namespacesi.html#a515a53ccf7c14aaff3ad18f2d8facc42',1,'si']]],
   ['luminous_10',['luminous',['../structsi_1_1detail_1_1dimension.html#afc1991ad56d32cb625760c1b0af71895',1,'si::detail::dimension']]],
   ['lux_11',['lux',['../namespacesi.html#a18d12c62e685ad84e001f0733565d6d8',1,'si']]]
