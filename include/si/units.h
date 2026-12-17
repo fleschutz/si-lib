@@ -251,7 +251,7 @@ namespace si {
 
   /// @brief Rounds x down to nearest integer in base unit.
   template <typename T>
-  [[nodiscard]] inline constexpr auto round(const T x) { return (x / value(x)) * truncl(value(x)); }
+  [[nodiscard]] inline constexpr auto round(const T x) { return (x / value(x)) * std::floor(value(x)); }
 
   /// @brief Swap the content of two quantities.
   template<typename T>
