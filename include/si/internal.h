@@ -151,11 +151,6 @@ namespace si {
 		template <class T> [[nodiscard]] inline constexpr vec2<detail::vec_common_type_t<T>> abs(const vec2<T>& v) { return { std::abs(v.x), std::abs(v.y) }; }
 		template <class T> [[nodiscard]] inline constexpr vec3<detail::vec_common_type_t<T>> abs(const vec3<T>& v) { return { std::abs(v.x), std::abs(v.y), std::abs(v.z) }; }
 
-		// sign Of (componentwise)
-		template <class T> [[nodiscard]] inline constexpr std::enable_if_t<std::is_arithmetic_v<T>, T> sign(T x) { return x > 0 ? 1 : x < 0 ? -1 : 0; }
-		template <class T> [[nodiscard]] inline constexpr vec2<detail::vec_common_type_t<T>> sign(const vec2<T>& v) { return { sign(v.x), sign(v.y) }; }
-		template <class T> [[nodiscard]] inline constexpr vec3<detail::vec_common_type_t<T>> sign(const vec3<T>& v) { return { sign(v.x), sign(v.y), sign(v.z) }; }
-
 		// min / max (componentwise)
 		template <class T, class U> [[nodiscard]] inline constexpr std::enable_if_t<std::is_arithmetic_v<T> && std::is_arithmetic_v<U>, std::common_type_t<T, U>> min(T lhs, U rhs) { return (rhs < lhs) ? rhs : lhs; }
 		template <class T, class U> [[nodiscard]] inline constexpr std::enable_if_t<std::is_arithmetic_v<T> && std::is_arithmetic_v<U>, std::common_type_t<T, U>> max(T lhs, U rhs) { return (lhs < rhs) ? rhs : lhs; }

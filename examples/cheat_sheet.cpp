@@ -87,11 +87,14 @@ void cheat_sheet() {   using namespace si;
 
     // Helper Functions
     // ----------------
-    length h1 = abs(-10.0_m);      // quantity as absolute value 
+    length h1 = abs(-7_m);         // as absolute quantity 
+    int h2    = sign(-7_m);        // sign as -1, 0, or 1
     swap(m8, m9);                  // swap the content
 
-    // Own Units
-    // ---------
+    // User-defined Units & Constants
+    // ------------------------------
     auto smoot = unit<length, 17018, 10000>(); // Oliver R Smoot's height (https://en.wikipedia.org/wiki/Smoot)
     auto Harvard_bridge_length = smoot(364.4);
+
+    constexpr length MEGA_SMOOT = smoot(1e6);
 }

@@ -359,13 +359,19 @@ namespace si {
 	SAME( 491.67_degR, 273.15_K );
   }
 
-  inline void check_functions_and_templates() {
-	// abs()...
-	TEST(abs(-3.5_m) == 3.5_m);
-	TEST(abs(-1_m)   == 1_m);
-	TEST(abs(0_m)    == 0_m);
-	TEST(abs(1_m)    == 1_m);
-	TEST(abs(5.6_m)  == 5.6_m);
+  inline void check_comparison_functions() {
+	// clamp()...
+	TEST(clamp(-2_m, -1_m,1_m) == -1_m);
+	TEST(clamp(-1_m, 0_m,1_m) == 0_m);
+	TEST(clamp(-1_m, 1_m,2_m) == 1_m);
+	TEST(clamp(-0.5_m, 1_m,2_m) == 1_m);
+	TEST(clamp(0_m, 0_m,1_m) == 0_m);
+	TEST(clamp(0_m, -1_m,2_m) == 0_m);
+	TEST(clamp(3_m, 4_m,5_m) == 4_m);
+	TEST(clamp(3_m, 1_m,2_m) == 2_m);
+  }
+
+  inline void check_math_functions() {
 	// square()...
 	TEST(square(-3_m) == 9_m2);
 	TEST(square(-1_m) == 1_m2);
@@ -382,15 +388,21 @@ namespace si {
 	TEST(cube(.5_m) == 0.125_m3);
 	TEST(cube(1_m)  == 1_m3);
 	TEST(cube(3_m)  == 27_m3);
-	// clamp()...
-	TEST(clamp(-2_m, -1_m,1_m) == -1_m);
-	TEST(clamp(-1_m, 0_m,1_m) == 0_m);
-	TEST(clamp(-1_m, 1_m,2_m) == 1_m);
-	TEST(clamp(-0.5_m, 1_m,2_m) == 1_m);
-	TEST(clamp(0_m, 0_m,1_m) == 0_m);
-	TEST(clamp(0_m, -1_m,2_m) == 0_m);
-	TEST(clamp(3_m, 4_m,5_m) == 4_m);
-	TEST(clamp(3_m, 1_m,2_m) == 2_m);
+  }
+
+  inline void check_helper_functions() {
+	// abs()...
+	TEST( abs(-3.5_m) == 3.5_m );
+	TEST( abs(-1_m)   == 1_m   );
+	TEST( abs(0_m)    == 0_m   );
+	TEST( abs(1_m)    == 1_m   );
+	TEST( abs(5.6_m)  == 5.6_m );
+	// sign()...
+	TEST( sign(-1_m) == -1 );
+	TEST( sign( 0_m) ==  0 );
+	TEST( sign( 1_m) ==  1 );
+	// inverse()...
+	// TEST( inverse(10_m) == 0.1_m );
   }
 
   inline void check_SI_prefixes() {
