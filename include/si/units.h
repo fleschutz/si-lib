@@ -242,12 +242,16 @@ namespace si {
   [[nodiscard]] inline constexpr auto abs(const T x) { return (x < si::zero) ? -x : x; }
 
   /// @brief Returns the sign of x (-1, 0, 1).
-  template <class T>
+  template <typename T>
   [[nodiscard]] inline constexpr int sign(const T x) { return (x > si::zero) ? 1 : ((x < si::zero) ? -1 : 0); }
  
   /// @brief Computes 1/x - the inverse value of x.
   template <typename T>
   [[nodiscard]] inline constexpr auto inverse(const T x) { return 1.0 / x; }
+
+  /// @brief Rounds x down to nearest integer in base unit.
+  template <typename T>
+  [[nodiscard]] inline constexpr auto round(const T x) { return (x / value(x)) * truncl(value(x)); }
 
   /// @brief Swap the content of two quantities.
   template<typename T>

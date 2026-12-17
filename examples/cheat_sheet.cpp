@@ -90,6 +90,7 @@ void cheat_sheet() {   using namespace si;
     length h1 = abs(-7_m);         // as absolute quantity (7 m)
     int h2    = sign(-7_m);        // sign of quantity (-1, 0, or 1)
     auto h3   = inverse(250_Hz);   // inverse (1/x) is 0.004 s 
+    auto h4   = round(3.5_m);      // rounds down to integer (3 m)
     swap(m8, m9);                  // swap content of two quantities
 
     // User-defined Units & Constants

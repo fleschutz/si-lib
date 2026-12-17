@@ -279,9 +279,7 @@ namespace si {
 			inline constexpr quantity(Dimension, const T& x) { value(*this) = x; }
 
 			template <class U>
-			inline constexpr quantity(const quantity<Dimension, U>& q) {
-				value(*this) = value(q);
-			}
+			inline constexpr quantity(const quantity<Dimension, U>& q) { value(*this) = value(q); }
 
 			static inline constexpr quantity<Dimension, T> infinity() {
 				using scalar_type = scalar_value_type_t<T>;
