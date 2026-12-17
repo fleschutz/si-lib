@@ -42,6 +42,17 @@ void cheat_sheet() {   using namespace si;
     // Loops
     // -----
     for (auto t = 0_s; t < 5_min; t += 1_s) { } // 0 to 5min in 1s steps
+  
+    // Exports
+    // -------
+    length len = 42_m;
+    auto e1 = meters(len);         // cast to number (=42.0)
+    auto e2 = len / 1_m;           // divide to a number (=42.0)
+    auto e3 = to_string(len);      // convert to a string using SI units (="42.0 m")
+    auto e4 = to_equivalent(len);  // convert to a string using equivalent units (="45.93 yd")
+    auto e5 = to_scientific(len);  // convert to a string in scientific notation (="4.200×10^1 m)
+    auto e6 = to_percent(len,84_m);// convert to a string as percentage (="50%")
+    std::cout << len << std::endl; // output in SI units ("42.0 m", uses to_string())
 
     // Angles
     // ------
@@ -61,17 +72,6 @@ void cheat_sheet() {   using namespace si;
     dimensionless r4 = 100'000_ppm;// or as parts per million
     dimensionless r5 = 100'000'000_ppb; // or as parts per billion
     dimensionless r6 = 100'000'000'000_ppt; // or as parts per trillion
-  
-    // Exports
-    // -------
-    length len = 42_m;
-    auto e1 = meters(len);         // cast to number (=42.0)
-    auto e2 = len / 1_m;           // divide to a number (=42.0)
-    auto e3 = to_string(len);      // convert to a string using SI units (="42.0 m")
-    auto e4 = to_equivalent(len);  // convert to a string using equivalent units (="45.93 yd")
-    auto e5 = to_scientific(len);  // convert to a string in scientific notation (="4.200×10^1 m)
-    auto e6 = to_percent(len,84_m);// convert to a string as percentage (="50%")
-    std::cout << len << std::endl; // output in SI units ("42.0 m", uses to_string())
 
     // Math Functions
     // --------------
@@ -87,9 +87,10 @@ void cheat_sheet() {   using namespace si;
 
     // Helper Functions
     // ----------------
-    length h1 = abs(-7_m);         // as absolute quantity 
-    int h2    = sign(-7_m);        // sign as -1, 0, or 1
-    swap(m8, m9);                  // swap the content
+    length h1 = abs(-7_m);         // as absolute quantity (7 m)
+    int h2    = sign(-7_m);        // sign of quantity (-1, 0, or 1)
+    auto h3   = inverse(250_Hz);   // inverse (1/x) is 0.004 s 
+    swap(m8, m9);                  // swap content of two quantities
 
     // User-defined Units & Constants
     // ------------------------------

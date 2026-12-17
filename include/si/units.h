@@ -247,7 +247,7 @@ namespace si {
  
   /// @brief Computes 1/x - the inverse value of x.
   template <typename T>
-  [[nodiscard]] inline constexpr auto inverse(const T x) { return (T)(1. / value(x)); }
+  [[nodiscard]] inline constexpr auto inverse(const T x) { return 1.0 / x; }
 
   /// @brief Swap the content of two quantities.
   template<typename T>

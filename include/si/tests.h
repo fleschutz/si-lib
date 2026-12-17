@@ -402,7 +402,8 @@ namespace si {
 	TEST( sign( 0_m) ==  0 );
 	TEST( sign( 1_m) ==  1 );
 	// inverse()...
-	// TEST( inverse(10_m) == 0.1_m );
+	TEST( inverse(250_Hz) == 0.004_s );
+	TEST( inverse(0.004_s) == 250_Hz );
   }
 
   inline void check_SI_prefixes() {
