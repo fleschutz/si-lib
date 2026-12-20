@@ -249,10 +249,11 @@ namespace si {
   template <typename T>
   [[nodiscard]] inline constexpr auto inverse(const T x) { return 1.0 / x; }
 
-  /// @brief Rounds to nearest integer in base unit.
+  /// @brief Rounds x to nearest step.
   template <typename T>
-  [[nodiscard]] inline constexpr auto round(const T x) {
-    return (x / value(x)) * static_cast<long>(value(x) + 0.499999*sign(x));
+  [[nodiscard]] inline constexpr auto round(const T x, const T step_width) {
+    const long long num_steps = (x + sign(x)*(step_width / 2.)) / step_width;
+    return (x / value(x)) * num_steps;
   }
 
   /// @brief Swap the content of two quantities.

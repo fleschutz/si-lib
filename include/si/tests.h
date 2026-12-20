@@ -405,14 +405,14 @@ namespace si {
 	TEST( inverse(250_Hz) == 0.004_s );
 	TEST( inverse(0.004_s) == 250_Hz );
 	// round()...
-	TEST( round(-1.8_m) == -2_m );
-	TEST( round(-1.5_m) == -1_m );
-	TEST( round(-1.3_m) == -1_m );
-	TEST( round(-1_m)   == -1_m );
-	TEST( round(1_m)    == 1_m  );
-	TEST( round(1.3_m)  == 1_m  );
-	TEST( round(1.5_m)  == 1_m  );
-	TEST( round(1.8_m)  == 2_m  );
+	TEST( round(-1.8_m, 1_m) == -2_m );
+	TEST( round(-1.5_m, 1_m) == -2_m );
+	TEST( round(-1.3_m, 1_m) == -1_m );
+	TEST( round(-1_m, 1_m)   == -1_m );
+	TEST( round(1_m, 1_m)    == 1_m  );
+	TEST( round(1.3_m, 1_m)  == 1_m  );
+	TEST( round(1.5_m, 1_m)  == 2_m  );
+	TEST( round(1.8_m, 1_m)  == 2_m  );
   }
 
   inline void check_SI_prefixes() {

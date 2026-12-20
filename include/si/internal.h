@@ -438,6 +438,12 @@ namespace si {
 			RETURN_QUANTITY(result_dimension, value2(lhs, rhs) / value2(rhs, lhs));
 		}
 
+		template <class Lhs, class Rhs, class = enable_for_si<Lhs, Rhs>>
+		inline constexpr auto operator%(const Lhs& lhs, const Rhs& rhs) {
+			using result_dimension = dimension_add<Lhs, Rhs>;
+			RETURN_QUANTITY(result_dimension, fmod(value2(lhs, rhs), value2(rhs, lhs)));
+		}
+
 		template <long Exponent, class Dimension, class T>
 		inline auto pow(const quantity<Dimension, T>& x) {
 			using std::pow;
