@@ -74,4 +74,4 @@ int main() {   using namespace si;
 
 📜 License
 -----------
-*si-lib* is released under the MIT License. [LICENSE](LICENSE) carries the full text.
+*si-lib* is Free and Open Source under the permissive [MIT License](LICENSE).
