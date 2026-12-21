@@ -93,7 +93,7 @@ void cheat_sheet() {   using namespace si;
     auto h4   = round(2.9_m, 1_m); // round to nearest step (3 m)
     swap(m8, m9);                  // swap content of two quantities
 
-    // User-defined Units & Constants
+    // Define Your Units and Constants
     // ------------------------------
     auto smoot = unit<length, 17018, 10000>(); // Oliver R Smoot's height (https://en.wikipedia.org/wiki/Smoot)
     auto Harvard_bridge_length = smoot(364.4);
