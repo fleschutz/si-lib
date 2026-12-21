@@ -13,8 +13,8 @@ Apply physics in C++ correct, precise, and convenient by using [si-lib](https://
 - **Excellent** readability, with 300+ literals, 70+ constants, 90+ formulas, and many datasets.
 - **Cross-platform** support for Linux (clang/gcc, x86/arm) and Windows (VS2017-VS2026).
 
-🔎 Example
------------
+🔎 Code Example
+----------------
 ```cpp
 #include <si/core.h>
 
