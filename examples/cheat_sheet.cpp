@@ -17,7 +17,7 @@ void cheat_sheet() {   using namespace si;
     // bool bad = (1_m > 1_kg);    // ERROR: Units do not match
     if (a) { }                     // check for non-zero
     if (!a) { }                    // check for zero
-    if (a > si::zero) { }          // universal zero check
+    if (a == si::zero) { }         // check for zero in any unit
     length lo = min(1_m, 2_m);     // minimum of two quantities
     length hi = max(1_m, 2_m);     // maximum of two quantities
     length in = clamp(a, 0_m, 5_m);// clamp between two quantities
