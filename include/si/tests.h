@@ -1,7 +1,7 @@
 /// @file      <si/tests.h>
 /// @brief     Contains 350+ unit tests
 /// @details   Tests are executed at compile-time and on each commit by GitHub actions.
-///            Categories are: SI base units, SI derived units, astronomical units, Imperial units, data units, angles, ratios, various, functions and templates, SI prefixes, and some feature.
+///            Categories are: SI base units, SI derived units, astronomical units, Imperial units, data units, angles, ratios, various, comparisons, math functions, helper functions, SI prefixes, and some feature.
 
 #pragma once
 #include <cassert>
@@ -359,35 +359,55 @@ namespace si {
 	SAME( 491.67_degR, 273.15_K );
   }
 
-  inline void check_comparison_functions() {
+  inline void check_comparisons() {
+	// si::zero...
+	TEST( -1_m <  si::zero );
+	TEST( -1_m <= si::zero );
+	TEST(  0_m == si::zero );
+	TEST(  1_m != si::zero );
+	TEST(  1_m >= si::zero );
+	TEST(  1_m >  si::zero );
+	TEST(1.1_m >  si::zero );
+	// min()...
+	TEST( min(-2_m, -1_m) == -2_m  );
+	TEST( min(-1_m,  0_m) == -1_m  );
+	TEST( min( 0_m,  0_m) ==  0_m  );
+	TEST( min( 0_m,  1_m) ==  0_m  );
+	TEST( min(0.5_m, 1_m) ==  0.5_m);
+	// max()...
+	TEST( max(-2_m, -1_m) == -1_m );
+	TEST( max(-1_m,  0_m) ==  0_m );
+	TEST( max( 0_m,  0_m) ==  0_m );
+	TEST( max( 0_m,  1_m) ==  1_m );
+	TEST( max(0.5_m, 1_m) ==  1_m );
 	// clamp()...
-	TEST(clamp(-2_m, -1_m,1_m) == -1_m);
-	TEST(clamp(-1_m, 0_m,1_m) == 0_m);
-	TEST(clamp(-1_m, 1_m,2_m) == 1_m);
-	TEST(clamp(-0.5_m, 1_m,2_m) == 1_m);
-	TEST(clamp(0_m, 0_m,1_m) == 0_m);
-	TEST(clamp(0_m, -1_m,2_m) == 0_m);
-	TEST(clamp(3_m, 4_m,5_m) == 4_m);
-	TEST(clamp(3_m, 1_m,2_m) == 2_m);
+	TEST( clamp(-2_m, -1_m,1_m) == -1_m );
+	TEST( clamp(-1_m, 0_m,1_m) == 0_m   );
+	TEST( clamp(-1_m, 1_m,2_m) == 1_m   );
+	TEST( clamp(-0.5_m, 1_m,2_m) == 1_m );
+	TEST( clamp(0_m, 0_m,1_m) == 0_m    );
+	TEST( clamp(0_m, -1_m,2_m) == 0_m   );
+	TEST( clamp(3_m, 4_m,5_m) == 4_m    );
+	TEST( clamp(3_m, 1_m,2_m) == 2_m   );
   }
 
   inline void check_math_functions() {
 	// square()...
-	TEST(square(-3_m) == 9_m2);
-	TEST(square(-1_m) == 1_m2);
-	TEST(square(-.5_m)== .25_m2);
-	TEST(square(0_m)  == 0_m2);
-	TEST(square(.5_m) == .25_m2);
-	TEST(square(1_m)  == 1_m2);
-	TEST(square(3_m)  == 9_m2);
+	TEST( square(-3_m) == 9_m2  );
+	TEST( square(-1_m) == 1_m2  );
+	TEST( square(-.5_m)== .25_m2);
+	TEST( square(0_m)  == 0_m2  );
+	TEST( square(.5_m) == .25_m2);
+	TEST( square(1_m)  == 1_m2  );
+	TEST( square(3_m)  == 9_m2  );
 	// cube()...
-	TEST(cube(-3_m) == -27_m3);
-	TEST(cube(-1_m) == -1_m3);
-	TEST(cube(-.5_m)== -0.125_m3);
-	TEST(cube(0_m)  == 0_m3);
-	TEST(cube(.5_m) == 0.125_m3);
-	TEST(cube(1_m)  == 1_m3);
-	TEST(cube(3_m)  == 27_m3);
+	TEST( cube(-3_m) == -27_m3 );
+	TEST( cube(-1_m) == -1_m3  );
+	TEST( cube(-.5_m)== -0.125_m3);
+	TEST( cube(0_m)  == 0_m3  );
+	TEST( cube(.5_m) == 0.125_m3);
+	TEST( cube(1_m)  == 1_m3  );
+	TEST( cube(3_m)  == 27_m3 );
   }
 
   inline void check_helper_functions() {
