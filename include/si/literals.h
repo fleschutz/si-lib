@@ -353,7 +353,7 @@ namespace si {
   UDL(_mi,                     1'609.344, meters); // 1_mi    (statute mile, 1760 yd or 80 chains)
   UDL(_cable,                      185.2, meters); // 1_cable (one tenth of a nautical mile)
   UDL(_ch,                       20.1168, meters); // 1_ch    (chain)
-  UDL(_yd,                        0.9144, meters); // 1_yd    (yard)
+  UDL(_yd,                        0.9144, meters); // 1_yd    (international yard, defined by the 1959 agreement)
   UDL(_ft,                        0.3048, meters); // 1_ft    (feet, 12 inches)
   UDL(_in,                        0.0254, meters); // 1_in    (inch)
   // area in...
@@ -375,7 +375,7 @@ namespace si {
   UDL(_US_li_gi,       0.118294118250e-3, meters3); // 1_US_gi     (US liquid gill)
   UDL(_US_fl_oz,      0.0295735295625e-3, meters3); // 1_US_fl_oz  (US fluid ounce)
   // mass in...
-  UDL(_lb,                  0.453'592'37, kilograms); // 1_lb (pound)
+  UDL(_lb,                  0.453'592'37, kilograms); // 1_lb (international pound, defined by the 1959 agreement)
   UDL(_oz,             0.028'349'523'125, kilograms); // 1_oz (ounce, 1/16 of a pound)
   // pressure in...
   UDL(_psi,                     6'894.76, pascals);  // 1_psi  (pound per square inch)
