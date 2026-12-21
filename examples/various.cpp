@@ -11,7 +11,7 @@ void various_examples() {
     cout << endl << "    === VARIOUS EXAMPLES ===" << endl;
 
     mass m   = 1_kg;
-    energy E = m * square(constant::c);
+    energy E = m * square(constant::speed_of_light);
     cout << " 1. The potential energy per kilogram is: " << E << endl;
 
 
