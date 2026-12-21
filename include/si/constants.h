@@ -11,6 +11,7 @@ namespace si { namespace constant {                             // singular for 
   // Defined Constants (CODATA 2022 [1])
   // -----------------
   SET(caesium_frequency,     9'192'631'770, hertz);             // the unperturbed ground state hyperfine transition frequency of the ceesium-133 atom
+  SET(speed_of_light,        299'792'458.0, m_per_s);           // the speed of light in vacuum (symbol: c)
   SET(c,                     299'792'458.0, m_per_s);           // the speed of light in vacuum (symbol: c)
   SET(h,                  6.626'070'15e-34, jouleseconds);      // Planck constant (symbol: h)
   SET(e,                 1.602'176'634e-19, coulombs);          // the elementary charge (symbol: e)
