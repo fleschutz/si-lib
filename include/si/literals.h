@@ -57,6 +57,7 @@ namespace si {
   UDL(_ng,   1e-12, kilograms);           // 1_ng (nanogram)
   UDL(_pg,   1e-15, kilograms);           // 1_pg (picogram)
   // thermodynamic temperature in...
+  UDL(_TK,    1e12, kelvins);             // 1_TK (terakelvin)
   UDL(_GK,     1e9, kelvins);             // 1_GK (gigakelvin)
   UDL(_MK,     1e6, kelvins);             // 1_MK (megakelvin)
   UDL(_kK,     1e3, kelvins);             // 1_kK (kilokelvin)
@@ -65,6 +66,7 @@ namespace si {
   UDL(_uK,    1e-6, kelvins);             // 1_uK (microkelvin)
   UDL(_nK,    1e-9, kelvins);             // 1_nK (nanokelvin)
   // electric current in...
+  UDL(_TA,    1e12, amperes);             // 1_TA  (teraampere)
   UDL(_GA,     1e9, amperes);             // 1_GA  (gigaampere)
   UDL(_MA,     1e6, amperes);             // 1_MA  (megaampere)
   UDL(_kA,     1e3, amperes);             // 1_kA  (kiloampere)
