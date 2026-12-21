@@ -1,5 +1,5 @@
 /// @file     <si/formulas.h>
-/// @brief    Defines 80+ math and physics formulas, e.g. si::hypotenuse_formula()
+/// @brief    Defines 90+ formulas for physics and math, e.g. si::hypotenuse_formula()
 /// @details  Categories are: 2D, 3D, moving objects, vehicle, aircraft, gravitation, various, and references.
 
 #pragma once
