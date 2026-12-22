@@ -1,4 +1,3 @@
-/// @file   examples/sandbox.cpp
 #include <si/core.h> 
 
 void sandbox() {   using namespace si;
