@@ -1,9 +1,7 @@
 /// @file   examples/sandbox.cpp
-
 #include <si/core.h> 
-using namespace si;
 
-void sandbox() {
+void sandbox() {   using namespace si;
 
     auto hallway_length = 15_ft;
     auto hallway_width  = 36_in;
