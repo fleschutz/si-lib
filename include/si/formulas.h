@@ -405,7 +405,7 @@ namespace si {
 	}
 
 	/// @brief Calculates the orbital period from the sum of the masses of the two bodies (M) and the orbit's semi-major axis (a).
-	FUNC si::time Keplers_third_law_formula(mass M, length a)
+	FUNC si::time orbital_period_formula(mass M, length a)
 	{
 		return 2.0 * constant::pi * sqrt(cube(a) / (constant::G * M));
 	}
@@ -569,21 +569,22 @@ namespace si {
 		return 0.5 * p * A * cube(v) * Cp;
 	}
 
-	// References
-	// ----------
-	// 1. https://en.wikipedia.org/wiki/Turning_radius
-	// 2. https://en.wikipedia.org/wiki/Lift_(force)
-	// 3. https://en.wikipedia.org/wiki/Wavelength
-	// 4. https://en.wikipedia.org/wiki/Lorentz_force
-	// 5. https://de.wikipedia.org/wiki/Windchill
-	// 6. https://en.wikipedia.org/wiki/Density_of_air
-	// 7. https://physics.info/equations/
-	// 8. https://www.vcalc.com/wiki/ballistic-max-height
-	// 9. https://www.vcalc.com/wiki/ballistic-range
-	// 10. https://www.vcalc.com/wiki/ballistic-travel-time
-	// 11. https://best-calculators.com/tools/latitude-longitude-distance-calculator/
-	// 12. https://en.wikipedia.org/wiki/Orbital_period
-
 } // end of namespace
  
 #undef FUNC
+
+// References
+// ----------
+// 1. https://en.wikipedia.org/wiki/Turning_radius
+// 2. https://en.wikipedia.org/wiki/Lift_(force)
+// 3. https://en.wikipedia.org/wiki/Wavelength
+// 4. https://en.wikipedia.org/wiki/Lorentz_force
+// 5. https://de.wikipedia.org/wiki/Windchill
+// 6. https://en.wikipedia.org/wiki/Density_of_air
+// 7. https://physics.info/equations/
+// 8. https://www.vcalc.com/wiki/ballistic-max-height
+// 9. https://www.vcalc.com/wiki/ballistic-range
+// 10. https://www.vcalc.com/wiki/ballistic-travel-time
+// 11. https://best-calculators.com/tools/latitude-longitude-distance-calculator/
+// 12. https://en.wikipedia.org/wiki/Orbital_period
+// 13. https://physicsformulas.net/physics-formula-sheet.html
