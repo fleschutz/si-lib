@@ -1,6 +1,6 @@
 /// @file     <si/formulas.h>
 /// @brief    Defines 90+ formulas for physics and math, e.g. si::hypotenuse_formula()
-/// @details  Categories are: 2D, 3D, moving objects, vehicle, aircraft, gravitation, various, and references.
+/// @details  Topics are: math 2D,3D, kinematics, vehicle, aircraft, gravitation, various, and references.
 
 #pragma once
 #include <si/constants.h>
@@ -8,8 +8,8 @@
 
 namespace si { 
 
-	// Formulas for 2D
-	// ---------------
+	// Math 2D
+	// -------
 
 	/// @brief Calculates the hypotenuse of a right triangle, based on Pythagorean equation: a² + b² = c² 
 	FUNC length hypotenuse_formula(length a, length b)
@@ -127,8 +127,8 @@ namespace si {
 		return sqrt((dx * dx) + (dy * dy));
 	}
 
-	// Formulas for 3D
-	// ---------------
+	// Math 3D
+	// -------
 
 	/// @brief Calculates the area of a cube from length (a).
 	FUNC area area_of_cube_formula(length a)
@@ -204,31 +204,19 @@ namespace si {
 		return c * radius;
 	}
 
-	// Formulas for Moving Objects
-	// ---------------------------
+	// Kinematics
+	// ----------
 
-	/// @brief Calculates the average speed from distance and duration.
-	FUNC velocity average_speed_formula(length distance, time duration)
+	/// @brief Calculates the average speed from distance (d) and duration time (t).
+	FUNC velocity average_speed_formula(length d, time t)
 	{
-		return distance / duration;
+		return d / t;
 	}
 
-	/// @brief Calculates the kinetic energy of a non-rotating object of mass (m) traveling at velocity (v).
-	FUNC energy kinetic_energy_formula(mass m, velocity v)
+	/// @brief Calculates the average acceleration from change in velocity (delta_v) and time interval (delta_t).
+	FUNC acceleration average_acceleration_formula(velocity delta_v, time delta_t)
 	{
-		return 0.5 * m * square(v);
-	}
-
-	/// @brief Calculates the free fall time from the given height.
-	FUNC time free_fall_time_formula(length height, acceleration gravity)
-	{
-		return sqrt((2. * height) / gravity);
-	}
-
-	/// @brief Calculates the braking distance from initial speed (v0) to target speed (v1) with deceleration (d).
-	FUNC length braking_distance_formula(velocity v0, velocity v1, acceleration d)
-	{
-		return (square(v0) - square(v1)) / (2.0 * d);
+		return delta_v / delta_t;
 	}
 
 	/// @brief Calculates the acceleration needed from initial speed (v0) to target speed (v1) within distance (d).
@@ -237,10 +225,10 @@ namespace si {
 		return (square(v1) - square(v0)) / (2.0 * d);
 	}
 
-	/// @brief Calculates the acceleration from change in velocity (delta_v) and time interval (delta_t).
-	FUNC acceleration acceleration_for_speed_formula(velocity delta_v, si::time delta_t)
+	/// @brief Calculates the braking distance from initial speed (v0) to target speed (v1) with deceleration (d).
+	FUNC length braking_distance_formula(velocity v0, velocity v1, acceleration d)
 	{
-		return delta_v / delta_t;
+		return (square(v0) - square(v1)) / (2.0 * d);
 	}
 
 	/// @brief Calculates the final velocity based on initial velocity (i) with acceleration (a) for time (t).
@@ -249,11 +237,62 @@ namespace si {
 		return i + a * t;
 	}
 
+	/// @brief Calculates the position (general) from initial distance (s0), initial velocity (v0), acceleration (a), and time (t).
+	FUNC length position_formula(length s0, velocity v0, acceleration a, time t)
+	{
+		return s0 + v0 * t + 0.5 * a * square(t);
+	}
+
+	/// @brief Calculates the free fall time from the given height.
+	FUNC time free_fall_time_formula(length height, acceleration gravity)
+	{
+		return sqrt((2. * height) / gravity);
+	}
+
 	/// @brief Calculates a pendulum's swing time based on its length (L) and local gravity (g).
 	FUNC time pendulum_period_formula(length L, acceleration g)
 	{
 		return constant::tau * sqrt(L/g);
 	}
+
+	/// @brief Calculates the max height of a bullet (without force of drag, wind, etc.), based on:
+	///        initial launch velocity (v0), initial height (h), launch angle (a), and gravitation (g).
+	FUNC length projectile_max_height_formula(velocity v0, length h, angle a, acceleration g)
+	{
+		return h + square(v0 * sin(a)) / (2.0 * g);
+	}
+
+	/// @brief Calculates the max range of a bullet (without force of drag, wind, etc.), based on:
+	///        initial launch velocity (v0), initial height (h), launch angle (a), and gravitation (g).
+	FUNC length projectile_range_formula(velocity v0, length h, angle a, acceleration g)
+	{
+		return ((v0 * sin(a) + sqrt(square(v0 * sin(a)) + 2.0 * g * h)) / g) * cos(a) * v0;
+	}
+
+	/// @brief Calculates the flight time of a bullet (without force of drag, wind, etc.), based on:
+	///        initial launch velocity (v0), initial height (h), launch angle (a), and gravitation (g).
+	FUNC time projectile_time_of_flight_formula(velocity v0, length h, angle a, acceleration g)
+	{
+		return (v0 * sin(a) + sqrt(square(v0 * sin(a)) + 2.0 * g * h)) / g;
+	}
+
+	// Dynamics & Forces
+	// -----------------
+
+	// Momentum & Impulse
+	// ------------------
+
+	// Energy, Work & Power
+	// --------------------
+
+	/// @brief Calculates the kinetic energy of a non-rotating object of mass (m) traveling at velocity (v).
+	FUNC energy kinetic_energy_formula(mass m, velocity v)
+	{
+		return 0.5 * m * square(v);
+	}
+
+	// Rotational Motion
+	// -----------------
 
 	// Formulas for Vehicles
 	// ---------------------
@@ -363,8 +402,8 @@ namespace si {
 		return square(GS) / (constant::g_n * tan(a));
 	}
 
-	// Formulas for Gravitation
-	// ------------------------
+	// Gravitation
+	// -----------
 
 	/// @brief Calculates the gravitational potential energy of a mass (m) at height (h) based on gravity (e.g. on Earth).
 	FUNC energy gravitational_potential_energy_formula(mass m, length h, acceleration gravity)
@@ -398,12 +437,6 @@ namespace si {
 		return IGF + FAC;
 	}
 
-	/// @brief Calculates the Schwarzschild radius of a black hole from it's mass (M).
-	FUNC length Schwarzschild_radius_formula(mass M)
-	{
-		return (2.0 * constant::G * M) / square(constant::c);
-	}
-
 	/// @brief Calculates the orbital period from the sum of the masses of the two bodies (M) and the orbit's semi-major axis (a).
 	FUNC si::time orbital_period_formula(mass M, length a)
 	{
@@ -414,6 +447,67 @@ namespace si {
 	FUNC length Keplers_third_law_formula(mass M, time T)
 	{
 		return root<3>( (constant::G * M * square(T)) / (4 * square(constant::pi)));
+	}
+
+	// Waves & SHM
+	// -----------
+
+	// Electricity & Magnetism
+	// -----------------------
+
+	/// @brief Calculates the electrical power from potential (V) and current (I).
+	FUNC power electrical_power_formula(potential V, current I)
+	{
+		return V * I;
+	}
+
+	/// @brief Calculates the electrical energy from potential (V), current (I), and time (t).
+	FUNC energy electrical_energy_formula(potential V, current I, time t)
+	{
+		return V * I * t;
+	}
+
+	// Thermodynamics
+	// --------------
+
+	// Modern Physics & Relativity
+	// ---------------------------
+	FUNC energy mass_energy_formula(mass m)
+	{
+		return m * square(constant::c);
+	}
+
+	// Fluid Mechanics
+	// ---------------
+
+	/// @brief Calculates the fluid pressure from density (p) in depth (h) and gravity (g).
+	FUNC pressure pressure_in_fluid_formula(density p, length h, acceleration g)
+	{
+		return p * h * g;
+	}
+
+	/// @brief Calculates the drag force based on mass density of the fluid (p), flow velocity (u), drag coefficient (cd) and reference area (A).
+	FUNC force drag_in_fluid_formula(density p, velocity u, dimensionless cd, area A)
+	{
+		return 0.5 * p * (u * u) * cd * A;
+	}
+
+	// Nuclear Physics
+	// ---------------
+
+	/// @brief Calculates the amount of energy absorbed (E) from a source of radiation by some material per mass (m).
+	FUNC specific_energy absorbed_dose_formula(energy E, mass m)
+	{
+		return E / m;
+	}
+
+	// Astrophysics
+	// ------------
+
+	/// @brief Calculates the Schwarzschild radius of a black hole from it's mass (M).
+	FUNC length Schwarzschild_radius_formula(mass M)
+	{
+		return (2.0 * constant::G * M) / square(constant::c);
 	}
 
 	// Various Formulas
@@ -439,27 +533,10 @@ namespace si {
 		return sqrt((adiabatic_index * constant::R * T) / M);
 	}
 
-	/// @brief Calculates the fluid pressure from density (p) in depth (h) and gravity (g).
-	FUNC pressure fluid_pressure_formula(density p, length h, acceleration g)
-	{
-		return p * h * g;
-	}
-
-	/// @brief Calculates the drag force based on mass density of the fluid (p), flow velocity (u), drag coefficient (cd) and reference area (A).
-	FUNC force drag_in_fluid_formula(density p, velocity u, dimensionless cd, area A)
-	{
-		return 0.5 * p * (u * u) * cd * A;
-	}
-
 	/// @brief Calculates the frequency of a chromatic music note.
 	FUNC frequency frequency_of_chromatic_note_formula(int note, int reference_note, frequency reference_frequency)
 	{
 		return std::pow(std::pow(2., 1. / 12.), note - reference_note) * reference_frequency;
-	}
-
-	FUNC auto Newtons_motion_formula(length s0, velocity v0, acceleration a, time t)
-	{
-		return s0 + v0 * t + 0.5 * a * t * t;
 	}
 
 	/// @brief Calculates the wind chill (feels like temperature, 2001 North American formula).
@@ -524,43 +601,10 @@ namespace si {
 		return (m / square(h)) / 1_kg_per_m2;
 	}
 
-	/// @brief Calculates the consumed electrical power of a current (I) and potential (U).
-	FUNC auto consumed_electrical_power_formula(current I, potential U)
-	{
-		return I * U;
-	}
-
 	/// @brief Calculates the sound intensity of a sound source from a distance.
 	FUNC auto sound_intensity_formula(power power_of_sound_source, length distance_from_sound_source)
 	{
 		return power_of_sound_source / (2. * constant::tau * square(distance_from_sound_source));
-	}
-
-	/// @brief Calculates the max height of a bullet (without force of drag, wind, etc.), based on:
-	///        initial launch velocity (v0), initial height (h), launch angle (a), and gravitation (g).
-	FUNC length ballistic_max_height_formula(velocity v0, length h, angle a, acceleration g)
-	{
-		return h + square(v0 * sin(a)) / (2.0 * g);
-	}
-
-	/// @brief Calculates the max range of a bullet (without force of drag, wind, etc.), based on:
-	///        initial launch velocity (v0), initial height (h), launch angle (a), and gravitation (g).
-	FUNC length ballistic_max_range_formula(velocity v0, length h, angle a, acceleration g)
-	{
-		return ((v0 * sin(a) + sqrt(square(v0 * sin(a)) + 2.0 * g * h)) / g) * cos(a) * v0;
-	}
-
-	/// @brief Calculates the flight time of a bullet (without force of drag, wind, etc.), based on:
-	///        initial launch velocity (v0), initial height (h), launch angle (a), and gravitation (g).
-	FUNC time ballistic_travel_time_formula(velocity v0, length h, angle a, acceleration g)
-	{
-		return (v0 * sin(a) + sqrt(square(v0 * sin(a)) + 2.0 * g * h)) / g;
-	}
-
-	/// @brief Calculates the amount of energy absorbed (E) from a source of radiation by some material per mass (m).
-	FUNC specific_energy absorbed_dose_formula(energy E, mass m)
-	{
-		return E / m;
 	}
 
 	/// @brief Calculates the wind turbine power output from air density (p), area of the disc (A), wind speed at hub height (v), and a ratio (0.35-0.45 for a good modern rot).

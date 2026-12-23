@@ -74,10 +74,10 @@ void astronomy_examples() {
     auto muzzle_velocity    = 1000_m_per_s;
     auto altitude           = 0_m;
     auto launch_angle       = 45_deg;
-    auto bullet_max_height  = ballistic_max_height_formula(muzzle_velocity, altitude, launch_angle, Moon.surface_gravity);
-    auto bullet_max_range   = ballistic_max_range_formula(muzzle_velocity, altitude, launch_angle, Moon.surface_gravity);
-    auto bullet_flight_time = ballistic_travel_time_formula(muzzle_velocity, altitude, launch_angle, Moon.surface_gravity);
-    cout << bullet_max_height << ", " << bullet_max_range << ", " << bullet_flight_time << endl;
+    auto bullet_max_height  = projectile_max_height_formula(muzzle_velocity, altitude, launch_angle, Moon.surface_gravity);
+    auto bullet_range       = projectile_range_formula(muzzle_velocity, altitude, launch_angle, Moon.surface_gravity);
+    auto bullet_time_of_flight= projectile_time_of_flight_formula(muzzle_velocity, altitude, launch_angle, Moon.surface_gravity);
+    cout << bullet_max_height << ", " << bullet_range << ", " << bullet_time_of_flight << endl;
 
 
     cout << "11. What's the sum of the masses of all moons in the solar system? ";
