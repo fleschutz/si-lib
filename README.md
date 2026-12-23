@@ -29,19 +29,19 @@ int main() {   using namespace si;
 🧱 Building Blocks
 -------------------
 
-|   Component           | Example                                   | Location                                       |
-| --------------------- | ----------------------------------------- | ---------------------------------------------- |
-| Namespace             | *si::*                                    | (in all header files)                          |
-| Datatypes             | *mass*                                    | [<si/datatypes.h>](include/si/datatypes.h)     |
-| Units                 | *kilograms*                               | [<si/units.h>](include/si/units.h)             |
-| User-defined literals | *1_kg*                                    | [<si/literals.h>](include/si/literals.h)       |
-| Constants             | *constant::speed_of_light*                | [<si/constants.h>](include/si/constants.h)     |
-| Formulas              | *hypotenuse_formula()*                    | [<si/formulas.h>](include/si/formulas.h)       |
-| Conversions           | *to_string()*                             | [<si/conversions.h>](include/si/conversions.h) |
-| Unit tests            | *static_assert(1_kg == 1000_g);*          | [<si/tests.h>](include/si/tests.h)             | 
-| Examples              | [sandbox.cpp](examples/sandbox.cpp) & [program output](examples/program_output.txt) | 📂[examples](examples/)  |
-| Datasets              | *Earth.mass*                              | 📂[examples/datasets](examples/datasets/)      |
-| Documentation         | [cheat_sheet.cpp](examples/cheat_sheet.cpp) | 📓[API Reference](https://fleschutz.github.io/si-lib/docs/html/) |
+|   Component           | Location                                       | Example                                   | 
+| --------------------- | ---------------------------------------------- | ----------------------------------------- |
+| Namespace             | *si::*                                         |                                           |
+| Datatypes             | [<si/datatypes.h>](include/si/datatypes.h)     | *mass*                                    | 
+| Units                 | [<si/units.h>](include/si/units.h)             | *kilograms*                               | 
+| User-defined literals | [<si/literals.h>](include/si/literals.h)       | *1_kg*                                    | 
+| Constants             | [<si/constants.h>](include/si/constants.h)     | *constant::speed_of_light*                | 
+| Formulas              | [<si/formulas.h>](include/si/formulas.h)       | *hypotenuse_formula()*                    | 
+| Conversions           | [<si/conversions.h>](include/si/conversions.h) | *to_string()*                             | 
+| Unit tests            | [<si/tests.h>](include/si/tests.h)             | *static_assert(1_kg == 1000_g);*          | 
+| Examples              | 📂[examples](examples/)                        | [sandbox.cpp](examples/sandbox.cpp) & [program output](examples/program_output.txt) | 
+| Datasets              | 📂[examples/datasets](examples/datasets/)      | *Earth.mass*                              | 
+| Documentation         | 📓[API Reference](https://fleschutz.github.io/si-lib/docs/html/) | [cheat_sheet.cpp](examples/cheat_sheet.cpp) | 
 
 
 💡 Q & A
@@ -62,7 +62,7 @@ int main() {   using namespace si;
 
 **What are numbers like 1.2e3?** It's the scientific notation in C/C++ for 1.2 x 10³, the letter 'e' or 'E' represents the 'times 10 to the power of' part.
 
-**Where are the list of references?** Please find the references at the end of each source code file.
+**Where are the list of references?** Please find references always at the end of each source code file.
 
 
 🤝 Contributing
