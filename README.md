@@ -46,7 +46,7 @@ int main() {   using namespace si;
 
 💡 Q & A
 ---------
-**Why *si-lib*?** Programming with quantities *(=a number AND a unit)* is more safe, more readable, more intuitive, and better visualized in debugging.
+**Why *si-lib*?** It's the International System of Units in software. And working with quantities *(=a number AND a unit)* is more safe, more readable, more intuitive, and better visualized in debugging.
 
 **What are use cases?** Applied physics and math in simulations, simulators, scientific calculations, games, etc.
 
@@ -54,7 +54,7 @@ int main() {   using namespace si;
 
 **How to use it?** Just follow the [3 integration steps](docs/integration.md).
 
-**What's SI?** It's the [International System of Units](https://en.wikipedia.org/wiki/International_System_of_Units) which is made up of 7 base units that define the 22 derived units.
+**What's SI?** It's the [International System of Units (SI)](https://en.wikipedia.org/wiki/International_System_of_Units) which is made up of 7 base units that define the 22 derived units.
 
 **What's CODATA?** It's the [Committee On Data](https://codata.org/) of the International Science Council (ISC). It publishes fundamental physical constants on a four-year cycle - latest update was CODATA 2022.
 
