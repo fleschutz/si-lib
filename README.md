@@ -40,7 +40,7 @@ int main() {   using namespace si;
 | Conversions           | [<si/conversions.h>](include/si/conversions.h) | *to_string()*                             | 
 | Unit tests            | [<si/tests.h>](include/si/tests.h)             | *static_assert(1_kg == 1000_g);*          | 
 | Examples              | 📂[examples](examples/)                        | [sandbox.cpp](examples/sandbox.cpp) & [program output](examples/program_output.txt) | 
-| Datasets              | 📂[examples/datasets](examples/datasets/)      | *Earth.mass*                              | 
+| Datasets              | 📂[datasets](examples/datasets/)      | *Earth.mass*                              | 
 | Documentation         | 📓[API Reference](https://fleschutz.github.io/si-lib/docs/html/) | [cheat_sheet.cpp](examples/cheat_sheet.cpp) | 
 
 
