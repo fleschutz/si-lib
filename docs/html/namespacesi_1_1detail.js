@@ -45,6 +45,7 @@ var namespacesi_1_1detail =
     [ "vec3", "namespacesi_1_1detail.html#a076083575c3964c2e77b18e21c774326", null ],
     [ "fill", "namespacesi_1_1detail.html#adeba64cdda2b55d62fb3215421789abb", null ],
     [ "operator!=", "namespacesi_1_1detail.html#a3efdf8cca1a8ce40987719e83e55ca1b", null ],
+    [ "operator%", "namespacesi_1_1detail.html#a7de11503b06b69f43276ffd5c8b3556f", null ],
     [ "operator*", "namespacesi_1_1detail.html#ab5675266b71dc67d7ad8cdb124f7dc1a", null ],
     [ "operator*", "namespacesi_1_1detail.html#a5dc6c737c39cbe7f2ddcb53103b18308", null ],
     [ "operator*=", "namespacesi_1_1detail.html#a945692c310cae94cde049be05df7053d", null ],

@@ -2,7 +2,7 @@ var searchData=
 [
   ['check_5fangles_0',['check_angles',['../namespacesi.html#a82cbdc63cd38533951f614eb033e92e6',1,'si']]],
   ['check_5fastronomical_5funits_1',['check_astronomical_units',['../namespacesi.html#a6617e5d4787d49d5ba3904f1fc2bbd2c',1,'si']]],
-  ['check_5fcomparison_5ffunctions_2',['check_comparison_functions',['../namespacesi.html#aea32a52b3b1ad824578a67b1a2335a1a',1,'si']]],
+  ['check_5fcomparisons_2',['check_comparisons',['../namespacesi.html#a3b9ed1271c92b8ab877176c69ebafee8',1,'si']]],
   ['check_5fdata_5funits_3',['check_data_units',['../namespacesi.html#a90712635b112a0ba3d0e09ab0ad8de1c',1,'si']]],
   ['check_5fhelper_5ffunctions_4',['check_helper_functions',['../namespacesi.html#af65f40ca1200fe8c9803577943c3cb5e',1,'si']]],
   ['check_5fimperial_5funits_5',['check_Imperial_units',['../namespacesi.html#a9dccf6c5671a13c1b568fbed6467c879',1,'si']]],

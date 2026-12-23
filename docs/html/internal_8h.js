@@ -74,6 +74,7 @@ var internal_8h =
     [ "si::detail::operator!=", "namespacesi_1_1detail.html#a3efdf8cca1a8ce40987719e83e55ca1b", null ],
     [ "si::internal::operator!=", "namespacesi_1_1internal.html#a3d9f831b2364c1ca483a1aaf86c1b494", null ],
     [ "si::internal::operator!=", "namespacesi_1_1internal.html#a5242d798a6c37f9627d6f5ee24919589", null ],
+    [ "si::detail::operator%", "namespacesi_1_1detail.html#a7de11503b06b69f43276ffd5c8b3556f", null ],
     [ "si::detail::operator*", "namespacesi_1_1detail.html#ab5675266b71dc67d7ad8cdb124f7dc1a", null ],
     [ "si::detail::operator*", "namespacesi_1_1detail.html#a5dc6c737c39cbe7f2ddcb53103b18308", null ],
     [ "si::internal::operator*", "namespacesi_1_1internal.html#a127d63bdbe1ed6fc2c618970f8c90500", null ],

@@ -120,7 +120,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a82cbdc63cd38533951f614eb033e92e6" id="r_a82cbdc63cd38533951f614eb033e92e6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a82cbdc63cd38533951f614eb033e92e6">si::check_angles</a> ()</td></tr>
 <tr class="memitem:a75cf252f95fe7a73a6f75c6b3943425f" id="r_a75cf252f95fe7a73a6f75c6b3943425f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a75cf252f95fe7a73a6f75c6b3943425f">si::check_ratios</a> ()</td></tr>
 <tr class="memitem:aa8762e9d8197afc9765df2ed68494288" id="r_aa8762e9d8197afc9765df2ed68494288"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#aa8762e9d8197afc9765df2ed68494288">si::check_various_units</a> ()</td></tr>
-<tr class="memitem:aea32a52b3b1ad824578a67b1a2335a1a" id="r_aea32a52b3b1ad824578a67b1a2335a1a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#aea32a52b3b1ad824578a67b1a2335a1a">si::check_comparison_functions</a> ()</td></tr>
+<tr class="memitem:a3b9ed1271c92b8ab877176c69ebafee8" id="r_a3b9ed1271c92b8ab877176c69ebafee8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a3b9ed1271c92b8ab877176c69ebafee8">si::check_comparisons</a> ()</td></tr>
 <tr class="memitem:ab365020c8dc4ce3056bdb0eba8183fa4" id="r_ab365020c8dc4ce3056bdb0eba8183fa4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#ab365020c8dc4ce3056bdb0eba8183fa4">si::check_math_functions</a> ()</td></tr>
 <tr class="memitem:af65f40ca1200fe8c9803577943c3cb5e" id="r_af65f40ca1200fe8c9803577943c3cb5e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#af65f40ca1200fe8c9803577943c3cb5e">si::check_helper_functions</a> ()</td></tr>
 <tr class="memitem:af43bb805b8291e492138aa64aa8112b5" id="r_af43bb805b8291e492138aa64aa8112b5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#af43bb805b8291e492138aa64aa8112b5">si::check_SI_prefixes</a> ()</td></tr>
@@ -129,7 +129,7 @@ Functions</h2></td></tr>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Contains 350+ unit tests. </p>
 <p>&gt;</p>
-<p>Tests are executed at compile-time and on each commit by GitHub actions. Categories are: SI base units, SI derived units, astronomical units, Imperial units, data units, angles, ratios, various, functions and templates, SI prefixes, and some feature. </p>
+<p>Tests are executed at compile-time and on each commit by GitHub actions. Categories are: SI base units, SI derived units, astronomical units, Imperial units, data units, angles, ratios, various, comparisons, math functions, helper functions, SI prefixes, and some feature. </p>
 </div><a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Macro Definition Documentation</h2>
 <a id="acf1f6b366c7c08ab7a4b00067dc67cc6" name="acf1f6b366c7c08ab7a4b00067dc67cc6"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#acf1f6b366c7c08ab7a4b00067dc67cc6">&#9670;&#160;</a></span>SAME</h2>
@@ -149,7 +149,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line"><span class="keyword">static_assert</span>((_a) * 1.000000001 &gt;= (_b) &amp;&amp; (_a) &lt;= (_b) * 1.000000001)</div>
+<b>Value:</b><div class="fragment"><div class="line"><span class="keyword">static_assert</span>((_a) * 1.000000001 &gt;= (_b) &amp;&amp; (_a) &lt;= (_b) * 1.000000001);</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -167,7 +167,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line"><span class="keyword">static_assert</span>(_condition)</div>
+<b>Value:</b><div class="fragment"><div class="line"><span class="keyword">static_assert</span>(_condition);</div>
 </div><!-- fragment -->
 </div>
 </div>

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['license_0',['📜 License',['../index.html#autotoc_md4',1,'']]]
+  ['physical_20quantities_20and_20units_20in_20c_0',['Physical Quantities and Units in C++',['../index.html',1,'']]]
 ];

@@ -1,5 +1,9 @@
 var NAVTREEINDEX5 =
 {
+"structsi_1_1internal_1_1vec_3_013_00_01detail_1_1vec__trivally__constructible_3_01T_01_4_01_4.html#ae3b50cc622f956d091094217cf9503a6":[1,0,0,1,5,4],
+"structsi_1_1internal_1_1vec_3_013_00_01detail_1_1vec__trivally__constructible_3_01T_01_4_01_4.html#ae3b50cc622f956d091094217cf9503a6":[2,0,0,0,5,4],
+"structsi_1_1internal_1_1vec_3_013_00_01detail_1_1vec__trivally__constructible_3_01T_01_4_01_4.html#af0323dc54fbc1291aa99b5bda3f67ed6":[1,0,0,1,5,8],
+"structsi_1_1internal_1_1vec_3_013_00_01detail_1_1vec__trivally__constructible_3_01T_01_4_01_4.html#af0323dc54fbc1291aa99b5bda3f67ed6":[2,0,0,0,5,8],
 "structsi_1_1is__si.html":[1,0,0,3],
 "structsi_1_1is__si.html":[2,0,0,2],
 "tests_8h.html":[3,0,0,0,9],

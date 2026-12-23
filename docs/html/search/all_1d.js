@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['🔎_20example_0',['🔎 Example',['../index.html#autotoc_md0',1,'']]]
+  ['🔎_20code_20sample_0',['🔎 Code Sample',['../index.html#autotoc_md0',1,'']]]
 ];

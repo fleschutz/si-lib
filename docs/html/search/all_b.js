@@ -1,7 +1,7 @@
 var searchData=
 [
   ['kelvins_0',['kelvins',['../namespacesi.html#a573069b7a28a06d93e7c31da5cc3216e',1,'si']]],
-  ['keplers_5fthird_5flaw_5fformula_1',['Keplers_third_law_formula',['../namespacesi.html#a6b9937bef3b994cdf063e188c4666f42',1,'si::Keplers_third_law_formula(mass M, length a)'],['../namespacesi.html#aac66b70e9e656f2903195307c657e4a6',1,'si::Keplers_third_law_formula(mass M, time T)']]],
+  ['keplers_5fthird_5flaw_5fformula_1',['Keplers_third_law_formula',['../namespacesi.html#aac66b70e9e656f2903195307c657e4a6',1,'si']]],
   ['kg_5fper_5fm2_2',['kg_per_m2',['../namespacesi.html#a36f7c374580f8c2d0155744ec575484a',1,'si']]],
   ['kg_5fper_5fm3_3',['kg_per_m3',['../namespacesi.html#a8b087bbe7a57df56d3d67018ace00e11',1,'si']]],
   ['kg_5fper_5fmol_4',['kg_per_mol',['../namespacesi.html#a3cfd8b841144da16f14378862db80a74',1,'si']]],

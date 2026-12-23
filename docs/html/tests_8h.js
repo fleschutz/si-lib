@@ -4,7 +4,7 @@ var tests_8h =
     [ "TEST", "tests_8h.html#a5e98925c480bc9cecf9971b6a6ca1d86", null ],
     [ "si::check_angles", "namespacesi.html#a82cbdc63cd38533951f614eb033e92e6", null ],
     [ "si::check_astronomical_units", "namespacesi.html#a6617e5d4787d49d5ba3904f1fc2bbd2c", null ],
-    [ "si::check_comparison_functions", "namespacesi.html#aea32a52b3b1ad824578a67b1a2335a1a", null ],
+    [ "si::check_comparisons", "namespacesi.html#a3b9ed1271c92b8ab877176c69ebafee8", null ],
     [ "si::check_data_units", "namespacesi.html#a90712635b112a0ba3d0e09ab0ad8de1c", null ],
     [ "si::check_helper_functions", "namespacesi.html#af65f40ca1200fe8c9803577943c3cb5e", null ],
     [ "si::check_Imperial_units", "namespacesi.html#a9dccf6c5671a13c1b568fbed6467c879", null ],

@@ -20,7 +20,7 @@ var units_8h =
     [ "si::mean", "namespacesi.html#ac98a7f8524e12a1f10bdd099c417de9f", null ],
     [ "si::min", "namespacesi.html#a580ab58c15f489c579fa6418eaf64bea", null ],
     [ "si::min", "namespacesi.html#ab3b113437da31fb8ea0eaa1c60e4104c", null ],
-    [ "si::round", "namespacesi.html#a5cdaf224c299edffc0e2381a41d71db1", null ],
+    [ "si::round", "namespacesi.html#a374241bc17833453970adafef2d5f22c", null ],
     [ "si::sign", "namespacesi.html#a5b06ccc86db1e52b7ba467eff4dab86d", null ],
     [ "si::sin", "namespacesi.html#a83bfb9755e5f05cb932ab8a0e1b23777", null ],
     [ "si::sin2", "namespacesi.html#af3b2dd79c0e6da36c57bb056d4b69cda", null ],
