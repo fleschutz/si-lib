@@ -14,8 +14,8 @@ Apply physics in C++ correct, precise, and convenient by using [si-lib](https://
 - **Excellent** readability and contains 300+ literals, 70+ constants, 90+ formulas, and 10+ datasets.
 
 
-🔎 Code Example
-----------------
+🔎 Code Sample
+---------------
 ```cpp
 #include <si/core.h>
 
