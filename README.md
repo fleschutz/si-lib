@@ -74,4 +74,4 @@ int main() {   using namespace si;
 
 📜 License
 -----------
-*si-lib* is Free and Open Source under the permissive [MIT License](LICENSE).
+*si-lib* is Free and Open Source under the permissive [MIT License](https://github.com/fleschutz/si-lib/blob/main/LICENSE).
