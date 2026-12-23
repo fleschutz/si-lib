@@ -31,7 +31,7 @@ int main() {   using namespace si;
 
 |   Component           | Location                                       | Example                                   | 
 | --------------------- | ---------------------------------------------- | ----------------------------------------- |
-| Namespace             | *si::*                                         |                                           |
+| Namespace             | si                                             | *si::1_m*                                 |
 | Datatypes             | [<si/datatypes.h>](include/si/datatypes.h)     | *mass*                                    | 
 | Units                 | [<si/units.h>](include/si/units.h)             | *kilograms*                               | 
 | User-defined literals | [<si/literals.h>](include/si/literals.h)       | *1_kg*                                    | 
