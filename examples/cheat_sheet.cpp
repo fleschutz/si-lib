@@ -75,22 +75,24 @@ void cheat_sheet() {   using namespace si;
 
     // Math Functions
     // --------------
-    auto m1 = square(3_ft);        // results in 9 ft²
-    auto m2 = sqrt(9_ft2);         // results in 3 ft
-    auto m3 = cube(3_ft);          // results in 27 ft³
+    auto m1 = square(3_ft);        // returns 9ft²
+    auto m2 = sqrt(9_ft2);         // returns 3ft
+    auto m3 = cube(3_ft);          // returns 27ft³
     auto m4 = si::sin(1_deg) + si::cos(2_deg) + si::tan(3_deg); // sin, cos, tan
     auto m5 = arcsin(1) + arccos(2) + arctan(3);                // inverse sin, cos, tan
     auto m6 = sin2(1_deg) + sin2(2_deg) + tan2(3_deg);          // sin²x, cos²x, or tan²x
     auto m7 = arctan2(1_m, 1_m) + arctan2(2_deg, 2_deg);        // 2-argument arctangent
-    auto m8 = lerp(1_m, 2_m, 0.7); // linearly interpolate
-    auto m9 = mean(v);             // arithmetic mean of vector
+    auto m8 = mean(1_m, 3_m);      // arithmetic mean (=2m)
+    auto m9 = mean(v);             // arithmetic mean of vector (=2m)
+    auto m10= lerp(1_m, 3_m, 0.5); // linear interpolation (=2m)
+    auto m11= round(2.9_m, 1_m);   // round to nearest 1m-step (=3m)
+    auto m12= sum(v);              // sum of vector (=6m)
 
     // Helper Functions
     // ----------------
-    length h1 = abs(-7_m);         // as absolute quantity (7 m)
+    length h1 = abs(-7_m);         // absolute quantity (=7m)
     int h2    = sign(-7_m);        // sign of quantity (-1, 0, or 1)
-    auto h3   = inverse(250_Hz);   // inverse (1/x) is 0.004 s 
-    auto h4   = round(2.9_m, 1_m); // round to nearest step (3 m)
+    auto h3   = inverse(250_Hz);   // inverse (1/x) is 0.004s 
     swap(m8, m9);                  // swap content of two quantities
 
     // Own Units and Constants

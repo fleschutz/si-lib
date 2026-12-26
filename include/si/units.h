@@ -178,23 +178,23 @@ namespace si {
     return maximum;
   }
 
-  /// @brief Returns the sum of values in a vector.
+  // Helper Functions
+  // ----------------
+  /// @brief Computes the absolute value of x.
   template <typename T>
-  [[nodiscard]] inline constexpr auto sum(std::vector<T> const& vec) {
-      auto total = vec[0] - vec[0];
-      for (auto item : vec)
-          total += item;
-      return total;
-  }
+  [[nodiscard]] inline constexpr auto abs(const T x) { return (x < si::zero) ? -x : x; }
 
-  /// @brief Returns the arithmetic mean of values in a vector.
+  /// @brief Returns the sign of x (-1, 0, 1).
   template <typename T>
-  [[nodiscard]] inline constexpr auto mean(std::vector<T> const& vec) {
-      auto total = vec[0] - vec[0];
-      for (auto item : vec)
-          total += item;
-      return total / vec.size();
-  }
+  [[nodiscard]] inline constexpr int sign(const T x) { return (x > si::zero) ? 1 : ((x < si::zero) ? -1 : 0); }
+ 
+  /// @brief Computes 1/x - the inverse value of x.
+  template <typename T>
+  [[nodiscard]] inline constexpr auto inverse(const T x) { return 1.0 / x; }
+
+  /// @brief Swap the content of two quantities.
+  template<typename T>
+  inline void swap(T& a, T& b) { T temp = a; a = b; b = temp; }
 
   // Math Functions
   // --------------
@@ -229,25 +229,31 @@ namespace si {
   [[nodiscard]] inline angle arctan2(length y, length x) { return std::atan2(meters(y), meters(x)); }
   [[nodiscard]] inline angle arctan2(velocity y, velocity x) { return std::atan2(m_per_s(y), m_per_s(x)); }
 
-  /// @brief Computes the linear interpolation between a and b, if the parameter t is inside [0, 1].
+  /// @brief Computes the arithmetic mean of a and b (or half the sum of a and b).
   template <typename T>
-  [[nodiscard]] inline constexpr auto lerp(T a, T b, double t) {
-      return a + t * (b - a);
+  [[nodiscard]] inline constexpr auto mean(T a, T b) { return (a + b) / 2.; }
+
+  /// @brief Computes the arithmetic mean of the values in a vector.
+  template <typename T>
+  [[nodiscard]] inline constexpr auto mean(std::vector<T> const& vec) {
+      auto total = vec[0] - vec[0];
+      for (auto item : vec)
+          total += item;
+      return total / vec.size();
   }
 
-  // Helper Functions
-  // ----------------
-  /// @brief Computes the absolute value of x.
+  /// @brief Returns the sum of values in a vector.
   template <typename T>
-  [[nodiscard]] inline constexpr auto abs(const T x) { return (x < si::zero) ? -x : x; }
+  [[nodiscard]] inline constexpr auto sum(std::vector<T> const& vec) {
+      auto total = vec[0] - vec[0];
+      for (auto item : vec)
+          total += item;
+      return total;
+  }
 
-  /// @brief Returns the sign of x (-1, 0, 1).
+  /// @brief Computes the linear interpolation between a and b, if the parameter t is inside [0, 1].
   template <typename T>
-  [[nodiscard]] inline constexpr int sign(const T x) { return (x > si::zero) ? 1 : ((x < si::zero) ? -1 : 0); }
- 
-  /// @brief Computes 1/x - the inverse value of x.
-  template <typename T>
-  [[nodiscard]] inline constexpr auto inverse(const T x) { return 1.0 / x; }
+  [[nodiscard]] inline constexpr auto lerp(T a, T b, double t) { return a + (b - a) * t; }
 
   /// @brief Rounds x to nearest step.
   template <typename T>
@@ -255,10 +261,6 @@ namespace si {
     const long long num_steps = (x + sign(x)*(step_width / 2.)) / step_width;
     return (x / value(x)) * num_steps;
   }
-
-  /// @brief Swap the content of two quantities.
-  template<typename T>
-  inline void swap(T& a, T& b) { T temp = a; a = b; b = temp; }
 
 } // end of namespace
 

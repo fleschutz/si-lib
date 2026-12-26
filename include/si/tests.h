@@ -416,6 +416,16 @@ namespace si {
 	TEST( cube(.5_m) == 0.125_m3)
 	TEST( cube(1_m)  == 1_m3  )
 	TEST( cube(3_m)  == 27_m3 )
+	// mean()...
+	TEST( mean(3_m, 5_m) == 4_m )
+	TEST( mean(5_m, 3_m) == 4_m )
+	TEST( mean(-5_m,-3_m)==-4_m )
+	TEST( mean(-3_m,-5_m)==-4_m )
+	// lerp()...
+	TEST( lerp(3_m, 5_m, 0.0) == 3_m )
+	TEST( lerp(3_m, 5_m, 0.5) == 4_m )
+	TEST( lerp(5_m, 3_m, 0.5) == 4_m )
+	TEST( lerp(3_m, 5_m, 1.0) == 5_m )
   }
 
   inline void check_helper_functions() {

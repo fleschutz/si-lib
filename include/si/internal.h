@@ -164,11 +164,6 @@ namespace si {
 
 		// cross product / outer product of two vectors
 		template <class T, class U> [[nodiscard]] inline constexpr vec3<detail::vec_common_type_t<T, U>> cross(const vec3<T>& lhs, const vec3<U>& rhs) { return { lhs.y * rhs.z - rhs.y * lhs.z, lhs.z * rhs.x - rhs.z * lhs.x, lhs.x * rhs.y - rhs.x * lhs.y }; }
-
-		// mixing / interpolation (componentwise), returns `(1 - t) * a + t * b`
-		template <class T, class U, class V> [[nodiscard]] inline constexpr std::common_type_t<T, U, V> mix(T a, U b, V t) { return (1 - t) * a + t * b; }
-		template <class T, class U, class V> [[nodiscard]] inline constexpr vec2<detail::vec_common_type_t<T, U, V>> mix(const vec2<T>& a, const vec2<U>& b, V t) { return { mix(a.x, b.x, t), mix(a.y, b.y, t) }; }
-		template <class T, class U, class V> [[nodiscard]] inline constexpr vec3<detail::vec_common_type_t<T, U, V>> mix(const vec3<T>& a, const vec3<U>& b, V t) { return { mix(a.x, b.x, t), mix(a.y, b.y, t), mix(a.z, b.z, t) }; }
 	}
 
 	namespace detail {
