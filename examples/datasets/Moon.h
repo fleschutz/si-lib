@@ -1,6 +1,6 @@
 /// @file     examples/datasets/Moon.h
 /// @brief    Contains data of our Moon, e.g. Moon.mass
-/// @details  Categories are: orbital characteristics, physical characteristics, and atmosphere.
+/// @details  Topics are: Orbital/Physical Characteristics, Atmosphere, and References.
 
 #pragma once
 #include <si/literals.h>
@@ -10,8 +10,8 @@ namespace {
 
   constexpr struct {
 
-    // Orbital Characteristics
-    // ----------------------- (source: https://en.wikipedia.org/wiki/Moon as of 2026)
+    // Orbital Characteristics [1]
+    // -----------------------
     length        average_perigee =            362'600_km;
     length        average_apogee =             405'400_km;
     length        semi_major_axis =            384'399_km;
@@ -23,8 +23,8 @@ namespace {
     angle         inclination =                  5.145_deg; // to the ecliptic
     length        mean_distance_to_Earth =     384'399_km;
 
-    // Physical Characteristics
-    // ------------------------ (source: https://en.wikipedia.org/wiki/Moon as of 2026)
+    // Physical Characteristics [1]
+    // ------------------------
     length        mean_radius =                1'737.4_km;
     length        equatorial_radius =          1'738.1_km;
     length        polar_radius =               1'736.0_km;
@@ -39,11 +39,15 @@ namespace {
     velocity      equatorial_rotation_velocity = 4.627_m_per_s;
     dimensionless albedo =                           0.136;
 
-    // Atmosphere
-    // ---------- (source: https://en.wikipedia.org/wiki/Moon as of 2026)
+    // Atmosphere [1]
+    // ----------
     pressure      surface_pressure_day  =         1e-7_Pa;
     pressure      surface_pressure_night  =      1e-10_Pa;
 
   } Moon;
+
+  // References
+  // ----------
+  // 1. https://en.wikipedia.org/wiki/Moon (as of 2026)
 
 } // end of namespace 

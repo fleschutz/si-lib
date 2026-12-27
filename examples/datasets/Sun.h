@@ -1,6 +1,6 @@
 /// @file     examples/datasets/Sun.h
-/// @brief    Contains data of our sun, e.g. Sun.mass
-/// @details  Categories are: orbital characteristics, physical characteristics, photosphere, and various.
+/// @brief    Defines data of our sun, e.g. Sun.mass
+/// @details  Topics are: Orbital/Physical Characteristics, Photosphere, and References.
 
 #pragma once
 #include <si/literals.h>
@@ -10,18 +10,18 @@ namespace {
 
   constexpr struct {
 
-    // Orbital Characteristics 
-    // ----------------------- (source: https://en.wikipedia.org/wiki/Sun as of 2026)
+    // Orbital Characteristics [1]
+    // -----------------------
     length        mean_distance_from_Earth = 149'600'00_km; // (=1 AU)
     velocity      equatorial_rotation_velocity = 1.997_km_per_s;
 
-    // Physical Characteristics 
-    // ------------------------ (source: https://en.wikipedia.org/wiki/Sun as of 2026)
+    // Physical Characteristics [1]
+    // ------------------------
     length        equatorial_radius =   695'500_km;
     si::mass      mass              = 1.988475e30_kg;
 
-    // Photosphere
-    // ----------- (source: https://en.wikipedia.org/wiki/Sun as of 2026)
+    // Photosphere [1]
+    // -----------
     dimensionless hydrogen =             73.46_pct;
     dimensionless helium =               24.85_pct;
     dimensionless oxygen =                0.77_pct;
@@ -34,6 +34,10 @@ namespace {
     dimensionless sulfur =                0.04_pct;
 
   } Sun;
+
+  // References
+  // ----------
+  // 1. https://en.wikipedia.org/wiki/Sun (as of 2026)
 
 } // end of namespace
 
