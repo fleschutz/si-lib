@@ -11,7 +11,7 @@ Apply physics in C++ correct, precise, and convenient by using [si-lib](https://
 - **Support** for units in SI, Imperial, US, digital, astronomical, historical, and user-defined.
 - **Modern C++ 17:** header-only, light-weight (143KB), own namespace, no external dependencies.
 - **Cross-platform** support for Linux (clang/gcc, x86/arm) and Windows (VS2017-VS2026).
-- **Excellent** readability and contains 300+ literals, 70+ constants, 90+ formulas, and 10+ datasets.
+- **Excellent** readability and with: 300+ literals, 70+ constants, 90+ formulas, and 10+ datasets.
 
 
 🔎 Code Sample
