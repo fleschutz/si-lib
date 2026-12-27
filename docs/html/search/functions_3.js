@@ -16,9 +16,7 @@ var searchData=
   ['circumference_5fof_5fcircle_5fformula_13',['circumference_of_circle_formula',['../namespacesi.html#a79ca0c308177a632bfe18de20e78c839',1,'si']]],
   ['clamp_14',['clamp',['../namespacesi.html#a50291ece69c501e57f4d9b61e845910e',1,'si']]],
   ['climb_5frate_5fformula_15',['climb_rate_formula',['../namespacesi.html#a4529c3eeb18c02da07cef39525d3711a',1,'si']]],
-  ['consumed_5felectrical_5fpower_5fformula_16',['consumed_electrical_power_formula',['../namespacesi.html#a0c5f1a407b2cf2984ea03232880ffda9',1,'si']]],
-  ['cos_17',['cos',['../namespacesi.html#a5dbcdf4bf2994c6abdf29147a75cf8eb',1,'si']]],
-  ['cos2_18',['cos2',['../namespacesi.html#a58c4cbf64f64226d7e16660fc2a9611a',1,'si']]],
-  ['cross_19',['cross',['../namespacesi_1_1internal.html#ade4caa81aab658eacff44ef3d4fd8b02',1,'si::internal']]],
-  ['cube_20',['cube',['../namespacesi.html#a644b606b4503df18073f1ec08ef85b29',1,'si']]]
+  ['cos_16',['cos',['../namespacesi.html#a5dbcdf4bf2994c6abdf29147a75cf8eb',1,'si']]],
+  ['cos2_17',['cos2',['../namespacesi.html#a58c4cbf64f64226d7e16660fc2a9611a',1,'si']]],
+  ['cube_18',['cube',['../namespacesi.html#a644b606b4503df18073f1ec08ef85b29',1,'si']]]
 ];

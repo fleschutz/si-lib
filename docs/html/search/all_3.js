@@ -22,8 +22,8 @@ var searchData=
   ['clamp_19',['clamp',['../namespacesi.html#a50291ece69c501e57f4d9b61e845910e',1,'si']]],
   ['climb_5frate_5fformula_20',['climb_rate_formula',['../namespacesi.html#a4529c3eeb18c02da07cef39525d3711a',1,'si']]],
   ['code_20sample_21',['🔎 Code Sample',['../index.html#autotoc_md0',1,'']]],
-  ['constants_2eh_22',['constants.h',['../constants_8h.html',1,'']]],
-  ['consumed_5felectrical_5fpower_5fformula_23',['consumed_electrical_power_formula',['../namespacesi.html#a0c5f1a407b2cf2984ea03232880ffda9',1,'si']]],
+  ['common_5fdimension_22',['common_dimension',['../namespacesi_1_1detail.html#a46d94f2ed916db86f07550c8555d9009',1,'si::detail']]],
+  ['constants_2eh_23',['constants.h',['../constants_8h.html',1,'']]],
   ['contributing_24',['🤝 Contributing',['../index.html#autotoc_md3',1,'']]],
   ['conversions_2eh_25',['conversions.h',['../conversions_8h.html',1,'']]],
   ['core_2eh_26',['core.h',['../core_8h.html',1,'']]],
@@ -31,7 +31,6 @@ var searchData=
   ['cos2_28',['cos2',['../namespacesi.html#a58c4cbf64f64226d7e16660fc2a9611a',1,'si']]],
   ['coulombs_29',['coulombs',['../namespacesi.html#a97c7baf4105431af8347f64c596d71ca',1,'si']]],
   ['coulombs_5fper_5fmol_30',['coulombs_per_mol',['../namespacesi.html#a230d44fd69bbbeaec5caf438a4c9b52f',1,'si']]],
-  ['cross_31',['cross',['../namespacesi_1_1internal.html#ade4caa81aab658eacff44ef3d4fd8b02',1,'si::internal']]],
-  ['cube_32',['cube',['../namespacesi.html#a644b606b4503df18073f1ec08ef85b29',1,'si']]],
-  ['current_33',['current',['../structsi_1_1detail_1_1dimension.html#a42955999ef8393a81005d047df2a7bc9',1,'si::detail::dimension']]]
+  ['cube_31',['cube',['../namespacesi.html#a644b606b4503df18073f1ec08ef85b29',1,'si']]],
+  ['current_32',['current',['../structsi_1_1detail_1_1dimension.html#a42955999ef8393a81005d047df2a7bc9',1,'si::detail::dimension']]]
 ];

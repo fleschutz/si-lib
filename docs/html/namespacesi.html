@@ -108,7 +108,7 @@ Typedefs</h2></td></tr>
 <tr class="memitem:aba273f6c272de77e9478a9e4c3146285" id="r_aba273f6c272de77e9478a9e4c3146285"><td class="memItemLeft" align="right" valign="top">typedef double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aba273f6c272de77e9478a9e4c3146285">dimensionless</a></td></tr>
 <tr class="memitem:a9b2a47aeba771734637d7fbff1f361b5" id="r_a9b2a47aeba771734637d7fbff1f361b5"><td class="memItemLeft" align="right" valign="top">typedef long double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a></td></tr>
 <tr class="memitem:ab0aac728ba97ded7abbea0afc28c1c4d" id="r_ab0aac728ba97ded7abbea0afc28c1c4d"><td class="memItemLeft" align="right" valign="top">typedef double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab0aac728ba97ded7abbea0afc28c1c4d">SIdouble</a></td></tr>
-<tr class="memdesc:ab0aac728ba97ded7abbea0afc28c1c4d"><td class="mdescLeft">&#160;</td><td class="mdescRight">internal datatype to hold the quantity's numerical value  <br /></td></tr>
+<tr class="memdesc:ab0aac728ba97ded7abbea0afc28c1c4d"><td class="mdescLeft">&#160;</td><td class="mdescRight">internal datatype to hold the qty's numerical value  <br /></td></tr>
 <tr class="memitem:a44600e1cec2d879514bf18413af1b529" id="r_a44600e1cec2d879514bf18413af1b529"><td class="memTemplParams" colspan="2">template&lt;class Dimension, long long num = 1, long long denom = 1&gt; </td></tr>
 <tr class="memitem:a44600e1cec2d879514bf18413af1b529 template"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a44600e1cec2d879514bf18413af1b529">unit</a> = <a class="el" href="structsi_1_1detail_1_1unit.html">detail::unit</a>&lt;<a class="el" href="namespacesi_1_1detail.html#a7a1b0448ca7c67f0ae67b13a59c6be92">detail::dimension_of_t</a>&lt;Dimension&gt;, <a class="el" href="structsi_1_1detail_1_1ratio.html">detail::ratio</a>&lt;num, denom&gt;&gt;</td></tr>
 <tr class="memitem:a3a9016cb16bde662a899daea4dc60889" id="r_a3a9016cb16bde662a899daea4dc60889"><td class="memItemLeft" align="right" valign="top">typedef <a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3a9016cb16bde662a899daea4dc60889">radians</a></td></tr>
@@ -293,174 +293,182 @@ Functions</h2></td></tr>
 <tr class="memitem:ab36dc851a980a14ce602597a1a76731d" id="r_ab36dc851a980a14ce602597a1a76731d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab36dc851a980a14ce602597a1a76731d">DATATYPE</a> (data_per_area, -2, 0, 0, 0, 0, 0, 0, 1, &quot;bit/m²&quot;)</td></tr>
 <tr class="memitem:a70cf5a2e19398a422ca47f5a86d641b0" id="r_a70cf5a2e19398a422ca47f5a86d641b0"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a70cf5a2e19398a422ca47f5a86d641b0">DATATYPE</a> (data_per_volume, -3, 0, 0, 0, 0, 0, 0, 1, &quot;bit/m³&quot;)</td></tr>
 <tr class="memitem:a116bbef303844e8ce69be661331ad7e9" id="r_a116bbef303844e8ce69be661331ad7e9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a116bbef303844e8ce69be661331ad7e9">hypotenuse_formula</a> (length a, length b)</td></tr>
-<tr class="memdesc:a116bbef303844e8ce69be661331ad7e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the hypotenuse of a right triangle, based on Pythagorean equation: a² + b² = c²  <br /></td></tr>
+<tr class="memdesc:a116bbef303844e8ce69be661331ad7e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the hypotenuse of a right triangle, based on Pythagorean equation: a² + b² = c²  <br /></td></tr>
 <tr class="memitem:a328bdc8ed43ee839c4f13ba2b56c0e7e" id="r_a328bdc8ed43ee839c4f13ba2b56c0e7e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> <a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a328bdc8ed43ee839c4f13ba2b56c0e7e">angle1_in_triangle_formula</a> (length o, length h)</td></tr>
-<tr class="memdesc:a328bdc8ed43ee839c4f13ba2b56c0e7e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the angle in a right triangle from opposite (o) and hypotenuse (h).  <br /></td></tr>
+<tr class="memdesc:a328bdc8ed43ee839c4f13ba2b56c0e7e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the angle in a right triangle from opposite (o) and hypotenuse (h).  <br /></td></tr>
 <tr class="memitem:ad8de5bb21140d6af6853b6c536bbd2fc" id="r_ad8de5bb21140d6af6853b6c536bbd2fc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> <a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad8de5bb21140d6af6853b6c536bbd2fc">angle2_in_triangle_formula</a> (length a, length h)</td></tr>
-<tr class="memdesc:ad8de5bb21140d6af6853b6c536bbd2fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the angle in a right triangle from adjacent (a) and hypotenuse (h).  <br /></td></tr>
+<tr class="memdesc:ad8de5bb21140d6af6853b6c536bbd2fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the angle in a right triangle from adjacent (a) and hypotenuse (h).  <br /></td></tr>
 <tr class="memitem:ad51747af4eeb5bb646869a55cc8e5178" id="r_ad51747af4eeb5bb646869a55cc8e5178"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> <a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad51747af4eeb5bb646869a55cc8e5178">angle3_in_triangle_formula</a> (length a, length o)</td></tr>
-<tr class="memdesc:ad51747af4eeb5bb646869a55cc8e5178"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the angle in a right triangle from adjacent (a) and opposite (o).  <br /></td></tr>
+<tr class="memdesc:ad51747af4eeb5bb646869a55cc8e5178"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the angle in a right triangle from adjacent (a) and opposite (o).  <br /></td></tr>
 <tr class="memitem:a71789a9cd6ce9928b69acea1af878b67" id="r_a71789a9cd6ce9928b69acea1af878b67"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> area&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a71789a9cd6ce9928b69acea1af878b67">area_of_triangle_formula</a> (length b, length h)</td></tr>
-<tr class="memdesc:a71789a9cd6ce9928b69acea1af878b67"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the area of a right triangle from base (b) and height (h).  <br /></td></tr>
+<tr class="memdesc:a71789a9cd6ce9928b69acea1af878b67"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the area of a right triangle from base (b) and height (h).  <br /></td></tr>
 <tr class="memitem:aadee0318afc515d159caa1075aae7e8a" id="r_aadee0318afc515d159caa1075aae7e8a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aadee0318afc515d159caa1075aae7e8a">perimeter_of_rectangle_formula</a> (length l, length b)</td></tr>
-<tr class="memdesc:aadee0318afc515d159caa1075aae7e8a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the perimeter of a rectangle from length (l) and base (b).  <br /></td></tr>
+<tr class="memdesc:aadee0318afc515d159caa1075aae7e8a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the perimeter of a rectangle from length (l) and base (b).  <br /></td></tr>
 <tr class="memitem:a36c43b123f246756f5ff227f533c039e" id="r_a36c43b123f246756f5ff227f533c039e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> area&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a36c43b123f246756f5ff227f533c039e">area_of_rectangle_formula</a> (length l, length b)</td></tr>
-<tr class="memdesc:a36c43b123f246756f5ff227f533c039e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the area of a rectangle from length (l) and base (b).  <br /></td></tr>
+<tr class="memdesc:a36c43b123f246756f5ff227f533c039e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the area of a rectangle from length (l) and base (b).  <br /></td></tr>
 <tr class="memitem:aefeafa1708080eaf70ba51fc0a6f3ce1" id="r_aefeafa1708080eaf70ba51fc0a6f3ce1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aefeafa1708080eaf70ba51fc0a6f3ce1">perimeter_of_square_formula</a> (length a)</td></tr>
-<tr class="memdesc:aefeafa1708080eaf70ba51fc0a6f3ce1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the perimeter of a square from length (a).  <br /></td></tr>
+<tr class="memdesc:aefeafa1708080eaf70ba51fc0a6f3ce1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the perimeter of a square from length (a).  <br /></td></tr>
 <tr class="memitem:aa59ae0f6664db24be353367fbebfeea5" id="r_aa59ae0f6664db24be353367fbebfeea5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> area&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa59ae0f6664db24be353367fbebfeea5">area_of_square_formula</a> (length a)</td></tr>
-<tr class="memdesc:aa59ae0f6664db24be353367fbebfeea5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the area of a square from length (a).  <br /></td></tr>
+<tr class="memdesc:aa59ae0f6664db24be353367fbebfeea5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the area of a square from length (a).  <br /></td></tr>
 <tr class="memitem:a4193defc3cdec39f9d2d8ab1d5cf41d5" id="r_a4193defc3cdec39f9d2d8ab1d5cf41d5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> area&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4193defc3cdec39f9d2d8ab1d5cf41d5">area_of_trapezoid_formula</a> (length b1, length b2, length h)</td></tr>
-<tr class="memdesc:a4193defc3cdec39f9d2d8ab1d5cf41d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the area of a trapezoid from base 1 (b1), base 2 (b2) and height (h).  <br /></td></tr>
+<tr class="memdesc:a4193defc3cdec39f9d2d8ab1d5cf41d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the area of a trapezoid from base 1 (b1), base 2 (b2) and height (h).  <br /></td></tr>
 <tr class="memitem:a79ca0c308177a632bfe18de20e78c839" id="r_a79ca0c308177a632bfe18de20e78c839"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a79ca0c308177a632bfe18de20e78c839">circumference_of_circle_formula</a> (length r)</td></tr>
-<tr class="memdesc:a79ca0c308177a632bfe18de20e78c839"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the circumference of a circle from radius (r).  <br /></td></tr>
+<tr class="memdesc:a79ca0c308177a632bfe18de20e78c839"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the circumference of a circle from radius (r).  <br /></td></tr>
 <tr class="memitem:a7e22ca68d7f8960c3605130f7ad1c2de" id="r_a7e22ca68d7f8960c3605130f7ad1c2de"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7e22ca68d7f8960c3605130f7ad1c2de">radius_of_circumference_formula</a> (length c)</td></tr>
-<tr class="memdesc:a7e22ca68d7f8960c3605130f7ad1c2de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the radius of a circle from circumference (c).  <br /></td></tr>
+<tr class="memdesc:a7e22ca68d7f8960c3605130f7ad1c2de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the radius of a circle from circumference (c).  <br /></td></tr>
 <tr class="memitem:ab299a1abdf31ee07f426e6039757d229" id="r_ab299a1abdf31ee07f426e6039757d229"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> area&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab299a1abdf31ee07f426e6039757d229">area_of_circle_formula</a> (length r)</td></tr>
-<tr class="memdesc:ab299a1abdf31ee07f426e6039757d229"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the area of a circle from radius (r).  <br /></td></tr>
+<tr class="memdesc:ab299a1abdf31ee07f426e6039757d229"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the area of a circle from radius (r).  <br /></td></tr>
 <tr class="memitem:af61701524791cac537ffb5d33f4c1148" id="r_af61701524791cac537ffb5d33f4c1148"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af61701524791cac537ffb5d33f4c1148">arc_length_formula</a> (length r, <a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a> a)</td></tr>
-<tr class="memdesc:af61701524791cac537ffb5d33f4c1148"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the arc length of a circle from radius (r) and central angle (a).  <br /></td></tr>
+<tr class="memdesc:af61701524791cac537ffb5d33f4c1148"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the arc length of a circle from radius (r) and central angle (a).  <br /></td></tr>
 <tr class="memitem:a918139aeb080aa58fa16601657c5ced7" id="r_a918139aeb080aa58fa16601657c5ced7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a918139aeb080aa58fa16601657c5ced7">perimeter_of_ellipse_formula</a> (length a, length b)</td></tr>
-<tr class="memdesc:a918139aeb080aa58fa16601657c5ced7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the perimeter of an ellipse from half the long axis (a) and half the short axis (b) (Ramanujan approximation).  <br /></td></tr>
+<tr class="memdesc:a918139aeb080aa58fa16601657c5ced7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the perimeter of an ellipse from half the long axis (a) and half the short axis (b) (Ramanujan approximation).  <br /></td></tr>
 <tr class="memitem:a2385401fc0638aba5945284430a811e1" id="r_a2385401fc0638aba5945284430a811e1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> area&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2385401fc0638aba5945284430a811e1">area_of_ellipse_formula</a> (length a, length b)</td></tr>
-<tr class="memdesc:a2385401fc0638aba5945284430a811e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the area of an ellipse from radius (a) and (b).  <br /></td></tr>
+<tr class="memdesc:a2385401fc0638aba5945284430a811e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the area of an ellipse from radius (a) and (b).  <br /></td></tr>
 <tr class="memitem:a2cdeba8d92112aaf1f2e08a7c9f9b1d7" id="r_a2cdeba8d92112aaf1f2e08a7c9f9b1d7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> <a class="el" href="#aba273f6c272de77e9478a9e4c3146285">dimensionless</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2cdeba8d92112aaf1f2e08a7c9f9b1d7">eccentricity_of_ellipse_formula</a> (length a, length b)</td></tr>
-<tr class="memdesc:a2cdeba8d92112aaf1f2e08a7c9f9b1d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the eccentricity of an ellipse from radius (a) and (b).  <br /></td></tr>
+<tr class="memdesc:a2cdeba8d92112aaf1f2e08a7c9f9b1d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the eccentricity of an ellipse from radius (a) and (b).  <br /></td></tr>
 <tr class="memitem:a836acd322daddc07ba09f8b987e7408b" id="r_a836acd322daddc07ba09f8b987e7408b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a836acd322daddc07ba09f8b987e7408b">latus_rectum_of_ellipse_formula</a> (length a, length b)</td></tr>
-<tr class="memdesc:a836acd322daddc07ba09f8b987e7408b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the latus rectum of an ellipse from radius (a) and (b).  <br /></td></tr>
+<tr class="memdesc:a836acd322daddc07ba09f8b987e7408b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the latus rectum of an ellipse from radius (a) and (b).  <br /></td></tr>
 <tr class="memitem:a2511f3bd2c75e668d058eaabfeae33b8" id="r_a2511f3bd2c75e668d058eaabfeae33b8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2511f3bd2c75e668d058eaabfeae33b8">distance_formula</a> (length x1, length y1, length x2, length y2)</td></tr>
-<tr class="memdesc:a2511f3bd2c75e668d058eaabfeae33b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the shortest distance between two points in 2D.  <br /></td></tr>
+<tr class="memdesc:a2511f3bd2c75e668d058eaabfeae33b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the shortest distance between two points in 2D.  <br /></td></tr>
 <tr class="memitem:ab29dcf01ca421aa64bfe2bf5de7a6412" id="r_ab29dcf01ca421aa64bfe2bf5de7a6412"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> area&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab29dcf01ca421aa64bfe2bf5de7a6412">area_of_cube_formula</a> (length a)</td></tr>
-<tr class="memdesc:ab29dcf01ca421aa64bfe2bf5de7a6412"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the area of a cube from length (a).  <br /></td></tr>
+<tr class="memdesc:ab29dcf01ca421aa64bfe2bf5de7a6412"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the area of a cube from length (a).  <br /></td></tr>
 <tr class="memitem:abc34fcec942ab4a9f056d4eaad0bfbc7" id="r_abc34fcec942ab4a9f056d4eaad0bfbc7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> volume&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abc34fcec942ab4a9f056d4eaad0bfbc7">volume_of_cube_formula</a> (length a)</td></tr>
-<tr class="memdesc:abc34fcec942ab4a9f056d4eaad0bfbc7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the volume of a cube from length (a).  <br /></td></tr>
+<tr class="memdesc:abc34fcec942ab4a9f056d4eaad0bfbc7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the volume of a cube from length (a).  <br /></td></tr>
 <tr class="memitem:ae8944b803ea47ea16842cbb651e53b3c" id="r_ae8944b803ea47ea16842cbb651e53b3c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> area&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae8944b803ea47ea16842cbb651e53b3c">area_of_cylinder_formula</a> (length r, length h)</td></tr>
-<tr class="memdesc:ae8944b803ea47ea16842cbb651e53b3c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the area of a cylinder from radius (r) and height (h).  <br /></td></tr>
+<tr class="memdesc:ae8944b803ea47ea16842cbb651e53b3c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the area of a cylinder from radius (r) and height (h).  <br /></td></tr>
 <tr class="memitem:abbfc0351c1d1f522da2cd00c2616085e" id="r_abbfc0351c1d1f522da2cd00c2616085e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> volume&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abbfc0351c1d1f522da2cd00c2616085e">volume_of_cylinder_formula</a> (length r, length h)</td></tr>
-<tr class="memdesc:abbfc0351c1d1f522da2cd00c2616085e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the volume of a cylinder based on radius (r) and height (h).  <br /></td></tr>
+<tr class="memdesc:abbfc0351c1d1f522da2cd00c2616085e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the volume of a cylinder based on radius (r) and height (h).  <br /></td></tr>
 <tr class="memitem:a1c15211090f8953c408a5ef078bc708e" id="r_a1c15211090f8953c408a5ef078bc708e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> area&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1c15211090f8953c408a5ef078bc708e">area_of_cone_formula</a> (length r, length s)</td></tr>
-<tr class="memdesc:a1c15211090f8953c408a5ef078bc708e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the surface area of a cone from radius (r) and slant height (s).  <br /></td></tr>
+<tr class="memdesc:a1c15211090f8953c408a5ef078bc708e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the surface area of a cone from radius (r) and slant height (s).  <br /></td></tr>
 <tr class="memitem:ab58e73ee35be1b8cdd22777912fc0ffd" id="r_ab58e73ee35be1b8cdd22777912fc0ffd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> volume&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab58e73ee35be1b8cdd22777912fc0ffd">volume_of_cone_formula</a> (length r, length h)</td></tr>
-<tr class="memdesc:ab58e73ee35be1b8cdd22777912fc0ffd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the volume of a cone from radius (r) and height (h).  <br /></td></tr>
+<tr class="memdesc:ab58e73ee35be1b8cdd22777912fc0ffd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the volume of a cone from radius (r) and height (h).  <br /></td></tr>
 <tr class="memitem:aaab351c924e18b68a7653f6a246d784a" id="r_aaab351c924e18b68a7653f6a246d784a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> area&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaab351c924e18b68a7653f6a246d784a">area_of_sphere_formula</a> (length r)</td></tr>
-<tr class="memdesc:aaab351c924e18b68a7653f6a246d784a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the area of a sphere from radius (r).  <br /></td></tr>
+<tr class="memdesc:aaab351c924e18b68a7653f6a246d784a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the area of a sphere from radius (r).  <br /></td></tr>
 <tr class="memitem:adb269b77130870d2e228ee89e4898414" id="r_adb269b77130870d2e228ee89e4898414"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> volume&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adb269b77130870d2e228ee89e4898414">volume_of_sphere_formula</a> (length r)</td></tr>
-<tr class="memdesc:adb269b77130870d2e228ee89e4898414"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the volume of a sphere from radius (r).  <br /></td></tr>
+<tr class="memdesc:adb269b77130870d2e228ee89e4898414"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the volume of a sphere from radius (r).  <br /></td></tr>
 <tr class="memitem:a974eb909fb016d9538539d2810784f8f" id="r_a974eb909fb016d9538539d2810784f8f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> volume&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a974eb909fb016d9538539d2810784f8f">volume_of_ellipsoid_formula</a> (length a, length b, length c)</td></tr>
-<tr class="memdesc:a974eb909fb016d9538539d2810784f8f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the volume of an ellipsoid from half of axis (a), (b), and (c).  <br /></td></tr>
+<tr class="memdesc:a974eb909fb016d9538539d2810784f8f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the volume of an ellipsoid from half of axis (a), (b), and (c).  <br /></td></tr>
 <tr class="memitem:a51c42e7ff5d14cb9f27673f4c1acfc43" id="r_a51c42e7ff5d14cb9f27673f4c1acfc43"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> volume&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a51c42e7ff5d14cb9f27673f4c1acfc43">volume_of_prism_formula</a> (area A, length h)</td></tr>
-<tr class="memdesc:a51c42e7ff5d14cb9f27673f4c1acfc43"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the volume of a prism from base area (A) and height (h).  <br /></td></tr>
+<tr class="memdesc:a51c42e7ff5d14cb9f27673f4c1acfc43"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the volume of a prism from base area (A) and height (h).  <br /></td></tr>
 <tr class="memitem:a9c14b2c4cb9737000e2f6325d89b88cb" id="r_a9c14b2c4cb9737000e2f6325d89b88cb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9c14b2c4cb9737000e2f6325d89b88cb">distance_on_sphere_formula</a> (<a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a> lat1, <a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a> long1, <a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a> lat2, <a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a> long2, length radius=6371.0088_km)</td></tr>
-<tr class="memdesc:a9c14b2c4cb9737000e2f6325d89b88cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the distance between two lat/long coordinates on Earth (haversine formula).  <br /></td></tr>
-<tr class="memitem:a2ebd9cc4faddb75a36ce1f2e3c50f92a" id="r_a2ebd9cc4faddb75a36ce1f2e3c50f92a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> velocity&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2ebd9cc4faddb75a36ce1f2e3c50f92a">average_speed_formula</a> (length distance, time duration)</td></tr>
-<tr class="memdesc:a2ebd9cc4faddb75a36ce1f2e3c50f92a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the average speed from distance and duration.  <br /></td></tr>
-<tr class="memitem:a40a6045fdb57f9a9439cd1e2bb8c5428" id="r_a40a6045fdb57f9a9439cd1e2bb8c5428"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> energy&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a40a6045fdb57f9a9439cd1e2bb8c5428">kinetic_energy_formula</a> (mass m, velocity v)</td></tr>
-<tr class="memdesc:a40a6045fdb57f9a9439cd1e2bb8c5428"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the kinetic energy of a non-rotating object of mass (m) traveling at velocity (v).  <br /></td></tr>
-<tr class="memitem:a7f4404b9f54dec0927425ae4f4b2b112" id="r_a7f4404b9f54dec0927425ae4f4b2b112"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> time&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7f4404b9f54dec0927425ae4f4b2b112">free_fall_time_formula</a> (length height, acceleration gravity)</td></tr>
-<tr class="memdesc:a7f4404b9f54dec0927425ae4f4b2b112"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the free fall time from the given height.  <br /></td></tr>
-<tr class="memitem:ac94ea514c82bb540309e64904c4e6d83" id="r_ac94ea514c82bb540309e64904c4e6d83"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac94ea514c82bb540309e64904c4e6d83">braking_distance_formula</a> (velocity v0, velocity v1, acceleration d)</td></tr>
-<tr class="memdesc:ac94ea514c82bb540309e64904c4e6d83"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the braking distance from initial speed (v0) to target speed (v1) with deceleration (d).  <br /></td></tr>
+<tr class="memdesc:a9c14b2c4cb9737000e2f6325d89b88cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the distance between two lat/long coordinates on Earth (haversine formula).  <br /></td></tr>
+<tr class="memitem:a1a9563106135aa85313e08909f7354d3" id="r_a1a9563106135aa85313e08909f7354d3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> velocity&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1a9563106135aa85313e08909f7354d3">average_speed_formula</a> (length d, time t)</td></tr>
+<tr class="memdesc:a1a9563106135aa85313e08909f7354d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the average speed from distance (d) and duration time (t).  <br /></td></tr>
+<tr class="memitem:a07ad3313c7ab0e15e4ad73df03731320" id="r_a07ad3313c7ab0e15e4ad73df03731320"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> acceleration&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a07ad3313c7ab0e15e4ad73df03731320">average_acceleration_formula</a> (velocity delta_v, time delta_t)</td></tr>
+<tr class="memdesc:a07ad3313c7ab0e15e4ad73df03731320"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the average acceleration from change in velocity (delta_v) and time interval (delta_t).  <br /></td></tr>
 <tr class="memitem:aab7b6e0d861b7e88a8c9408d39785dfd" id="r_aab7b6e0d861b7e88a8c9408d39785dfd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> acceleration&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aab7b6e0d861b7e88a8c9408d39785dfd">acceleration_for_distance_formula</a> (velocity v0, velocity v1, length d)</td></tr>
-<tr class="memdesc:aab7b6e0d861b7e88a8c9408d39785dfd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the acceleration needed from initial speed (v0) to target speed (v1) within distance (d).  <br /></td></tr>
-<tr class="memitem:a049dda28603643f3fa4c8d962498eab0" id="r_a049dda28603643f3fa4c8d962498eab0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> acceleration&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a049dda28603643f3fa4c8d962498eab0">acceleration_for_speed_formula</a> (velocity delta_v, si::time delta_t)</td></tr>
-<tr class="memdesc:a049dda28603643f3fa4c8d962498eab0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the acceleration from change in velocity (delta_v) and time interval (delta_t).  <br /></td></tr>
+<tr class="memdesc:aab7b6e0d861b7e88a8c9408d39785dfd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the acceleration needed from initial speed (v0) to target speed (v1) within distance (d).  <br /></td></tr>
+<tr class="memitem:ac94ea514c82bb540309e64904c4e6d83" id="r_ac94ea514c82bb540309e64904c4e6d83"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac94ea514c82bb540309e64904c4e6d83">braking_distance_formula</a> (velocity v0, velocity v1, acceleration d)</td></tr>
+<tr class="memdesc:ac94ea514c82bb540309e64904c4e6d83"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the braking distance from initial speed (v0) to target speed (v1) with deceleration (d).  <br /></td></tr>
 <tr class="memitem:a2a0d498ef8b60bbae655c543d43cab2a" id="r_a2a0d498ef8b60bbae655c543d43cab2a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> velocity&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2a0d498ef8b60bbae655c543d43cab2a">final_velocity_formula</a> (velocity i, acceleration a, si::time t)</td></tr>
-<tr class="memdesc:a2a0d498ef8b60bbae655c543d43cab2a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the final velocity based on initial velocity (i) with acceleration (a) for time (t).  <br /></td></tr>
+<tr class="memdesc:a2a0d498ef8b60bbae655c543d43cab2a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the final velocity based on initial velocity (i) with acceleration (a) for time (t).  <br /></td></tr>
+<tr class="memitem:a06faeb8ab396c3b1f29fbc848a1b0769" id="r_a06faeb8ab396c3b1f29fbc848a1b0769"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a06faeb8ab396c3b1f29fbc848a1b0769">position_formula</a> (length s0, velocity v0, acceleration a, time t)</td></tr>
+<tr class="memdesc:a06faeb8ab396c3b1f29fbc848a1b0769"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the position (general) from initial distance (s0), initial velocity (v0), acceleration (a), and time (t).  <br /></td></tr>
+<tr class="memitem:a3d995be0bbddc61743347c26f21188ad" id="r_a3d995be0bbddc61743347c26f21188ad"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> time&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3d995be0bbddc61743347c26f21188ad">free_fall_time_formula</a> (length h, acceleration g=constant::g_n)</td></tr>
+<tr class="memdesc:a3d995be0bbddc61743347c26f21188ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the free fall time from height (h) and gravity (g).  <br /></td></tr>
+<tr class="memitem:a8425ec10162c57d1aee17aeebe1d7f78" id="r_a8425ec10162c57d1aee17aeebe1d7f78"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> velocity&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8425ec10162c57d1aee17aeebe1d7f78">free_fall_velocity_formula</a> (time t, acceleration g=constant::g_n)</td></tr>
+<tr class="memdesc:a8425ec10162c57d1aee17aeebe1d7f78"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the free fall velocity from time (t) and gravity (g).  <br /></td></tr>
+<tr class="memitem:a0b14a6c2e3e34779aef2c9a2afdb825b" id="r_a0b14a6c2e3e34779aef2c9a2afdb825b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0b14a6c2e3e34779aef2c9a2afdb825b">free_fall_distance_formula</a> (time t, acceleration g=constant::g_n)</td></tr>
+<tr class="memdesc:a0b14a6c2e3e34779aef2c9a2afdb825b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the free fall distance from time (t) and gravity (g).  <br /></td></tr>
 <tr class="memitem:a36ae12d3f0a9968fe03506441c7f6203" id="r_a36ae12d3f0a9968fe03506441c7f6203"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> time&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a36ae12d3f0a9968fe03506441c7f6203">pendulum_period_formula</a> (length L, acceleration g)</td></tr>
-<tr class="memdesc:a36ae12d3f0a9968fe03506441c7f6203"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates a pendulum's swing time based on its length (L) and local gravity (g).  <br /></td></tr>
+<tr class="memdesc:a36ae12d3f0a9968fe03506441c7f6203"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes a pendulum's swing time based on its length (L) and local gravity (g).  <br /></td></tr>
+<tr class="memitem:ae5496013d383df54f10a1400e003529f" id="r_ae5496013d383df54f10a1400e003529f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae5496013d383df54f10a1400e003529f">projectile_max_height_formula</a> (velocity v0, length h, <a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a> a, acceleration g)</td></tr>
+<tr class="memdesc:ae5496013d383df54f10a1400e003529f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the max height of a bullet (without force of drag, wind, etc.), based on: initial launch velocity (v0), initial height (h), launch angle (a), and gravitation (g).  <br /></td></tr>
+<tr class="memitem:ade13c4c1dd19e6e6bf5b432310ea5f63" id="r_ade13c4c1dd19e6e6bf5b432310ea5f63"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ade13c4c1dd19e6e6bf5b432310ea5f63">projectile_range_formula</a> (velocity v0, length h, <a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a> a, acceleration g)</td></tr>
+<tr class="memdesc:ade13c4c1dd19e6e6bf5b432310ea5f63"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the max range of a bullet (without force of drag, wind, etc.), based on: initial launch velocity (v0), initial height (h), launch angle (a), and gravitation (g).  <br /></td></tr>
+<tr class="memitem:a91930c9aecf55febc020a73d1759504d" id="r_a91930c9aecf55febc020a73d1759504d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> time&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a91930c9aecf55febc020a73d1759504d">projectile_time_of_flight_formula</a> (velocity v0, length h, <a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a> a, acceleration g)</td></tr>
+<tr class="memdesc:a91930c9aecf55febc020a73d1759504d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the flight time of a bullet (without force of drag, wind, etc.), based on: initial launch velocity (v0), initial height (h), launch angle (a), and gravitation (g).  <br /></td></tr>
+<tr class="memitem:a40a6045fdb57f9a9439cd1e2bb8c5428" id="r_a40a6045fdb57f9a9439cd1e2bb8c5428"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> energy&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a40a6045fdb57f9a9439cd1e2bb8c5428">kinetic_energy_formula</a> (mass m, velocity v)</td></tr>
+<tr class="memdesc:a40a6045fdb57f9a9439cd1e2bb8c5428"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the kinetic energy of a non-rotating object of mass (m) traveling at velocity (v).  <br /></td></tr>
 <tr class="memitem:a473da8b1535c8a567821aeae6a3de675" id="r_a473da8b1535c8a567821aeae6a3de675"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> <a class="el" href="#aba273f6c272de77e9478a9e4c3146285">dimensionless</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a473da8b1535c8a567821aeae6a3de675">wheel_rpm_formula</a> (velocity v, length r)</td></tr>
-<tr class="memdesc:a473da8b1535c8a567821aeae6a3de675"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the revolutions per minute (RPM) from velocity (v) and wheel radius (r).  <br /></td></tr>
+<tr class="memdesc:a473da8b1535c8a567821aeae6a3de675"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the revolutions per minute (RPM) from velocity (v) and wheel radius (r).  <br /></td></tr>
 <tr class="memitem:adf04406e1c23eca4aa45f09db2856ab7" id="r_adf04406e1c23eca4aa45f09db2856ab7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> velocity&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adf04406e1c23eca4aa45f09db2856ab7">wheel_speed_formula</a> (length r, <a class="el" href="#aba273f6c272de77e9478a9e4c3146285">dimensionless</a> RPM)</td></tr>
-<tr class="memdesc:adf04406e1c23eca4aa45f09db2856ab7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the wheel speed from wheel radius (r) and revolutions per minute (RPM).  <br /></td></tr>
+<tr class="memdesc:adf04406e1c23eca4aa45f09db2856ab7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the wheel speed from wheel radius (r) and revolutions per minute (RPM).  <br /></td></tr>
 <tr class="memitem:a6ef9ecd2ffa0f2d57725902dd757d601" id="r_a6ef9ecd2ffa0f2d57725902dd757d601"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6ef9ecd2ffa0f2d57725902dd757d601">turning_radius_of_vehicle_formula</a> (length wheelbase, <a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a> steering_angle, length tire_width)</td></tr>
-<tr class="memdesc:a6ef9ecd2ffa0f2d57725902dd757d601"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the turning radius of wheeled vehicles.  <br /></td></tr>
+<tr class="memdesc:a6ef9ecd2ffa0f2d57725902dd757d601"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the turning radius of wheeled vehicles.  <br /></td></tr>
 <tr class="memitem:a9552c946396aba098bd09f6ce5a5a3b8" id="r_a9552c946396aba098bd09f6ce5a5a3b8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> <a class="el" href="#aba273f6c272de77e9478a9e4c3146285">dimensionless</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9552c946396aba098bd09f6ce5a5a3b8">acceleration_g_force_formula</a> (velocity v0, velocity v1, time t)</td></tr>
-<tr class="memdesc:a9552c946396aba098bd09f6ce5a5a3b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the G-force when accelerating from v0 to v1 within the given time.  <br /></td></tr>
+<tr class="memdesc:a9552c946396aba098bd09f6ce5a5a3b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the G-force when accelerating from v0 to v1 within the given time.  <br /></td></tr>
 <tr class="memitem:a30f10bd4904bdac9054acfe5f7d40643" id="r_a30f10bd4904bdac9054acfe5f7d40643"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> velocity&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a30f10bd4904bdac9054acfe5f7d40643">true_airspeed_formula</a> (force lift_force, <a class="el" href="#aba273f6c272de77e9478a9e4c3146285">dimensionless</a> lift_coefficient, area wing_surface, density air_density)</td></tr>
-<tr class="memdesc:a30f10bd4904bdac9054acfe5f7d40643"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the true airspeed (TAS).  <br /></td></tr>
+<tr class="memdesc:a30f10bd4904bdac9054acfe5f7d40643"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the true airspeed (TAS).  <br /></td></tr>
 <tr class="memitem:ab3f07330f9ab0e8c316c9a8a90770f57" id="r_ab3f07330f9ab0e8c316c9a8a90770f57"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> force&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab3f07330f9ab0e8c316c9a8a90770f57">lift_force_of_wing_formula</a> (<a class="el" href="#aba273f6c272de77e9478a9e4c3146285">dimensionless</a> lift_coefficient, area wing_surface, density air_density, velocity true_air_speed)</td></tr>
-<tr class="memdesc:ab3f07330f9ab0e8c316c9a8a90770f57"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the lift force of an aircraft wing.  <br /></td></tr>
+<tr class="memdesc:ab3f07330f9ab0e8c316c9a8a90770f57"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the lift force of an aircraft wing.  <br /></td></tr>
 <tr class="memitem:a6e82267e5827bd692757d3ccb21dc057" id="r_a6e82267e5827bd692757d3ccb21dc057"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> <a class="el" href="#aba273f6c272de77e9478a9e4c3146285">dimensionless</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6e82267e5827bd692757d3ccb21dc057">TAS_to_Mach_formula</a> (velocity TAS, velocity local_speed_of_sound)</td></tr>
-<tr class="memdesc:a6e82267e5827bd692757d3ccb21dc057"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the Mach number from true airspeed (TAS) and local speed of sound.  <br /></td></tr>
+<tr class="memdesc:a6e82267e5827bd692757d3ccb21dc057"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the Mach number from true airspeed (TAS) and local speed of sound.  <br /></td></tr>
 <tr class="memitem:a7b2315ddfefd556d8e84e2706d1c4639" id="r_a7b2315ddfefd556d8e84e2706d1c4639"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> velocity&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7b2315ddfefd556d8e84e2706d1c4639">Mach_to_TAS_formula</a> (<a class="el" href="#aba273f6c272de77e9478a9e4c3146285">dimensionless</a> Mach, velocity local_speed_of_sound)</td></tr>
-<tr class="memdesc:a7b2315ddfefd556d8e84e2706d1c4639"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the true airspeed (TAS) from Mach number and local speed of sound.  <br /></td></tr>
+<tr class="memdesc:a7b2315ddfefd556d8e84e2706d1c4639"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the true airspeed (TAS) from Mach number and local speed of sound.  <br /></td></tr>
 <tr class="memitem:ac186fd0e51f2a3dc15b6c39d8bac04d1" id="r_ac186fd0e51f2a3dc15b6c39d8bac04d1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> pressure&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac186fd0e51f2a3dc15b6c39d8bac04d1">dynamic_pressure_formula</a> (velocity TAS, density local_air_density)</td></tr>
-<tr class="memdesc:ac186fd0e51f2a3dc15b6c39d8bac04d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the dynamic-pressure from true airspeed (TAS) and local air density.  <br /></td></tr>
+<tr class="memdesc:ac186fd0e51f2a3dc15b6c39d8bac04d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the dynamic-pressure from true airspeed (TAS) and local air density.  <br /></td></tr>
 <tr class="memitem:a0993201c4116bb9d739796035ce8c9f4" id="r_a0993201c4116bb9d739796035ce8c9f4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> velocity&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0993201c4116bb9d739796035ce8c9f4">ground_speed_formula</a> (velocity TAS, velocity W, <a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a> a)</td></tr>
-<tr class="memdesc:a0993201c4116bb9d739796035ce8c9f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the ground speed from true airspeed (TAS), wind speed (W), and angle (a) between wind and intended track.  <br /></td></tr>
+<tr class="memdesc:a0993201c4116bb9d739796035ce8c9f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the ground speed from true airspeed (TAS), wind speed (W), and angle (a) between wind and intended track.  <br /></td></tr>
 <tr class="memitem:a4d4d053db12da3efa4595ccd56e6f81b" id="r_a4d4d053db12da3efa4595ccd56e6f81b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> <a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4d4d053db12da3efa4595ccd56e6f81b">glide_path_formula</a> (length h, length v)</td></tr>
-<tr class="memdesc:a4d4d053db12da3efa4595ccd56e6f81b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the glide path from horizontal distance (h) and vertical height change (v).  <br /></td></tr>
+<tr class="memdesc:a4d4d053db12da3efa4595ccd56e6f81b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the glide path from horizontal distance (h) and vertical height change (v).  <br /></td></tr>
 <tr class="memitem:aafbc0ffbeb5fbf63660b2a5bb110d185" id="r_aafbc0ffbeb5fbf63660b2a5bb110d185"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> velocity&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aafbc0ffbeb5fbf63660b2a5bb110d185">vertical_speed_formula</a> (velocity s, <a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a> GP)</td></tr>
-<tr class="memdesc:aafbc0ffbeb5fbf63660b2a5bb110d185"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the vertical speed from horizontal speed (s) and glide path (GP).  <br /></td></tr>
+<tr class="memdesc:aafbc0ffbeb5fbf63660b2a5bb110d185"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the vertical speed from horizontal speed (s) and glide path (GP).  <br /></td></tr>
 <tr class="memitem:aafb6a27f9214c7458efb63bdb64c4a84" id="r_aafb6a27f9214c7458efb63bdb64c4a84"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aafb6a27f9214c7458efb63bdb64c4a84">vertical_height_formula</a> (length d, <a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a> GP)</td></tr>
-<tr class="memdesc:aafb6a27f9214c7458efb63bdb64c4a84"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the vertical height from horizontal distance (d) and glide path (GP).  <br /></td></tr>
+<tr class="memdesc:aafb6a27f9214c7458efb63bdb64c4a84"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the vertical height from horizontal distance (d) and glide path (GP).  <br /></td></tr>
 <tr class="memitem:a4e2bf26f3e97bd1183af1de21135ee49" id="r_a4e2bf26f3e97bd1183af1de21135ee49"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> <a class="el" href="#aba273f6c272de77e9478a9e4c3146285">dimensionless</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4e2bf26f3e97bd1183af1de21135ee49">glide_ratio_formula</a> (length h, length a)</td></tr>
-<tr class="memdesc:a4e2bf26f3e97bd1183af1de21135ee49"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the glide ratio from horizontal distance (h) and altitude lost (a).  <br /></td></tr>
+<tr class="memdesc:a4e2bf26f3e97bd1183af1de21135ee49"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the glide ratio from horizontal distance (h) and altitude lost (a).  <br /></td></tr>
 <tr class="memitem:a7fb446ad9fece3f15986b53d37865be8" id="r_a7fb446ad9fece3f15986b53d37865be8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> <a class="el" href="#aba273f6c272de77e9478a9e4c3146285">dimensionless</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7fb446ad9fece3f15986b53d37865be8">glide_slope_formula</a> (velocity vertical_speed, velocity horizontal_speed)</td></tr>
-<tr class="memdesc:a7fb446ad9fece3f15986b53d37865be8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the glide slope from vertical speed and horizontal speed.  <br /></td></tr>
+<tr class="memdesc:a7fb446ad9fece3f15986b53d37865be8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the glide slope from vertical speed and horizontal speed.  <br /></td></tr>
 <tr class="memitem:a4529c3eeb18c02da07cef39525d3711a" id="r_a4529c3eeb18c02da07cef39525d3711a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> velocity&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4529c3eeb18c02da07cef39525d3711a">climb_rate_formula</a> (velocity GS, <a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a> a)</td></tr>
-<tr class="memdesc:a4529c3eeb18c02da07cef39525d3711a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the climb rate from ground speed (GS) and climb angle (a).  <br /></td></tr>
+<tr class="memdesc:a4529c3eeb18c02da07cef39525d3711a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the climb rate from ground speed (GS) and climb angle (a).  <br /></td></tr>
 <tr class="memitem:a975e6585ec092a8bf164c53a25c306cd" id="r_a975e6585ec092a8bf164c53a25c306cd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a975e6585ec092a8bf164c53a25c306cd">aircraft_turn_radius_formula</a> (velocity GS, <a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a> a)</td></tr>
-<tr class="memdesc:a975e6585ec092a8bf164c53a25c306cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the turn radius from ground speed (GS) and bank angle (a).  <br /></td></tr>
+<tr class="memdesc:a975e6585ec092a8bf164c53a25c306cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the turn radius from ground speed (GS) and bank angle (a).  <br /></td></tr>
 <tr class="memitem:a22e7dfdd2372b90450f79fd70b90ee8e" id="r_a22e7dfdd2372b90450f79fd70b90ee8e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> energy&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a22e7dfdd2372b90450f79fd70b90ee8e">gravitational_potential_energy_formula</a> (mass m, length h, acceleration gravity)</td></tr>
-<tr class="memdesc:a22e7dfdd2372b90450f79fd70b90ee8e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the gravitational potential energy of a mass (m) at height (h) based on gravity (e.g. on Earth).  <br /></td></tr>
+<tr class="memdesc:a22e7dfdd2372b90450f79fd70b90ee8e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the gravitational potential energy of a mass (m) at height (h) based on gravity (e.g. on Earth).  <br /></td></tr>
 <tr class="memitem:a384131362a2fe92efea56897ef3b1013" id="r_a384131362a2fe92efea56897ef3b1013"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> force&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a384131362a2fe92efea56897ef3b1013">gravitational_attractive_force_formula</a> (mass m1, mass m2, length d)</td></tr>
-<tr class="memdesc:a384131362a2fe92efea56897ef3b1013"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the attractive force between two bodies of masses (m1) and (m2) with distance (d) between their centres of mass.  <br /></td></tr>
+<tr class="memdesc:a384131362a2fe92efea56897ef3b1013"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the attractive force between two bodies of masses (m1) and (m2) with distance (d) between their centres of mass.  <br /></td></tr>
 <tr class="memitem:a2267e5d124987828221fc6979ff29f58" id="r_a2267e5d124987828221fc6979ff29f58"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> velocity&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2267e5d124987828221fc6979ff29f58">gravitational_escape_velocity_formula</a> (mass M, length r)</td></tr>
-<tr class="memdesc:a2267e5d124987828221fc6979ff29f58"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the escape velocity from a Mass (M) of body (e.g. a planet) with radius of body (r).  <br /></td></tr>
+<tr class="memdesc:a2267e5d124987828221fc6979ff29f58"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the escape velocity from a Mass (M) of body (e.g. a planet) with radius of body (r).  <br /></td></tr>
 <tr class="memitem:aebdb282110f8ffcc73a572dee9531bc3" id="r_aebdb282110f8ffcc73a572dee9531bc3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> <a class="el" href="#aba273f6c272de77e9478a9e4c3146285">dimensionless</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aebdb282110f8ffcc73a572dee9531bc3">flattening_factor_formula</a> (length Re, length Rp)</td></tr>
-<tr class="memdesc:aebdb282110f8ffcc73a572dee9531bc3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the flattening factor (f) of an astronomical object from radius to equator (Re) and radius to pole (Rp).  <br /></td></tr>
+<tr class="memdesc:aebdb282110f8ffcc73a572dee9531bc3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the flattening factor (f) of an astronomical object from radius to equator (Re) and radius to pole (Rp).  <br /></td></tr>
 <tr class="memitem:a490bd48e011d0bd6b6f6b1d68b35ad10" id="r_a490bd48e011d0bd6b6f6b1d68b35ad10"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> acceleration&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a490bd48e011d0bd6b6f6b1d68b35ad10">local_gravity_formula</a> (<a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a> lat, length h)</td></tr>
-<tr class="memdesc:a490bd48e011d0bd6b6f6b1d68b35ad10"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the theoretical local gravity at latitude (lat) and height above MSL (h).  <br /></td></tr>
-<tr class="memitem:a55a81418efb97c6f71d56b1b55656295" id="r_a55a81418efb97c6f71d56b1b55656295"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a55a81418efb97c6f71d56b1b55656295">Schwarzschild_radius_formula</a> (mass M)</td></tr>
-<tr class="memdesc:a55a81418efb97c6f71d56b1b55656295"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the Schwarzschild radius of a black hole from it's mass (M).  <br /></td></tr>
+<tr class="memdesc:a490bd48e011d0bd6b6f6b1d68b35ad10"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the theoretical local gravity at latitude (lat) and height above MSL (h).  <br /></td></tr>
 <tr class="memitem:a84316078a1c312294ada987681e95989" id="r_a84316078a1c312294ada987681e95989"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> si::time&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a84316078a1c312294ada987681e95989">orbital_period_formula</a> (mass M, length a)</td></tr>
-<tr class="memdesc:a84316078a1c312294ada987681e95989"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the orbital period from the sum of the masses of the two bodies (M) and the orbit's semi-major axis (a).  <br /></td></tr>
+<tr class="memdesc:a84316078a1c312294ada987681e95989"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the orbital period from the sum of the masses of the two bodies (M) and the orbit's semi-major axis (a).  <br /></td></tr>
 <tr class="memitem:aac66b70e9e656f2903195307c657e4a6" id="r_aac66b70e9e656f2903195307c657e4a6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aac66b70e9e656f2903195307c657e4a6">Keplers_third_law_formula</a> (mass M, time T)</td></tr>
-<tr class="memdesc:aac66b70e9e656f2903195307c657e4a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the orbital distance from the sum of the masses of the two bodies (M) and the orbital period (T).  <br /></td></tr>
-<tr class="memitem:a07167f64b8c74faedf3e4f359afc9826" id="r_a07167f64b8c74faedf3e4f359afc9826"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a07167f64b8c74faedf3e4f359afc9826">wavelength_formula</a> (velocity v, frequency f)</td></tr>
-<tr class="memdesc:a07167f64b8c74faedf3e4f359afc9826"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the wavelength from velocity (v) and frequency (f).  <br /></td></tr>
-<tr class="memitem:a158ad7b9735cc2ace752c7d4a1c9d6ee" id="r_a158ad7b9735cc2ace752c7d4a1c9d6ee"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> potential&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a158ad7b9735cc2ace752c7d4a1c9d6ee">sine_wave_formula</a> (potential V0, frequency f, si::time t)</td></tr>
-<tr class="memdesc:a158ad7b9735cc2ace752c7d4a1c9d6ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates V(t) from peak voltage (V0), frequency (f), and time (t).  <br /></td></tr>
-<tr class="memitem:a8ba72c85b5c861cf2c3e275fb24cfad2" id="r_a8ba72c85b5c861cf2c3e275fb24cfad2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> velocity&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8ba72c85b5c861cf2c3e275fb24cfad2">speed_of_sound_in_air_formula</a> (temperature T)</td></tr>
-<tr class="memdesc:a8ba72c85b5c861cf2c3e275fb24cfad2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the speed of sound in air based on temperature (T).  <br /></td></tr>
-<tr class="memitem:a05bb8e58c147ceb8efd5663d41d4dc21" id="r_a05bb8e58c147ceb8efd5663d41d4dc21"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> pressure&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a05bb8e58c147ceb8efd5663d41d4dc21">fluid_pressure_formula</a> (density p, length h, acceleration g)</td></tr>
-<tr class="memdesc:a05bb8e58c147ceb8efd5663d41d4dc21"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the fluid pressure from density (p) in depth (h) and gravity (g).  <br /></td></tr>
+<tr class="memdesc:aac66b70e9e656f2903195307c657e4a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the orbital distance from the sum of the masses of the two bodies (M) and the orbital period (T).  <br /></td></tr>
+<tr class="memitem:a290d923c8f9daf893f5520574a51d1e8" id="r_a290d923c8f9daf893f5520574a51d1e8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> power&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a290d923c8f9daf893f5520574a51d1e8">electrical_power_formula</a> (potential V, current I)</td></tr>
+<tr class="memdesc:a290d923c8f9daf893f5520574a51d1e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the electrical power from potential (V) and current (I).  <br /></td></tr>
+<tr class="memitem:a0754b32c089c2769ea9416abe12dfd97" id="r_a0754b32c089c2769ea9416abe12dfd97"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> energy&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0754b32c089c2769ea9416abe12dfd97">electrical_energy_formula</a> (potential V, current I, time t)</td></tr>
+<tr class="memdesc:a0754b32c089c2769ea9416abe12dfd97"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the electrical energy from potential (V), current (I), and time (t).  <br /></td></tr>
+<tr class="memitem:a5686dce95b9c1f3361d6b42f42d7af1b" id="r_a5686dce95b9c1f3361d6b42f42d7af1b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> energy&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5686dce95b9c1f3361d6b42f42d7af1b">mass_energy_formula</a> (mass m)</td></tr>
+<tr class="memitem:a2c46f342bc1fc3ece1735079cfddfa09" id="r_a2c46f342bc1fc3ece1735079cfddfa09"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> pressure&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2c46f342bc1fc3ece1735079cfddfa09">pressure_in_fluid_formula</a> (density p, length h, acceleration g)</td></tr>
+<tr class="memdesc:a2c46f342bc1fc3ece1735079cfddfa09"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the fluid pressure from density (p) in depth (h) and gravity (g).  <br /></td></tr>
 <tr class="memitem:a8a20da05c590471411227a83ef121781" id="r_a8a20da05c590471411227a83ef121781"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> force&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8a20da05c590471411227a83ef121781">drag_in_fluid_formula</a> (density p, velocity u, <a class="el" href="#aba273f6c272de77e9478a9e4c3146285">dimensionless</a> cd, area A)</td></tr>
-<tr class="memdesc:a8a20da05c590471411227a83ef121781"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the drag force based on mass density of the fluid (p), flow velocity (u), drag coefficient (cd) and reference area (A).  <br /></td></tr>
+<tr class="memdesc:a8a20da05c590471411227a83ef121781"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the drag force based on mass density of the fluid (p), flow velocity (u), drag coefficient (cd) and reference area (A).  <br /></td></tr>
+<tr class="memitem:a1373dc79b9e5e9dc982936662e70c632" id="r_a1373dc79b9e5e9dc982936662e70c632"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> specific_energy&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1373dc79b9e5e9dc982936662e70c632">absorbed_dose_formula</a> (energy E, mass m)</td></tr>
+<tr class="memdesc:a1373dc79b9e5e9dc982936662e70c632"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the amount of energy absorbed (E) from a source of radiation by some material per mass (m).  <br /></td></tr>
+<tr class="memitem:a55a81418efb97c6f71d56b1b55656295" id="r_a55a81418efb97c6f71d56b1b55656295"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a55a81418efb97c6f71d56b1b55656295">Schwarzschild_radius_formula</a> (mass M)</td></tr>
+<tr class="memdesc:a55a81418efb97c6f71d56b1b55656295"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the Schwarzschild radius of a black hole from it's mass (M).  <br /></td></tr>
+<tr class="memitem:a07167f64b8c74faedf3e4f359afc9826" id="r_a07167f64b8c74faedf3e4f359afc9826"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a07167f64b8c74faedf3e4f359afc9826">wavelength_formula</a> (velocity v, frequency f)</td></tr>
+<tr class="memdesc:a07167f64b8c74faedf3e4f359afc9826"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the wavelength from velocity (v) and frequency (f).  <br /></td></tr>
+<tr class="memitem:a158ad7b9735cc2ace752c7d4a1c9d6ee" id="r_a158ad7b9735cc2ace752c7d4a1c9d6ee"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> potential&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a158ad7b9735cc2ace752c7d4a1c9d6ee">sine_wave_formula</a> (potential V0, frequency f, si::time t)</td></tr>
+<tr class="memdesc:a158ad7b9735cc2ace752c7d4a1c9d6ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes V(t) from peak voltage (V0), frequency (f), and time (t).  <br /></td></tr>
+<tr class="memitem:a8ba72c85b5c861cf2c3e275fb24cfad2" id="r_a8ba72c85b5c861cf2c3e275fb24cfad2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> velocity&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8ba72c85b5c861cf2c3e275fb24cfad2">speed_of_sound_in_air_formula</a> (temperature T)</td></tr>
+<tr class="memdesc:a8ba72c85b5c861cf2c3e275fb24cfad2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the speed of sound in air based on temperature (T).  <br /></td></tr>
 <tr class="memitem:a76b0280fcf08a5ebd6723ce1b3149cbb" id="r_a76b0280fcf08a5ebd6723ce1b3149cbb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> frequency&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a76b0280fcf08a5ebd6723ce1b3149cbb">frequency_of_chromatic_note_formula</a> (int note, int reference_note, frequency reference_frequency)</td></tr>
-<tr class="memdesc:a76b0280fcf08a5ebd6723ce1b3149cbb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the frequency of a chromatic music note.  <br /></td></tr>
-<tr class="memitem:a8774e5c560af92b2bf1116f52ef33a69" id="r_a8774e5c560af92b2bf1116f52ef33a69"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8774e5c560af92b2bf1116f52ef33a69">Newtons_motion_formula</a> (length s0, velocity v0, acceleration a, time t)</td></tr>
+<tr class="memdesc:a76b0280fcf08a5ebd6723ce1b3149cbb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the frequency of a chromatic music note.  <br /></td></tr>
 <tr class="memitem:a9e802a9faa437daf2c1e89043be5fda1" id="r_a9e802a9faa437daf2c1e89043be5fda1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> temperature&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9e802a9faa437daf2c1e89043be5fda1">windchill_temperature_formula</a> (temperature air_temperature, velocity wind_speed)</td></tr>
-<tr class="memdesc:a9e802a9faa437daf2c1e89043be5fda1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the wind chill (feels like temperature, 2001 North American formula).  <br /></td></tr>
+<tr class="memdesc:a9e802a9faa437daf2c1e89043be5fda1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the wind chill (feels like temperature, 2001 North American formula).  <br /></td></tr>
 <tr class="memitem:ad9884cc54873025b4814aa237a9c69cc" id="r_ad9884cc54873025b4814aa237a9c69cc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> velocity&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad9884cc54873025b4814aa237a9c69cc">Beaufort_wind_speed_formula</a> (<a class="el" href="#aba273f6c272de77e9478a9e4c3146285">dimensionless</a> B)</td></tr>
-<tr class="memdesc:ad9884cc54873025b4814aa237a9c69cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">@ brief Calculates the wind speed 10m above the surface from Beaufort scale (0=calm to 12=hurricane)  <br /></td></tr>
+<tr class="memdesc:ad9884cc54873025b4814aa237a9c69cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">@ brief Computes the wind speed 10m above the surface from Beaufort scale (0=calm to 12=hurricane)  <br /></td></tr>
 <tr class="memitem:a9d2b47fa929ccc5835382415f5bf4981" id="r_a9d2b47fa929ccc5835382415f5bf4981"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> temperature&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9d2b47fa929ccc5835382415f5bf4981">temperature_gradient_formula</a> (length altitude)</td></tr>
 <tr class="memdesc:a9d2b47fa929ccc5835382415f5bf4981"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the temperature gradient per kilometer for the given geopotential altitude.  <br /></td></tr>
 <tr class="memitem:a1e28e7e901d1b72fda0f6a606eceade6" id="r_a1e28e7e901d1b72fda0f6a606eceade6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> density&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1e28e7e901d1b72fda0f6a606eceade6">density_of_dry_air_formula</a> (pressure air_pressure, temperature air_temperature)</td></tr>
-<tr class="memdesc:a1e28e7e901d1b72fda0f6a606eceade6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the density of dry air.  <br /></td></tr>
+<tr class="memdesc:a1e28e7e901d1b72fda0f6a606eceade6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the density of dry air.  <br /></td></tr>
 <tr class="memitem:ac3b0bd2dcef5a54bfea7dc83367de8cc" id="r_ac3b0bd2dcef5a54bfea7dc83367de8cc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> density&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac3b0bd2dcef5a54bfea7dc83367de8cc">density_formula</a> (mass m, volume V)</td></tr>
-<tr class="memdesc:ac3b0bd2dcef5a54bfea7dc83367de8cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the density from mass (m) and volume (V).  <br /></td></tr>
+<tr class="memdesc:ac3b0bd2dcef5a54bfea7dc83367de8cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the density from mass (m) and volume (V).  <br /></td></tr>
 <tr class="memitem:a638a8f773369b0bd6b5ffbb2bfae390b" id="r_a638a8f773369b0bd6b5ffbb2bfae390b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> mass&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a638a8f773369b0bd6b5ffbb2bfae390b">mass_formula</a> (density p, volume V)</td></tr>
-<tr class="memdesc:a638a8f773369b0bd6b5ffbb2bfae390b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the mass from density (p) and volume (V).  <br /></td></tr>
+<tr class="memdesc:a638a8f773369b0bd6b5ffbb2bfae390b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the mass from density (p) and volume (V).  <br /></td></tr>
 <tr class="memitem:aacac792db9716375b502cca1ad1f57bb" id="r_aacac792db9716375b502cca1ad1f57bb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> volume&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aacac792db9716375b502cca1ad1f57bb">volume_formula</a> (mass m, density p)</td></tr>
-<tr class="memdesc:aacac792db9716375b502cca1ad1f57bb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the volume from mass (m) and density (p).  <br /></td></tr>
+<tr class="memdesc:aacac792db9716375b502cca1ad1f57bb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the volume from mass (m) and density (p).  <br /></td></tr>
 <tr class="memitem:a3f45501df01d58d10701af9ff317c32e" id="r_a3f45501df01d58d10701af9ff317c32e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> <a class="el" href="#aba273f6c272de77e9478a9e4c3146285">dimensionless</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3f45501df01d58d10701af9ff317c32e">BMI_formula</a> (mass m, length h)</td></tr>
-<tr class="memdesc:a3f45501df01d58d10701af9ff317c32e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the human body-mass index (BMI) from body mass (m) and standing height (h).  <br /></td></tr>
-<tr class="memitem:a0c5f1a407b2cf2984ea03232880ffda9" id="r_a0c5f1a407b2cf2984ea03232880ffda9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0c5f1a407b2cf2984ea03232880ffda9">consumed_electrical_power_formula</a> (current I, potential U)</td></tr>
-<tr class="memdesc:a0c5f1a407b2cf2984ea03232880ffda9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the consumed electrical power of a current (I) and potential (U).  <br /></td></tr>
+<tr class="memdesc:a3f45501df01d58d10701af9ff317c32e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the human body-mass index (BMI) from body mass (m) and standing height (h).  <br /></td></tr>
 <tr class="memitem:a4542de7c4008552e60210045f3242b50" id="r_a4542de7c4008552e60210045f3242b50"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4542de7c4008552e60210045f3242b50">sound_intensity_formula</a> (power power_of_sound_source, length distance_from_sound_source)</td></tr>
-<tr class="memdesc:a4542de7c4008552e60210045f3242b50"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the sound intensity of a sound source from a distance.  <br /></td></tr>
-<tr class="memitem:a100903cb03bb424561a7f780de2317a4" id="r_a100903cb03bb424561a7f780de2317a4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a100903cb03bb424561a7f780de2317a4">ballistic_max_height_formula</a> (velocity v0, length h, <a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a> a, acceleration g)</td></tr>
-<tr class="memdesc:a100903cb03bb424561a7f780de2317a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the max height of a bullet (without force of drag, wind, etc.), based on: initial launch velocity (v0), initial height (h), launch angle (a), and gravitation (g).  <br /></td></tr>
-<tr class="memitem:a815015a279072075d126ff83640d5b1f" id="r_a815015a279072075d126ff83640d5b1f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a815015a279072075d126ff83640d5b1f">ballistic_max_range_formula</a> (velocity v0, length h, <a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a> a, acceleration g)</td></tr>
-<tr class="memdesc:a815015a279072075d126ff83640d5b1f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the max range of a bullet (without force of drag, wind, etc.), based on: initial launch velocity (v0), initial height (h), launch angle (a), and gravitation (g).  <br /></td></tr>
-<tr class="memitem:a5c06f9edebecf0135ede17ddc0df7710" id="r_a5c06f9edebecf0135ede17ddc0df7710"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> time&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5c06f9edebecf0135ede17ddc0df7710">ballistic_travel_time_formula</a> (velocity v0, length h, <a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a> a, acceleration g)</td></tr>
-<tr class="memdesc:a5c06f9edebecf0135ede17ddc0df7710"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the flight time of a bullet (without force of drag, wind, etc.), based on: initial launch velocity (v0), initial height (h), launch angle (a), and gravitation (g).  <br /></td></tr>
-<tr class="memitem:a1373dc79b9e5e9dc982936662e70c632" id="r_a1373dc79b9e5e9dc982936662e70c632"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> specific_energy&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1373dc79b9e5e9dc982936662e70c632">absorbed_dose_formula</a> (energy E, mass m)</td></tr>
-<tr class="memdesc:a1373dc79b9e5e9dc982936662e70c632"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the amount of energy absorbed (E) from a source of radiation by some material per mass (m).  <br /></td></tr>
+<tr class="memdesc:a4542de7c4008552e60210045f3242b50"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the sound intensity of a sound source from a distance.  <br /></td></tr>
 <tr class="memitem:a1c5d611419f537e4750611d0089ff997" id="r_a1c5d611419f537e4750611d0089ff997"><td class="memItemLeft" align="right" valign="top"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> power&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1c5d611419f537e4750611d0089ff997">wind_turbine_power_formula</a> (density p, area A, velocity v, <a class="el" href="#aba273f6c272de77e9478a9e4c3146285">dimensionless</a> Cp)</td></tr>
-<tr class="memdesc:a1c5d611419f537e4750611d0089ff997"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the wind turbine power output from air density (p), area of the disc (A), wind speed at hub height (v), and a ratio (0.35-0.45 for a good modern rot).  <br /></td></tr>
+<tr class="memdesc:a1c5d611419f537e4750611d0089ff997"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the wind turbine power output from air density (p), area of the disc (A), wind speed at hub height (v), and a ratio (0.35-0.45 for a good modern rot).  <br /></td></tr>
 <tr class="memitem:a738417d0c22b54790b1b500682a34504" id="r_a738417d0c22b54790b1b500682a34504"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a738417d0c22b54790b1b500682a34504">UDL</a> (_Em, 1e18, <a class="el" href="#a784e53905360b54e3255ca04b8f7de7a">meters</a>)</td></tr>
 <tr class="memitem:a11eb0921baf8587213ab617ff85f3930" id="r_a11eb0921baf8587213ab617ff85f3930"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a11eb0921baf8587213ab617ff85f3930">UDL</a> (_Pm, 1e15, <a class="el" href="#a784e53905360b54e3255ca04b8f7de7a">meters</a>)</td></tr>
 <tr class="memitem:a34e16f6eca67ded9fee9b9f24b2eb8ed" id="r_a34e16f6eca67ded9fee9b9f24b2eb8ed"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a34e16f6eca67ded9fee9b9f24b2eb8ed">UDL</a> (_Tm, 1e12, <a class="el" href="#a784e53905360b54e3255ca04b8f7de7a">meters</a>)</td></tr>
@@ -886,12 +894,18 @@ Functions</h2></td></tr>
 <tr class="memitem:a20d806b5af0b34c23612bbed7a46842b" id="r_a20d806b5af0b34c23612bbed7a46842b"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
 <tr class="memitem:a20d806b5af0b34c23612bbed7a46842b template"><td class="memItemLeft" align="right" valign="top">constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a20d806b5af0b34c23612bbed7a46842b">max</a> (std::vector&lt; T &gt; const &amp;vec)</td></tr>
 <tr class="memdesc:a20d806b5af0b34c23612bbed7a46842b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the maximum of values in a vector.  <br /></td></tr>
-<tr class="memitem:a57bab565fa2127806dbdfd271c9d6247" id="r_a57bab565fa2127806dbdfd271c9d6247"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
-<tr class="memitem:a57bab565fa2127806dbdfd271c9d6247 template"><td class="memItemLeft" align="right" valign="top">constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a57bab565fa2127806dbdfd271c9d6247">sum</a> (std::vector&lt; T &gt; const &amp;vec)</td></tr>
-<tr class="memdesc:a57bab565fa2127806dbdfd271c9d6247"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the sum of values in a vector.  <br /></td></tr>
-<tr class="memitem:ac98a7f8524e12a1f10bdd099c417de9f" id="r_ac98a7f8524e12a1f10bdd099c417de9f"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
-<tr class="memitem:ac98a7f8524e12a1f10bdd099c417de9f template"><td class="memItemLeft" align="right" valign="top">constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac98a7f8524e12a1f10bdd099c417de9f">mean</a> (std::vector&lt; T &gt; const &amp;vec)</td></tr>
-<tr class="memdesc:ac98a7f8524e12a1f10bdd099c417de9f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the arithmetic mean of values in a vector.  <br /></td></tr>
+<tr class="memitem:a9e180a177b5b0159ceac650199902ff0" id="r_a9e180a177b5b0159ceac650199902ff0"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:a9e180a177b5b0159ceac650199902ff0 template"><td class="memItemLeft" align="right" valign="top">constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9e180a177b5b0159ceac650199902ff0">abs</a> (const T x)</td></tr>
+<tr class="memdesc:a9e180a177b5b0159ceac650199902ff0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the absolute value of x.  <br /></td></tr>
+<tr class="memitem:a5b06ccc86db1e52b7ba467eff4dab86d" id="r_a5b06ccc86db1e52b7ba467eff4dab86d"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:a5b06ccc86db1e52b7ba467eff4dab86d template"><td class="memItemLeft" align="right" valign="top">constexpr int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5b06ccc86db1e52b7ba467eff4dab86d">sign</a> (const T x)</td></tr>
+<tr class="memdesc:a5b06ccc86db1e52b7ba467eff4dab86d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the sign of x (-1, 0, 1).  <br /></td></tr>
+<tr class="memitem:a42059bd668c785b0d437b4b1ad7cf6ad" id="r_a42059bd668c785b0d437b4b1ad7cf6ad"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:a42059bd668c785b0d437b4b1ad7cf6ad template"><td class="memItemLeft" align="right" valign="top">constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a42059bd668c785b0d437b4b1ad7cf6ad">inverse</a> (const T x)</td></tr>
+<tr class="memdesc:a42059bd668c785b0d437b4b1ad7cf6ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes 1/x - the inverse value of x.  <br /></td></tr>
+<tr class="memitem:a71c460727c49eb2f9d35cdae53c6effd" id="r_a71c460727c49eb2f9d35cdae53c6effd"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:a71c460727c49eb2f9d35cdae53c6effd template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a71c460727c49eb2f9d35cdae53c6effd">swap</a> (T &amp;a, T &amp;b)</td></tr>
+<tr class="memdesc:a71c460727c49eb2f9d35cdae53c6effd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Swap the content of two quantities.  <br /></td></tr>
 <tr class="memitem:a2e6e36e0042def7dc4611c246dfd34a5" id="r_a2e6e36e0042def7dc4611c246dfd34a5"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
 <tr class="memitem:a2e6e36e0042def7dc4611c246dfd34a5 template"><td class="memItemLeft" align="right" valign="top">constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2e6e36e0042def7dc4611c246dfd34a5">square</a> (T x)</td></tr>
 <tr class="memdesc:a2e6e36e0042def7dc4611c246dfd34a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Raise any number &lt;x&gt; to power of 2 (x² or x*x).  <br /></td></tr>
@@ -916,24 +930,21 @@ Functions</h2></td></tr>
 <tr class="memdesc:ab9c4422f6fd120b3a46aa46e42590edd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the atangens of two angles/length/speed.  <br /></td></tr>
 <tr class="memitem:aecf5e1baffd2376c617dd0dce1c39b53" id="r_aecf5e1baffd2376c617dd0dce1c39b53"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aecf5e1baffd2376c617dd0dce1c39b53">arctan2</a> (length y, length x)</td></tr>
 <tr class="memitem:a655f3f5d7b5cf870806c135b71b0c36d" id="r_a655f3f5d7b5cf870806c135b71b0c36d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a655f3f5d7b5cf870806c135b71b0c36d">arctan2</a> (velocity y, velocity x)</td></tr>
-<tr class="memitem:a20b5347ea40dd59a2a1de295b5abed03" id="r_a20b5347ea40dd59a2a1de295b5abed03"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
-<tr class="memitem:a20b5347ea40dd59a2a1de295b5abed03 template"><td class="memItemLeft" align="right" valign="top">constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a20b5347ea40dd59a2a1de295b5abed03">lerp</a> (T a, T b, double t)</td></tr>
-<tr class="memdesc:a20b5347ea40dd59a2a1de295b5abed03"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the linear interpolation between a and b, if the parameter t is inside [0, 1].  <br /></td></tr>
-<tr class="memitem:a9e180a177b5b0159ceac650199902ff0" id="r_a9e180a177b5b0159ceac650199902ff0"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
-<tr class="memitem:a9e180a177b5b0159ceac650199902ff0 template"><td class="memItemLeft" align="right" valign="top">constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9e180a177b5b0159ceac650199902ff0">abs</a> (const T x)</td></tr>
-<tr class="memdesc:a9e180a177b5b0159ceac650199902ff0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the absolute value of x.  <br /></td></tr>
-<tr class="memitem:a5b06ccc86db1e52b7ba467eff4dab86d" id="r_a5b06ccc86db1e52b7ba467eff4dab86d"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
-<tr class="memitem:a5b06ccc86db1e52b7ba467eff4dab86d template"><td class="memItemLeft" align="right" valign="top">constexpr int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5b06ccc86db1e52b7ba467eff4dab86d">sign</a> (const T x)</td></tr>
-<tr class="memdesc:a5b06ccc86db1e52b7ba467eff4dab86d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the sign of x (-1, 0, 1).  <br /></td></tr>
-<tr class="memitem:a42059bd668c785b0d437b4b1ad7cf6ad" id="r_a42059bd668c785b0d437b4b1ad7cf6ad"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
-<tr class="memitem:a42059bd668c785b0d437b4b1ad7cf6ad template"><td class="memItemLeft" align="right" valign="top">constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a42059bd668c785b0d437b4b1ad7cf6ad">inverse</a> (const T x)</td></tr>
-<tr class="memdesc:a42059bd668c785b0d437b4b1ad7cf6ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes 1/x - the inverse value of x.  <br /></td></tr>
+<tr class="memitem:ae80d2ad8fff45978aadcff49546d3713" id="r_ae80d2ad8fff45978aadcff49546d3713"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:ae80d2ad8fff45978aadcff49546d3713 template"><td class="memItemLeft" align="right" valign="top">constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae80d2ad8fff45978aadcff49546d3713">mean</a> (T a, T b)</td></tr>
+<tr class="memdesc:ae80d2ad8fff45978aadcff49546d3713"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the arithmetic mean of a and b (or half the sum of a and b).  <br /></td></tr>
+<tr class="memitem:ac98a7f8524e12a1f10bdd099c417de9f" id="r_ac98a7f8524e12a1f10bdd099c417de9f"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:ac98a7f8524e12a1f10bdd099c417de9f template"><td class="memItemLeft" align="right" valign="top">constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac98a7f8524e12a1f10bdd099c417de9f">mean</a> (std::vector&lt; T &gt; const &amp;vec)</td></tr>
+<tr class="memdesc:ac98a7f8524e12a1f10bdd099c417de9f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the arithmetic mean of the values in a vector.  <br /></td></tr>
+<tr class="memitem:a57bab565fa2127806dbdfd271c9d6247" id="r_a57bab565fa2127806dbdfd271c9d6247"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:a57bab565fa2127806dbdfd271c9d6247 template"><td class="memItemLeft" align="right" valign="top">constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a57bab565fa2127806dbdfd271c9d6247">sum</a> (std::vector&lt; T &gt; const &amp;vec)</td></tr>
+<tr class="memdesc:a57bab565fa2127806dbdfd271c9d6247"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the sum of values in a vector.  <br /></td></tr>
+<tr class="memitem:a6662f76aeb25377e127e666562457315" id="r_a6662f76aeb25377e127e666562457315"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:a6662f76aeb25377e127e666562457315 template"><td class="memItemLeft" align="right" valign="top">constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6662f76aeb25377e127e666562457315">mix</a> (T a, T b, double t)</td></tr>
+<tr class="memdesc:a6662f76aeb25377e127e666562457315"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the linear interpolation between a and b, if the parameter t is inside [0, 1].  <br /></td></tr>
 <tr class="memitem:a374241bc17833453970adafef2d5f22c" id="r_a374241bc17833453970adafef2d5f22c"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
 <tr class="memitem:a374241bc17833453970adafef2d5f22c template"><td class="memItemLeft" align="right" valign="top">constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a374241bc17833453970adafef2d5f22c">round</a> (const T x, const T step_width)</td></tr>
 <tr class="memdesc:a374241bc17833453970adafef2d5f22c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Rounds x to nearest step.  <br /></td></tr>
-<tr class="memitem:a71c460727c49eb2f9d35cdae53c6effd" id="r_a71c460727c49eb2f9d35cdae53c6effd"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
-<tr class="memitem:a71c460727c49eb2f9d35cdae53c6effd template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a71c460727c49eb2f9d35cdae53c6effd">swap</a> (T &amp;a, T &amp;b)</td></tr>
-<tr class="memdesc:a71c460727c49eb2f9d35cdae53c6effd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Swap the content of two quantities.  <br /></td></tr>
 <tr class="memitem:a751440da73a15d519ad2554d901f289b" id="r_a751440da73a15d519ad2554d901f289b"><td class="memTemplParams" colspan="2">template&lt;long Exponent, class Dimension, class T&gt; </td></tr>
 <tr class="memitem:a751440da73a15d519ad2554d901f289b template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a751440da73a15d519ad2554d901f289b">pow</a> (const quantity&lt; Dimension, T &gt; &amp;x)</td></tr>
 <tr class="memitem:a960e3076ed61a95bb95f4f20e5daa9e0" id="r_a960e3076ed61a95bb95f4f20e5daa9e0"><td class="memTemplParams" colspan="2">template&lt;long Degree, class Dimension, class T&gt; </td></tr>
@@ -1125,7 +1136,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>internal datatype to hold the quantity's numerical value </p>
+<p>internal datatype to hold the qty's numerical value </p>
 
 </div>
 </div>
@@ -1248,7 +1259,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the amount of energy absorbed (E) from a source of radiation by some material per mass (m). </p>
+<p>Computes the amount of energy absorbed (E) from a source of radiation by some material per mass (m). </p>
 
 </div>
 </div>
@@ -1276,30 +1287,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the acceleration needed from initial speed (v0) to target speed (v1) within distance (d). </p>
-
-</div>
-</div>
-<a id="a049dda28603643f3fa4c8d962498eab0" name="a049dda28603643f3fa4c8d962498eab0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a049dda28603643f3fa4c8d962498eab0">&#9670;&#160;</a></span>acceleration_for_speed_formula()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> acceleration si::acceleration_for_speed_formula </td>
-          <td>(</td>
-          <td class="paramtype">velocity</td>          <td class="paramname"><span class="paramname"><em>delta_v</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">si::time</td>          <td class="paramname"><span class="paramname"><em>delta_t</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Calculates the acceleration from change in velocity (delta_v) and time interval (delta_t). </p>
+<p>Computes the acceleration needed from initial speed (v0) to target speed (v1) within distance (d). </p>
 
 </div>
 </div>
@@ -1327,7 +1315,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the G-force when accelerating from v0 to v1 within the given time. </p>
+<p>Computes the G-force when accelerating from v0 to v1 within the given time. </p>
 
 </div>
 </div>
@@ -1350,7 +1338,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the turn radius from ground speed (GS) and bank angle (a). </p>
+<p>Computes the turn radius from ground speed (GS) and bank angle (a). </p>
 
 </div>
 </div>
@@ -1373,7 +1361,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the angle in a right triangle from opposite (o) and hypotenuse (h). </p>
+<p>Computes the angle in a right triangle from opposite (o) and hypotenuse (h). </p>
 
 </div>
 </div>
@@ -1396,7 +1384,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the angle in a right triangle from adjacent (a) and hypotenuse (h). </p>
+<p>Computes the angle in a right triangle from adjacent (a) and hypotenuse (h). </p>
 
 </div>
 </div>
@@ -1419,7 +1407,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the angle in a right triangle from adjacent (a) and opposite (o). </p>
+<p>Computes the angle in a right triangle from adjacent (a) and opposite (o). </p>
 
 </div>
 </div>
@@ -1442,7 +1430,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the arc length of a circle from radius (r) and central angle (a). </p>
+<p>Computes the arc length of a circle from radius (r) and central angle (a). </p>
 
 </div>
 </div>
@@ -1627,7 +1615,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the area of a circle from radius (r). </p>
+<p>Computes the area of a circle from radius (r). </p>
 
 </div>
 </div>
@@ -1650,7 +1638,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the surface area of a cone from radius (r) and slant height (s). </p>
+<p>Computes the surface area of a cone from radius (r) and slant height (s). </p>
 
 </div>
 </div>
@@ -1669,7 +1657,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the area of a cube from length (a). </p>
+<p>Computes the area of a cube from length (a). </p>
 
 </div>
 </div>
@@ -1692,7 +1680,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the area of a cylinder from radius (r) and height (h). </p>
+<p>Computes the area of a cylinder from radius (r) and height (h). </p>
 
 </div>
 </div>
@@ -1715,7 +1703,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the area of an ellipse from radius (a) and (b). </p>
+<p>Computes the area of an ellipse from radius (a) and (b). </p>
 
 </div>
 </div>
@@ -1738,7 +1726,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the area of a rectangle from length (l) and base (b). </p>
+<p>Computes the area of a rectangle from length (l) and base (b). </p>
 
 </div>
 </div>
@@ -1757,7 +1745,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the area of a sphere from radius (r). </p>
+<p>Computes the area of a sphere from radius (r). </p>
 
 </div>
 </div>
@@ -1776,7 +1764,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the area of a square from length (a). </p>
+<p>Computes the area of a square from length (a). </p>
 
 </div>
 </div>
@@ -1804,7 +1792,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the area of a trapezoid from base 1 (b1), base 2 (b2) and height (h). </p>
+<p>Computes the area of a trapezoid from base 1 (b1), base 2 (b2) and height (h). </p>
 
 </div>
 </div>
@@ -1827,12 +1815,35 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the area of a right triangle from base (b) and height (h). </p>
+<p>Computes the area of a right triangle from base (b) and height (h). </p>
 
 </div>
 </div>
-<a id="a2ebd9cc4faddb75a36ce1f2e3c50f92a" name="a2ebd9cc4faddb75a36ce1f2e3c50f92a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2ebd9cc4faddb75a36ce1f2e3c50f92a">&#9670;&#160;</a></span>average_speed_formula()</h2>
+<a id="a07ad3313c7ab0e15e4ad73df03731320" name="a07ad3313c7ab0e15e4ad73df03731320"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a07ad3313c7ab0e15e4ad73df03731320">&#9670;&#160;</a></span>average_acceleration_formula()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> acceleration si::average_acceleration_formula </td>
+          <td>(</td>
+          <td class="paramtype">velocity</td>          <td class="paramname"><span class="paramname"><em>delta_v</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">time</td>          <td class="paramname"><span class="paramname"><em>delta_t</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Computes the average acceleration from change in velocity (delta_v) and time interval (delta_t). </p>
+
+</div>
+</div>
+<a id="a1a9563106135aa85313e08909f7354d3" name="a1a9563106135aa85313e08909f7354d3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a9563106135aa85313e08909f7354d3">&#9670;&#160;</a></span>average_speed_formula()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1840,116 +1851,17 @@ template&lt;typename T&gt; </div>
         <tr>
           <td class="memname"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> velocity si::average_speed_formula </td>
           <td>(</td>
-          <td class="paramtype">length</td>          <td class="paramname"><span class="paramname"><em>distance</em></span>, </td>
+          <td class="paramtype">length</td>          <td class="paramname"><span class="paramname"><em>d</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">time</td>          <td class="paramname"><span class="paramname"><em>duration</em></span>&#160;)</td>
+          <td class="paramtype">time</td>          <td class="paramname"><span class="paramname"><em>t</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the average speed from distance and duration. </p>
-
-</div>
-</div>
-<a id="a100903cb03bb424561a7f780de2317a4" name="a100903cb03bb424561a7f780de2317a4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a100903cb03bb424561a7f780de2317a4">&#9670;&#160;</a></span>ballistic_max_height_formula()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length si::ballistic_max_height_formula </td>
-          <td>(</td>
-          <td class="paramtype">velocity</td>          <td class="paramname"><span class="paramname"><em>v0</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">length</td>          <td class="paramname"><span class="paramname"><em>h</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">acceleration</td>          <td class="paramname"><span class="paramname"><em>g</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Calculates the max height of a bullet (without force of drag, wind, etc.), based on: initial launch velocity (v0), initial height (h), launch angle (a), and gravitation (g). </p>
-
-</div>
-</div>
-<a id="a815015a279072075d126ff83640d5b1f" name="a815015a279072075d126ff83640d5b1f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a815015a279072075d126ff83640d5b1f">&#9670;&#160;</a></span>ballistic_max_range_formula()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length si::ballistic_max_range_formula </td>
-          <td>(</td>
-          <td class="paramtype">velocity</td>          <td class="paramname"><span class="paramname"><em>v0</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">length</td>          <td class="paramname"><span class="paramname"><em>h</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">acceleration</td>          <td class="paramname"><span class="paramname"><em>g</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Calculates the max range of a bullet (without force of drag, wind, etc.), based on: initial launch velocity (v0), initial height (h), launch angle (a), and gravitation (g). </p>
-
-</div>
-</div>
-<a id="a5c06f9edebecf0135ede17ddc0df7710" name="a5c06f9edebecf0135ede17ddc0df7710"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5c06f9edebecf0135ede17ddc0df7710">&#9670;&#160;</a></span>ballistic_travel_time_formula()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> time si::ballistic_travel_time_formula </td>
-          <td>(</td>
-          <td class="paramtype">velocity</td>          <td class="paramname"><span class="paramname"><em>v0</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">length</td>          <td class="paramname"><span class="paramname"><em>h</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">acceleration</td>          <td class="paramname"><span class="paramname"><em>g</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Calculates the flight time of a bullet (without force of drag, wind, etc.), based on: initial launch velocity (v0), initial height (h), launch angle (a), and gravitation (g). </p>
+<p>Computes the average speed from distance (d) and duration time (t). </p>
 
 </div>
 </div>
@@ -1968,7 +1880,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>@ brief Calculates the wind speed 10m above the surface from Beaufort scale (0=calm to 12=hurricane) </p>
+<p>@ brief Computes the wind speed 10m above the surface from Beaufort scale (0=calm to 12=hurricane) </p>
 
 </div>
 </div>
@@ -1991,7 +1903,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the human body-mass index (BMI) from body mass (m) and standing height (h). </p>
+<p>Computes the human body-mass index (BMI) from body mass (m) and standing height (h). </p>
 
 </div>
 </div>
@@ -2019,7 +1931,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the braking distance from initial speed (v0) to target speed (v1) with deceleration (d). </p>
+<p>Computes the braking distance from initial speed (v0) to target speed (v1) with deceleration (d). </p>
 
 </div>
 </div>
@@ -2363,7 +2275,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the circumference of a circle from radius (r). </p>
+<p>Computes the circumference of a circle from radius (r). </p>
 
 </div>
 </div>
@@ -2424,30 +2336,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the climb rate from ground speed (GS) and climb angle (a). </p>
-
-</div>
-</div>
-<a id="a0c5f1a407b2cf2984ea03232880ffda9" name="a0c5f1a407b2cf2984ea03232880ffda9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0c5f1a407b2cf2984ea03232880ffda9">&#9670;&#160;</a></span>consumed_electrical_power_formula()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> auto si::consumed_electrical_power_formula </td>
-          <td>(</td>
-          <td class="paramtype">current</td>          <td class="paramname"><span class="paramname"><em>I</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">potential</td>          <td class="paramname"><span class="paramname"><em>U</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Calculates the consumed electrical power of a current (I) and potential (U). </p>
+<p>Computes the climb rate from ground speed (GS) and climb angle (a). </p>
 
 </div>
 </div>
@@ -4745,7 +4634,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the density from mass (m) and volume (V). </p>
+<p>Computes the density from mass (m) and volume (V). </p>
 
 </div>
 </div>
@@ -4768,7 +4657,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the density of dry air. </p>
+<p>Computes the density of dry air. </p>
 
 </div>
 </div>
@@ -4801,7 +4690,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the shortest distance between two points in 2D. </p>
+<p>Computes the shortest distance between two points in 2D. </p>
 
 </div>
 </div>
@@ -4839,7 +4728,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the distance between two lat/long coordinates on Earth (haversine formula). </p>
+<p>Computes the distance between two lat/long coordinates on Earth (haversine formula). </p>
 
 </div>
 </div>
@@ -4872,7 +4761,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the drag force based on mass density of the fluid (p), flow velocity (u), drag coefficient (cd) and reference area (A). </p>
+<p>Computes the drag force based on mass density of the fluid (p), flow velocity (u), drag coefficient (cd) and reference area (A). </p>
 
 </div>
 </div>
@@ -4895,7 +4784,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the dynamic-pressure from true airspeed (TAS) and local air density. </p>
+<p>Computes the dynamic-pressure from true airspeed (TAS) and local air density. </p>
 
 </div>
 </div>
@@ -4918,7 +4807,58 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the eccentricity of an ellipse from radius (a) and (b). </p>
+<p>Computes the eccentricity of an ellipse from radius (a) and (b). </p>
+
+</div>
+</div>
+<a id="a0754b32c089c2769ea9416abe12dfd97" name="a0754b32c089c2769ea9416abe12dfd97"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0754b32c089c2769ea9416abe12dfd97">&#9670;&#160;</a></span>electrical_energy_formula()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> energy si::electrical_energy_formula </td>
+          <td>(</td>
+          <td class="paramtype">potential</td>          <td class="paramname"><span class="paramname"><em>V</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">current</td>          <td class="paramname"><span class="paramname"><em>I</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">time</td>          <td class="paramname"><span class="paramname"><em>t</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Computes the electrical energy from potential (V), current (I), and time (t). </p>
+
+</div>
+</div>
+<a id="a290d923c8f9daf893f5520574a51d1e8" name="a290d923c8f9daf893f5520574a51d1e8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a290d923c8f9daf893f5520574a51d1e8">&#9670;&#160;</a></span>electrical_power_formula()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> power si::electrical_power_formula </td>
+          <td>(</td>
+          <td class="paramtype">potential</td>          <td class="paramname"><span class="paramname"><em>V</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">current</td>          <td class="paramname"><span class="paramname"><em>I</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Computes the electrical power from potential (V) and current (I). </p>
 
 </div>
 </div>
@@ -4946,7 +4886,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the final velocity based on initial velocity (i) with acceleration (a) for time (t). </p>
+<p>Computes the final velocity based on initial velocity (i) with acceleration (a) for time (t). </p>
 
 </div>
 </div>
@@ -4969,40 +4909,35 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the flattening factor (f) of an astronomical object from radius to equator (Re) and radius to pole (Rp). </p>
+<p>Computes the flattening factor (f) of an astronomical object from radius to equator (Re) and radius to pole (Rp). </p>
 
 </div>
 </div>
-<a id="a05bb8e58c147ceb8efd5663d41d4dc21" name="a05bb8e58c147ceb8efd5663d41d4dc21"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a05bb8e58c147ceb8efd5663d41d4dc21">&#9670;&#160;</a></span>fluid_pressure_formula()</h2>
+<a id="a0b14a6c2e3e34779aef2c9a2afdb825b" name="a0b14a6c2e3e34779aef2c9a2afdb825b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0b14a6c2e3e34779aef2c9a2afdb825b">&#9670;&#160;</a></span>free_fall_distance_formula()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> pressure si::fluid_pressure_formula </td>
+          <td class="memname"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length si::free_fall_distance_formula </td>
           <td>(</td>
-          <td class="paramtype">density</td>          <td class="paramname"><span class="paramname"><em>p</em></span>, </td>
+          <td class="paramtype">time</td>          <td class="paramname"><span class="paramname"><em>t</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">length</td>          <td class="paramname"><span class="paramname"><em>h</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">acceleration</td>          <td class="paramname"><span class="paramname"><em>g</em></span>&#160;)</td>
+          <td class="paramtype">acceleration</td>          <td class="paramname"><span class="paramname"><em>g</em></span><span class="paramdefsep"> = </span><span class="paramdefval">constant::g_n</span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the fluid pressure from density (p) in depth (h) and gravity (g). </p>
+<p>Computes the free fall distance from time (t) and gravity (g). </p>
 
 </div>
 </div>
-<a id="a7f4404b9f54dec0927425ae4f4b2b112" name="a7f4404b9f54dec0927425ae4f4b2b112"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7f4404b9f54dec0927425ae4f4b2b112">&#9670;&#160;</a></span>free_fall_time_formula()</h2>
+<a id="a3d995be0bbddc61743347c26f21188ad" name="a3d995be0bbddc61743347c26f21188ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3d995be0bbddc61743347c26f21188ad">&#9670;&#160;</a></span>free_fall_time_formula()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -5010,17 +4945,40 @@ template&lt;typename T&gt; </div>
         <tr>
           <td class="memname"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> time si::free_fall_time_formula </td>
           <td>(</td>
-          <td class="paramtype">length</td>          <td class="paramname"><span class="paramname"><em>height</em></span>, </td>
+          <td class="paramtype">length</td>          <td class="paramname"><span class="paramname"><em>h</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">acceleration</td>          <td class="paramname"><span class="paramname"><em>gravity</em></span>&#160;)</td>
+          <td class="paramtype">acceleration</td>          <td class="paramname"><span class="paramname"><em>g</em></span><span class="paramdefsep"> = </span><span class="paramdefval">constant::g_n</span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the free fall time from the given height. </p>
+<p>Computes the free fall time from height (h) and gravity (g). </p>
+
+</div>
+</div>
+<a id="a8425ec10162c57d1aee17aeebe1d7f78" name="a8425ec10162c57d1aee17aeebe1d7f78"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8425ec10162c57d1aee17aeebe1d7f78">&#9670;&#160;</a></span>free_fall_velocity_formula()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> velocity si::free_fall_velocity_formula </td>
+          <td>(</td>
+          <td class="paramtype">time</td>          <td class="paramname"><span class="paramname"><em>t</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">acceleration</td>          <td class="paramname"><span class="paramname"><em>g</em></span><span class="paramdefsep"> = </span><span class="paramdefval">constant::g_n</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Computes the free fall velocity from time (t) and gravity (g). </p>
 
 </div>
 </div>
@@ -5048,7 +5006,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the frequency of a chromatic music note. </p>
+<p>Computes the frequency of a chromatic music note. </p>
 
 </div>
 </div>
@@ -5071,7 +5029,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the glide path from horizontal distance (h) and vertical height change (v). </p>
+<p>Computes the glide path from horizontal distance (h) and vertical height change (v). </p>
 
 </div>
 </div>
@@ -5094,7 +5052,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the glide ratio from horizontal distance (h) and altitude lost (a). </p>
+<p>Computes the glide ratio from horizontal distance (h) and altitude lost (a). </p>
 
 </div>
 </div>
@@ -5117,7 +5075,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the glide slope from vertical speed and horizontal speed. </p>
+<p>Computes the glide slope from vertical speed and horizontal speed. </p>
 
 </div>
 </div>
@@ -5145,7 +5103,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the attractive force between two bodies of masses (m1) and (m2) with distance (d) between their centres of mass. </p>
+<p>Computes the attractive force between two bodies of masses (m1) and (m2) with distance (d) between their centres of mass. </p>
 
 </div>
 </div>
@@ -5168,7 +5126,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the escape velocity from a Mass (M) of body (e.g. a planet) with radius of body (r). </p>
+<p>Computes the escape velocity from a Mass (M) of body (e.g. a planet) with radius of body (r). </p>
 
 </div>
 </div>
@@ -5196,7 +5154,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the gravitational potential energy of a mass (m) at height (h) based on gravity (e.g. on Earth). </p>
+<p>Computes the gravitational potential energy of a mass (m) at height (h) based on gravity (e.g. on Earth). </p>
 
 </div>
 </div>
@@ -5224,7 +5182,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the ground speed from true airspeed (TAS), wind speed (W), and angle (a) between wind and intended track. </p>
+<p>Computes the ground speed from true airspeed (TAS), wind speed (W), and angle (a) between wind and intended track. </p>
 
 </div>
 </div>
@@ -5247,7 +5205,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the hypotenuse of a right triangle, based on Pythagorean equation: a² + b² = c² </p>
+<p>Computes the hypotenuse of a right triangle, based on Pythagorean equation: a² + b² = c² </p>
 
 </div>
 </div>
@@ -5299,7 +5257,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the orbital distance from the sum of the masses of the two bodies (M) and the orbital period (T). </p>
+<p>Computes the orbital distance from the sum of the masses of the two bodies (M) and the orbital period (T). </p>
 
 </div>
 </div>
@@ -5322,7 +5280,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the kinetic energy of a non-rotating object of mass (m) traveling at velocity (v). </p>
+<p>Computes the kinetic energy of a non-rotating object of mass (m) traveling at velocity (v). </p>
 
 </div>
 </div>
@@ -5345,45 +5303,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the latus rectum of an ellipse from radius (a) and (b). </p>
-
-</div>
-</div>
-<a id="a20b5347ea40dd59a2a1de295b5abed03" name="a20b5347ea40dd59a2a1de295b5abed03"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a20b5347ea40dd59a2a1de295b5abed03">&#9670;&#160;</a></span>lerp()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<div class="memtemplate">
-template&lt;typename T&gt; </div>
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">auto si::lerp </td>
-          <td>(</td>
-          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>b</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>t</em></span>&#160;)</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Computes the linear interpolation between a and b, if the parameter t is inside [0, 1]. </p>
+<p>Computes the latus rectum of an ellipse from radius (a) and (b). </p>
 
 </div>
 </div>
@@ -5416,7 +5336,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the lift force of an aircraft wing. </p>
+<p>Computes the lift force of an aircraft wing. </p>
 
 </div>
 </div>
@@ -5439,7 +5359,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the theoretical local gravity at latitude (lat) and height above MSL (h). </p>
+<p>Computes the theoretical local gravity at latitude (lat) and height above MSL (h). </p>
 
 </div>
 </div>
@@ -5462,7 +5382,24 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the true airspeed (TAS) from Mach number and local speed of sound. </p>
+<p>Computes the true airspeed (TAS) from Mach number and local speed of sound. </p>
+
+</div>
+</div>
+<a id="a5686dce95b9c1f3361d6b42f42d7af1b" name="a5686dce95b9c1f3361d6b42f42d7af1b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5686dce95b9c1f3361d6b42f42d7af1b">&#9670;&#160;</a></span>mass_energy_formula()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> energy si::mass_energy_formula </td>
+          <td>(</td>
+          <td class="paramtype">mass</td>          <td class="paramname"><span class="paramname"><em>m</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
 
 </div>
 </div>
@@ -5485,7 +5422,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the mass from density (p) and volume (V). </p>
+<p>Computes the mass from density (p) and volume (V). </p>
 
 </div>
 </div>
@@ -5552,7 +5489,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ac98a7f8524e12a1f10bdd099c417de9f" name="ac98a7f8524e12a1f10bdd099c417de9f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac98a7f8524e12a1f10bdd099c417de9f">&#9670;&#160;</a></span>mean()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ac98a7f8524e12a1f10bdd099c417de9f">&#9670;&#160;</a></span>mean() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -5576,7 +5513,40 @@ template&lt;typename T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Returns the arithmetic mean of values in a vector. </p>
+<p>Computes the arithmetic mean of the values in a vector. </p>
+
+</div>
+</div>
+<a id="ae80d2ad8fff45978aadcff49546d3713" name="ae80d2ad8fff45978aadcff49546d3713"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae80d2ad8fff45978aadcff49546d3713">&#9670;&#160;</a></span>mean() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto si::mean </td>
+          <td>(</td>
+          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Computes the arithmetic mean of a and b (or half the sum of a and b). </p>
 
 </div>
 </div>
@@ -5642,34 +5612,41 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
-<a id="a8774e5c560af92b2bf1116f52ef33a69" name="a8774e5c560af92b2bf1116f52ef33a69"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8774e5c560af92b2bf1116f52ef33a69">&#9670;&#160;</a></span>Newtons_motion_formula()</h2>
+<a id="a6662f76aeb25377e127e666562457315" name="a6662f76aeb25377e127e666562457315"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6662f76aeb25377e127e666562457315">&#9670;&#160;</a></span>mix()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> auto si::Newtons_motion_formula </td>
+          <td class="memname">auto si::mix </td>
           <td>(</td>
-          <td class="paramtype">length</td>          <td class="paramname"><span class="paramname"><em>s0</em></span>, </td>
+          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">velocity</td>          <td class="paramname"><span class="paramname"><em>v0</em></span>, </td>
+          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>b</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">acceleration</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">time</td>          <td class="paramname"><span class="paramname"><em>t</em></span>&#160;)</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>t</em></span>&#160;)</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
+
+<p>Computes the linear interpolation between a and b, if the parameter t is inside [0, 1]. </p>
 
 </div>
 </div>
@@ -6417,7 +6394,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the orbital period from the sum of the masses of the two bodies (M) and the orbit's semi-major axis (a). </p>
+<p>Computes the orbital period from the sum of the masses of the two bodies (M) and the orbit's semi-major axis (a). </p>
 
 </div>
 </div>
@@ -6440,7 +6417,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates a pendulum's swing time based on its length (L) and local gravity (g). </p>
+<p>Computes a pendulum's swing time based on its length (L) and local gravity (g). </p>
 
 </div>
 </div>
@@ -6463,7 +6440,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the perimeter of an ellipse from half the long axis (a) and half the short axis (b) (Ramanujan approximation). </p>
+<p>Computes the perimeter of an ellipse from half the long axis (a) and half the short axis (b) (Ramanujan approximation). </p>
 
 </div>
 </div>
@@ -6486,7 +6463,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the perimeter of a rectangle from length (l) and base (b). </p>
+<p>Computes the perimeter of a rectangle from length (l) and base (b). </p>
 
 </div>
 </div>
@@ -6505,7 +6482,40 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the perimeter of a square from length (a). </p>
+<p>Computes the perimeter of a square from length (a). </p>
+
+</div>
+</div>
+<a id="a06faeb8ab396c3b1f29fbc848a1b0769" name="a06faeb8ab396c3b1f29fbc848a1b0769"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a06faeb8ab396c3b1f29fbc848a1b0769">&#9670;&#160;</a></span>position_formula()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length si::position_formula </td>
+          <td>(</td>
+          <td class="paramtype">length</td>          <td class="paramname"><span class="paramname"><em>s0</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">velocity</td>          <td class="paramname"><span class="paramname"><em>v0</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">acceleration</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">time</td>          <td class="paramname"><span class="paramname"><em>t</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Computes the position (general) from initial distance (s0), initial velocity (v0), acceleration (a), and time (t). </p>
 
 </div>
 </div>
@@ -6536,6 +6546,133 @@ template&lt;long Exponent, class Dimension, class T&gt; </div>
 
 </div>
 </div>
+<a id="a2c46f342bc1fc3ece1735079cfddfa09" name="a2c46f342bc1fc3ece1735079cfddfa09"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2c46f342bc1fc3ece1735079cfddfa09">&#9670;&#160;</a></span>pressure_in_fluid_formula()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> pressure si::pressure_in_fluid_formula </td>
+          <td>(</td>
+          <td class="paramtype">density</td>          <td class="paramname"><span class="paramname"><em>p</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">length</td>          <td class="paramname"><span class="paramname"><em>h</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">acceleration</td>          <td class="paramname"><span class="paramname"><em>g</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Computes the fluid pressure from density (p) in depth (h) and gravity (g). </p>
+
+</div>
+</div>
+<a id="ae5496013d383df54f10a1400e003529f" name="ae5496013d383df54f10a1400e003529f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae5496013d383df54f10a1400e003529f">&#9670;&#160;</a></span>projectile_max_height_formula()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length si::projectile_max_height_formula </td>
+          <td>(</td>
+          <td class="paramtype">velocity</td>          <td class="paramname"><span class="paramname"><em>v0</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">length</td>          <td class="paramname"><span class="paramname"><em>h</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">acceleration</td>          <td class="paramname"><span class="paramname"><em>g</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Computes the max height of a bullet (without force of drag, wind, etc.), based on: initial launch velocity (v0), initial height (h), launch angle (a), and gravitation (g). </p>
+
+</div>
+</div>
+<a id="ade13c4c1dd19e6e6bf5b432310ea5f63" name="ade13c4c1dd19e6e6bf5b432310ea5f63"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ade13c4c1dd19e6e6bf5b432310ea5f63">&#9670;&#160;</a></span>projectile_range_formula()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> length si::projectile_range_formula </td>
+          <td>(</td>
+          <td class="paramtype">velocity</td>          <td class="paramname"><span class="paramname"><em>v0</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">length</td>          <td class="paramname"><span class="paramname"><em>h</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">acceleration</td>          <td class="paramname"><span class="paramname"><em>g</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Computes the max range of a bullet (without force of drag, wind, etc.), based on: initial launch velocity (v0), initial height (h), launch angle (a), and gravitation (g). </p>
+
+</div>
+</div>
+<a id="a91930c9aecf55febc020a73d1759504d" name="a91930c9aecf55febc020a73d1759504d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a91930c9aecf55febc020a73d1759504d">&#9670;&#160;</a></span>projectile_time_of_flight_formula()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="conversions_8h.html#a587e21dda1f72be700a6206023ad681b">FUNC</a> time si::projectile_time_of_flight_formula </td>
+          <td>(</td>
+          <td class="paramtype">velocity</td>          <td class="paramname"><span class="paramname"><em>v0</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">length</td>          <td class="paramname"><span class="paramname"><em>h</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a9b2a47aeba771734637d7fbff1f361b5">angle</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">acceleration</td>          <td class="paramname"><span class="paramname"><em>g</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Computes the flight time of a bullet (without force of drag, wind, etc.), based on: initial launch velocity (v0), initial height (h), launch angle (a), and gravitation (g). </p>
+
+</div>
+</div>
 <a id="a7e22ca68d7f8960c3605130f7ad1c2de" name="a7e22ca68d7f8960c3605130f7ad1c2de"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7e22ca68d7f8960c3605130f7ad1c2de">&#9670;&#160;</a></span>radius_of_circumference_formula()</h2>
 
@@ -6551,7 +6688,7 @@ template&lt;long Exponent, class Dimension, class T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the radius of a circle from circumference (c). </p>
+<p>Computes the radius of a circle from circumference (c). </p>
 
 </div>
 </div>
@@ -6630,7 +6767,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the Schwarzschild radius of a black hole from it's mass (M). </p>
+<p>Computes the Schwarzschild radius of a black hole from it's mass (M). </p>
 
 </div>
 </div>
@@ -6741,7 +6878,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates V(t) from peak voltage (V0), frequency (f), and time (t). </p>
+<p>Computes V(t) from peak voltage (V0), frequency (f), and time (t). </p>
 
 </div>
 </div>
@@ -6764,7 +6901,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the sound intensity of a sound source from a distance. </p>
+<p>Computes the sound intensity of a sound source from a distance. </p>
 
 </div>
 </div>
@@ -6783,7 +6920,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the speed of sound in air based on temperature (T). </p>
+<p>Computes the speed of sound in air based on temperature (T). </p>
 
 </div>
 </div>
@@ -7001,7 +7138,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the Mach number from true airspeed (TAS) and local speed of sound. </p>
+<p>Computes the Mach number from true airspeed (TAS) and local speed of sound. </p>
 
 </div>
 </div>
@@ -8686,7 +8823,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the true airspeed (TAS). </p>
+<p>Computes the true airspeed (TAS). </p>
 
 </div>
 </div>
@@ -8714,7 +8851,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the turning radius of wheeled vehicles. </p>
+<p>Computes the turning radius of wheeled vehicles. </p>
 
 </div>
 </div>
@@ -19059,7 +19196,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the vertical height from horizontal distance (d) and glide path (GP). </p>
+<p>Computes the vertical height from horizontal distance (d) and glide path (GP). </p>
 
 </div>
 </div>
@@ -19082,7 +19219,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the vertical speed from horizontal speed (s) and glide path (GP). </p>
+<p>Computes the vertical speed from horizontal speed (s) and glide path (GP). </p>
 
 </div>
 </div>
@@ -19105,7 +19242,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the volume from mass (m) and density (p). </p>
+<p>Computes the volume from mass (m) and density (p). </p>
 
 </div>
 </div>
@@ -19128,7 +19265,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the volume of a cone from radius (r) and height (h). </p>
+<p>Computes the volume of a cone from radius (r) and height (h). </p>
 
 </div>
 </div>
@@ -19147,7 +19284,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the volume of a cube from length (a). </p>
+<p>Computes the volume of a cube from length (a). </p>
 
 </div>
 </div>
@@ -19170,7 +19307,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the volume of a cylinder based on radius (r) and height (h). </p>
+<p>Computes the volume of a cylinder based on radius (r) and height (h). </p>
 
 </div>
 </div>
@@ -19198,7 +19335,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the volume of an ellipsoid from half of axis (a), (b), and (c). </p>
+<p>Computes the volume of an ellipsoid from half of axis (a), (b), and (c). </p>
 
 </div>
 </div>
@@ -19221,7 +19358,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the volume of a prism from base area (A) and height (h). </p>
+<p>Computes the volume of a prism from base area (A) and height (h). </p>
 
 </div>
 </div>
@@ -19240,7 +19377,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the volume of a sphere from radius (r). </p>
+<p>Computes the volume of a sphere from radius (r). </p>
 
 </div>
 </div>
@@ -19263,7 +19400,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the wavelength from velocity (v) and frequency (f). </p>
+<p>Computes the wavelength from velocity (v) and frequency (f). </p>
 
 </div>
 </div>
@@ -19286,7 +19423,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the revolutions per minute (RPM) from velocity (v) and wheel radius (r). </p>
+<p>Computes the revolutions per minute (RPM) from velocity (v) and wheel radius (r). </p>
 
 </div>
 </div>
@@ -19309,7 +19446,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the wheel speed from wheel radius (r) and revolutions per minute (RPM). </p>
+<p>Computes the wheel speed from wheel radius (r) and revolutions per minute (RPM). </p>
 
 </div>
 </div>
@@ -19342,7 +19479,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the wind turbine power output from air density (p), area of the disc (A), wind speed at hub height (v), and a ratio (0.35-0.45 for a good modern rot). </p>
+<p>Computes the wind turbine power output from air density (p), area of the disc (A), wind speed at hub height (v), and a ratio (0.35-0.45 for a good modern rot). </p>
 
 </div>
 </div>
@@ -19365,7 +19502,7 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Calculates the wind chill (feels like temperature, 2001 North American formula). </p>
+<p>Computes the wind chill (feels like temperature, 2001 North American formula). </p>
 
 </div>
 </div>

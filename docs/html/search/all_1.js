@@ -1,11 +1,11 @@
 var searchData=
 [
   ['a_0',['💡 Q &amp;amp; A',['../index.html#autotoc_md2',1,'']]],
-  ['abs_1',['abs',['../namespacesi_1_1internal.html#a2c4a3fdcf4973b7a2dfceb6e2d63c8bf',1,'si::internal::abs(const vec2&lt; T &gt; &amp;v)'],['../namespacesi_1_1internal.html#a53245177fe315466202289872d94df85',1,'si::internal::abs(const vec3&lt; T &gt; &amp;v)'],['../namespacesi.html#a9e180a177b5b0159ceac650199902ff0',1,'si::abs(const T x)']]],
+  ['abs_1',['abs',['../namespacesi.html#a9e180a177b5b0159ceac650199902ff0',1,'si']]],
   ['absorbed_5fdose_5fformula_2',['absorbed_dose_formula',['../namespacesi.html#a1373dc79b9e5e9dc982936662e70c632',1,'si']]],
   ['acceleration_5ffor_5fdistance_5fformula_3',['acceleration_for_distance_formula',['../namespacesi.html#aab7b6e0d861b7e88a8c9408d39785dfd',1,'si']]],
-  ['acceleration_5ffor_5fspeed_5fformula_4',['acceleration_for_speed_formula',['../namespacesi.html#a049dda28603643f3fa4c8d962498eab0',1,'si']]],
-  ['acceleration_5fg_5fforce_5fformula_5',['acceleration_g_force_formula',['../namespacesi.html#a9552c946396aba098bd09f6ce5a5a3b8',1,'si']]],
+  ['acceleration_5fg_5fforce_5fformula_4',['acceleration_g_force_formula',['../namespacesi.html#a9552c946396aba098bd09f6ce5a5a3b8',1,'si']]],
+  ['add_5fdimensions_5',['add_dimensions',['../namespacesi_1_1detail.html#a3622e6fbddcfb497a0834814bcaf874d',1,'si::detail']]],
   ['aircraft_5fturn_5fradius_5fformula_6',['aircraft_turn_radius_formula',['../namespacesi.html#a975e6585ec092a8bf164c53a25c306cd',1,'si']]],
   ['ampere_5fhours_7',['ampere_hours',['../namespacesi.html#a6b093b7a4f94a836e85fa40181b17b4c',1,'si']]],
   ['amperes_8',['amperes',['../namespacesi.html#ab26955f50a02074df35e01cb3be38250',1,'si']]],
@@ -32,5 +32,6 @@ var searchData=
   ['area_5fof_5ftrapezoid_5fformula_29',['area_of_trapezoid_formula',['../namespacesi.html#a4193defc3cdec39f9d2d8ab1d5cf41d5',1,'si']]],
   ['area_5fof_5ftriangle_5fformula_30',['area_of_triangle_formula',['../namespacesi.html#a71789a9cd6ce9928b69acea1af878b67',1,'si']]],
   ['atto_31',['atto',['../namespacesi.html#a7575602f75de9381732105a4d0213fac',1,'si']]],
-  ['average_5fspeed_5fformula_32',['average_speed_formula',['../namespacesi.html#a2ebd9cc4faddb75a36ce1f2e3c50f92a',1,'si']]]
+  ['average_5facceleration_5fformula_32',['average_acceleration_formula',['../namespacesi.html#a07ad3313c7ab0e15e4ad73df03731320',1,'si']]],
+  ['average_5fspeed_5fformula_33',['average_speed_formula',['../namespacesi.html#a1a9563106135aa85313e08909f7354d3',1,'si']]]
 ];
