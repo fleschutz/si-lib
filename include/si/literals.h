@@ -493,7 +493,7 @@ namespace si {
   DEF(_PS,                     735.49875, watts);    // 1_PS   ('Pferdestärke', german horsepower)
   DEF(_Ang,                        1e-10, meters);   // 1_Ang  (angstrom)
   DEF(_bpm,                     1.0/60.0, hertz);    // 1_bpm  (beats per minute)
-						     //
+
   // References
   // ----------
   // 1. https://en.wikipedia.org/wiki/International_System_of_Units
