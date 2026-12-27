@@ -1,5 +1,5 @@
 /// @file   <si/internal.h>
-/// @brief  Internal header file 
+/// @brief  Internal header file of 'si-lib'
 
 #pragma once
 #include <limits>
@@ -8,7 +8,7 @@
 #include <cmath>
 
 namespace si {
-	typedef double SIdouble; ///< internal datatype to hold the quantity's numerical value 
+	typedef double SIdouble; ///< internal datatype to hold the qty's numerical value 
 
 	namespace internal {
 		namespace detail {
@@ -87,6 +87,7 @@ namespace si {
 		template <class T> using vec2 = vec<2, T>;
 		template <class T> using vec3 = vec<3, T>;
 
+#if 0
 		// unary operators
 		template <class T> [[nodiscard]] inline constexpr vec2<T> operator-(const vec2<T>& v) { return { -v.x, -v.y }; }
 		template <class T> [[nodiscard]] inline constexpr vec3<T> operator-(const vec3<T>& v) { return { -v.x, -v.y, -v.z }; }
@@ -159,11 +160,9 @@ namespace si {
 		template <class T, class U> [[nodiscard]] inline constexpr vec2<detail::vec_common_type_t<T, U>> max(const vec2<T>& lhs, const vec2<U>& rhs) { return { max(lhs.x, rhs.x), max(lhs.y, rhs.y) }; }
 		template <class T, class U> [[nodiscard]] inline constexpr vec3<detail::vec_common_type_t<T, U>> max(const vec3<T>& lhs, const vec3<U>& rhs) { return { max(lhs.x, rhs.x), max(lhs.y, rhs.y), max(lhs.z, rhs.z) }; }
 
-		// normalization (returns null vector when given null vectors for robustness)
-		// multiplies with the inverse sqrt to be 1:1 compatible to GLM (avoids minimal, but noticeable deviations)
-
 		// cross product / outer product of two vectors
 		template <class T, class U> [[nodiscard]] inline constexpr vec3<detail::vec_common_type_t<T, U>> cross(const vec3<T>& lhs, const vec3<U>& rhs) { return { lhs.y * rhs.z - rhs.y * lhs.z, lhs.z * rhs.x - rhs.z * lhs.x, lhs.x * rhs.y - rhs.x * lhs.y }; }
+#endif
 	}
 
 	namespace detail {
@@ -183,8 +182,7 @@ namespace si {
 		template <int Value>
 		using value_dimension = dimension<Value, Value, Value, Value, Value, Value, Value, Value>;
 
-		// the 'dimensionless' datatype with zero dimensions.
-		using dimensionless = value_dimension<0>;
+		using dimensionless = value_dimension<0>; // dimensionless datatype with zero dimensions
 
 		template <class, class>
 		struct quantity;
@@ -220,14 +218,14 @@ namespace si {
                                     Lhs::luminous op_ Rhs::luminous,       \
                                     Lhs::data op_ Rhs::data>
 
-		template <class Lhs, class Rhs> using dimension_add_impl = DIM_OPERATOR(+);
-		template <class Lhs, class Rhs> using dimension_subtract_impl = DIM_OPERATOR(-);
-		template <class Lhs, class Rhs> using dimension_multiply_impl = DIM_OPERATOR(*);
-		template <class Lhs, class Rhs> using dimension_divide_impl = DIM_OPERATOR(/);
-		template <class Lhs, class Rhs> using dimension_add = dimension_add_impl <dimension_of_t<Lhs>, dimension_of_t<Rhs>>;
-		template <class Lhs, class Rhs> using dimension_subtract = dimension_subtract_impl <dimension_of_t<Lhs>, dimension_of_t<Rhs>>;
-		template <class Lhs, class Rhs> using dimension_multiply = dimension_multiply_impl <dimension_of_t<Lhs>, dimension_of_t<Rhs>>;
-		template <class Lhs, class Rhs> using dimension_divide = dimension_divide_impl <dimension_of_t<Lhs>, dimension_of_t<Rhs>>;
+		template <class Lhs, class Rhs> using _add_dimensions = DIM_OPERATOR(+);
+		template <class Lhs, class Rhs> using add_dimensions = _add_dimensions <dimension_of_t<Lhs>, dimension_of_t<Rhs>>;
+		template <class Lhs, class Rhs> using _subtract_dimensions = DIM_OPERATOR(-);
+		template <class Lhs, class Rhs> using subtract_dimensions = _subtract_dimensions <dimension_of_t<Lhs>, dimension_of_t<Rhs>>;
+		template <class Lhs, class Rhs> using _multiply_dimensions = DIM_OPERATOR(*);
+		template <class Lhs, class Rhs> using multiply_dimensions = _multiply_dimensions <dimension_of_t<Lhs>, dimension_of_t<Rhs>>;
+		template <class Lhs, class Rhs> using _divide_dimensions = DIM_OPERATOR(/);
+		template <class Lhs, class Rhs> using divide_dimensions = _divide_dimensions <dimension_of_t<Lhs>, dimension_of_t<Rhs>>;
 
 #undef DIM_OPERATOR
 
@@ -403,7 +401,7 @@ namespace si {
 		}
 
 		// helper macro returning a quantity for non-null dimensions and plain value otherwise
-#define RETURN_QUANTITY(dimension_, ...)                                           \
+#define RETURN_QTY(dimension_, ...)                                           \
 		if constexpr(is_dimensionless_v<dimension_>) return (__VA_ARGS__); \
 		else return quantity{dimension_(), (__VA_ARGS__)}
 
@@ -411,55 +409,55 @@ namespace si {
 		inline constexpr auto operator+(const Lhs& lhs, const Rhs& rhs) {
 			static_assert(has_common_dimension_v<Lhs, Rhs>, "Units do not match");
 			using result_dimension = dimension_common<Lhs, Rhs>;
-			RETURN_QUANTITY(result_dimension, value2(lhs, rhs) + value2(rhs, lhs));
+			RETURN_QTY(result_dimension, value2(lhs, rhs) + value2(rhs, lhs));
 		}
 
 		template <class Lhs, class Rhs, class = enable_for_si<Lhs, Rhs>>
 		inline constexpr auto operator-(const Lhs& lhs, const Rhs& rhs) {
 			static_assert(has_common_dimension_v<Lhs, Rhs>, "Units do not match");
 			using result_dimension = dimension_common<Lhs, Rhs>;
-			RETURN_QUANTITY(result_dimension, value2(lhs, rhs) - value2(rhs, lhs));
+			RETURN_QTY(result_dimension, value2(lhs, rhs) - value2(rhs, lhs));
 		}
 
 		template <class Lhs, class Rhs, class = enable_for_si<Lhs, Rhs>>
 		inline constexpr auto operator*(const Lhs& lhs, const Rhs& rhs) {
-			using result_dimension = dimension_add<Lhs, Rhs>;
-			RETURN_QUANTITY(result_dimension, value2(lhs, rhs) * value2(rhs, lhs));
+			using result_dimension = add_dimensions<Lhs, Rhs>;
+			RETURN_QTY(result_dimension, value2(lhs, rhs) * value2(rhs, lhs));
 		}
 
 		template <class Lhs, class Rhs, class = enable_for_si<Lhs, Rhs>>
 		inline constexpr auto operator/(const Lhs& lhs, const Rhs& rhs) {
-			using result_dimension = dimension_subtract<Lhs, Rhs>;
-			RETURN_QUANTITY(result_dimension, value2(lhs, rhs) / value2(rhs, lhs));
+			using result_dimension = subtract_dimensions<Lhs, Rhs>;
+			RETURN_QTY(result_dimension, value2(lhs, rhs) / value2(rhs, lhs));
 		}
 
 		template <class Lhs, class Rhs, class = enable_for_si<Lhs, Rhs>>
 		inline constexpr auto operator%(const Lhs& lhs, const Rhs& rhs) {
-			using result_dimension = dimension_add<Lhs, Rhs>;
-			RETURN_QUANTITY(result_dimension, fmod(value2(lhs, rhs), value2(rhs, lhs)));
+			using result_dimension = add_dimensions<Lhs, Rhs>;
+			RETURN_QTY(result_dimension, std::fmod(value2(lhs, rhs), value2(rhs, lhs)));
 		}
 
 		template <long Exponent, class Dimension, class T>
 		inline auto pow(const quantity<Dimension, T>& x) {
-			using std::pow;
-			using result_dimension = dimension_multiply<Dimension, value_dimension<Exponent>>;
-			RETURN_QUANTITY(result_dimension, pow(value(x), Exponent));
+			//using std::pow;
+			using result_dimension = multiply_dimensions<Dimension, value_dimension<Exponent>>;
+			RETURN_QTY(result_dimension, std::pow(value(x), Exponent));
 		}
 
 		template <long Degree, class Dimension, class T>
 		inline auto root(const quantity<Dimension, T>& x) {
-			using std::pow;
-			using result_dimension = dimension_divide<Dimension, value_dimension<Degree>>;
-			static_assert(std::is_same_v<dimension_multiply<result_dimension, value_dimension<Degree>>, Dimension>, "cannot take root of this SI dimension");
-			RETURN_QUANTITY(result_dimension, pow(value(x), 1. / Degree));
+			//using std::pow;
+			using result_dimension = divide_dimensions<Dimension, value_dimension<Degree>>;
+			static_assert(std::is_same_v<multiply_dimensions<result_dimension, value_dimension<Degree>>, Dimension>, "cannot take root of this SI dimension");
+			RETURN_QTY(result_dimension, std::pow(value(x), 1. / Degree));
 		}
 
 		template <class Dimension, class T>
 		inline auto sqrt(const quantity<Dimension, T>& x) {
-			using std::sqrt;
-			using result_dimension = dimension_divide<Dimension, value_dimension<2>>;
-			static_assert(std::is_same_v<dimension_multiply<result_dimension, value_dimension<2>>, Dimension>, "cannot take sqrt of this SI dimension");
-			RETURN_QUANTITY(result_dimension, sqrt(value(x)));
+			//using std::sqrt;
+			using result_dimension = divide_dimensions<Dimension, value_dimension<2>>;
+			static_assert(std::is_same_v<multiply_dimensions<result_dimension, value_dimension<2>>, Dimension>, "cannot take sqrt of this SI dimension");
+			RETURN_QTY(result_dimension, std::sqrt(value(x)));
 		}
 
 		template <class T> struct element_count : std::integral_constant<int, 1> {};
@@ -499,13 +497,13 @@ namespace si {
 			inline constexpr auto operator()(const T& x) const {
 				using scalar_type = promoted_scalar_type<T>;
 				if constexpr (std::is_same_v<tag_celsius, UnitRatio>) {
-					RETURN_QUANTITY(Dimension, x + static_cast<scalar_type>(273.15));
+					RETURN_QTY(Dimension, x + static_cast<scalar_type>(273.15));
 				}
 				else if constexpr (std::is_same_v<tag_fahrenheit, UnitRatio>) {
-					RETURN_QUANTITY(Dimension, (x + static_cast<scalar_type>(459.67)) * static_cast<scalar_type>(5. / 9.));
+					RETURN_QTY(Dimension, (x + static_cast<scalar_type>(459.67)) * static_cast<scalar_type>(5. / 9.));
 				}
 				else {
-					RETURN_QUANTITY(Dimension, x * static_cast<scalar_type>(UnitRatio::factor));
+					RETURN_QTY(Dimension, x * static_cast<scalar_type>(UnitRatio::factor));
 				}
 			}
 			template <class T, class U>
@@ -514,13 +512,13 @@ namespace si {
 				using scalar_type = promoted_scalar_type<common_type>;
 
 				if constexpr (std::is_same_v<tag_celsius, UnitRatio>) {
-					RETURN_QUANTITY(Dimension, vec2<scalar_type>(x, y) + static_cast<scalar_type>(273.15));
+					RETURN_QTY(Dimension, vec2<scalar_type>(x, y) + static_cast<scalar_type>(273.15));
 				}
 				else if constexpr (std::is_same_v<tag_fahrenheit, UnitRatio>) {
-					RETURN_QUANTITY(Dimension, (vec2<scalar_type>(x, y) + static_cast<scalar_type>(459.67)) * static_cast<scalar_type>(5. / 9));
+					RETURN_QTY(Dimension, (vec2<scalar_type>(x, y) + static_cast<scalar_type>(459.67)) * static_cast<scalar_type>(5. / 9));
 				}
 				else {
-					RETURN_QUANTITY(Dimension, vec2<scalar_type>(x, y) * static_cast<scalar_type>(UnitRatio::factor));
+					RETURN_QTY(Dimension, vec2<scalar_type>(x, y) * static_cast<scalar_type>(UnitRatio::factor));
 				}
 			}
 
@@ -530,14 +528,14 @@ namespace si {
 				using scalar_type = promoted_scalar_type<common_type>;
 
 				if constexpr (std::is_same_v<tag_celsius, UnitRatio>) {
-					RETURN_QUANTITY(Dimension, vec3<scalar_type>(x, y, z) + static_cast<scalar_type>(273.15));
+					RETURN_QTY(Dimension, vec3<scalar_type>(x, y, z) + static_cast<scalar_type>(273.15));
 				}
 				else if constexpr (std::is_same_v<tag_fahrenheit, UnitRatio>) {
-					RETURN_QUANTITY(Dimension, (vec3<scalar_type>(x, y, z) + static_cast<scalar_type>(459.67)) * static_cast<scalar_type>(5. / 9));
+					RETURN_QTY(Dimension, (vec3<scalar_type>(x, y, z) + static_cast<scalar_type>(459.67)) * static_cast<scalar_type>(5. / 9));
 				}
 				else
 				{
-					RETURN_QUANTITY(Dimension, vec3<scalar_type>(x, y, z) * static_cast<scalar_type>(UnitRatio::factor));
+					RETURN_QTY(Dimension, vec3<scalar_type>(x, y, z) * static_cast<scalar_type>(UnitRatio::factor));
 				}
 			}
 
@@ -558,25 +556,25 @@ namespace si {
 		struct unit<Dimension, ratio<N, N>> {
 			template <class T, class = std::enable_if_t<is_arithmetic<T>::value>>
 			inline constexpr auto operator()(T value) const {
-				RETURN_QUANTITY(Dimension, value);
+				RETURN_QTY(Dimension, value);
 			}
 
 			// Special operator for constructing a SI quantity from a trivally constructible internal::vec
 			template <long D, class T>
 			inline constexpr auto operator()(const internal::vec<D, internal::detail::vec_trivally_constructible<T>>& value) const {
-				RETURN_QUANTITY(Dimension, internal::vec<D, T>(value));
+				RETURN_QTY(Dimension, internal::vec<D, T>(value));
 			}
 
 			template <class T, class U>
 			inline constexpr auto operator()(T x, U y) const {
 				using common_type = std::common_type_t<T, U>;
-				RETURN_QUANTITY(Dimension, vec2<common_type>(x, y));
+				RETURN_QTY(Dimension, vec2<common_type>(x, y));
 			}
 
 			template <class T, class U, class V>
 			inline constexpr auto operator()(T x, U y, V z) const {
 				using common_type = std::common_type_t<T, U, V>;
-				RETURN_QUANTITY(Dimension, vec3<common_type>(x, y, z));
+				RETURN_QTY(Dimension, vec3<common_type>(x, y, z));
 			}
 
 			template <class T>
@@ -596,7 +594,7 @@ namespace si {
 				return value(q);
 			}
 		};
-#undef RETURN_QUANTITY
+#undef RETURN_QTY
 
 		template <class Ratio>
 		struct unit<dimensionless, Ratio> {};
@@ -611,12 +609,12 @@ namespace si {
 
 		template <class DimensionLhs, class RatioLhs, class DimensionRhs, class RatioRhs>
 		inline constexpr auto operator*(unit<DimensionLhs, RatioLhs>, unit<DimensionRhs, RatioRhs>) {
-			return unit<dimension_add<DimensionLhs, DimensionRhs>, ratio_product<RatioLhs, RatioRhs>>();
+			return unit<add_dimensions<DimensionLhs, DimensionRhs>, ratio_product<RatioLhs, RatioRhs>>();
 		}
 
 		template <class DimensionLhs, class RatioLhs, class DimensionRhs, class RatioRhs>
 		inline constexpr auto operator/(unit<DimensionLhs, RatioLhs>, unit<DimensionRhs, RatioRhs>) {
-			return unit<dimension_subtract<DimensionLhs, DimensionRhs>, ratio_quotient<RatioLhs, RatioRhs>>();
+			return unit<subtract_dimensions<DimensionLhs, DimensionRhs>, ratio_quotient<RatioLhs, RatioRhs>>();
 		}
 	}
 
