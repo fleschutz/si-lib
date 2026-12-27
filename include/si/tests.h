@@ -1,7 +1,7 @@
 /// @file      <si/tests.h>
 /// @brief     Contains 350+ unit tests
 /// @details   Tests are executed at compile-time and on each commit by GitHub actions.
-///            Categories are: SI base units, SI derived units, astronomical units, Imperial units, data units, angles, ratios, various, comparisons, math functions, helper functions, SI prefixes, and some feature.
+///            Topics are: SI base units, SI derived units, astronomical units, Imperial units, data units, angles, ratios, various, comparisons, math functions, helper functions, SI prefixes, and some feature.
 
 #pragma once
 #include <cassert>

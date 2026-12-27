@@ -1,5 +1,5 @@
 /// @file     <si/conversions.h>
-/// @brief    Provides conversion functions, e.g. si::to_string()
+/// @brief    Defines conversion functions, e.g. si::to_string()
 /// @details  Defines from_string(), to_string(), to_equivalent(), to_scientific(), to_percent(), and the operator <<.
 
 #pragma once
@@ -8,7 +8,7 @@
 #include <cstring>
 #include <cmath>
 #include <si/literals.h>
-#define FUNC [[nodiscard]] inline
+#define DEF [[nodiscard]] inline
 
 namespace si {
 
@@ -29,7 +29,7 @@ namespace si {
 	}
 
 	/// @brief Returns the length from the given string, or NaN on error.
-	FUNC length to_length(const std::string& str) {
+	DEF length to_length(const std::string& str) {
 		double num = 0.0;
 		char unit[100] = "";
 		if (!_parse(str, num, unit))  return meters(std::nan("1")); // not recognized
@@ -47,7 +47,7 @@ namespace si {
 	}
 
 	/// @brief Returns the time from the given string, or NaN on error.
-	FUNC time to_time(const std::string& str) {
+	DEF time to_time(const std::string& str) {
 		double num = 0.0;
 		char unit[100] = "";
 		if (!_parse(str, num, unit))  return seconds(std::nan("1")); // not recognized
@@ -63,7 +63,7 @@ namespace si {
 	}
 
 	/// @brief Returns the mass from the given string, or NaN on error.
-	FUNC mass to_mass(const std::string& str) {
+	DEF mass to_mass(const std::string& str) {
 		double num = 0.0;
 		char unit[100] = "";
 		if (!_parse(str, num, unit))  return kilograms(std::nan("1")); // not recognized
@@ -83,14 +83,14 @@ namespace si {
 	// --------------------
 
 	/// @brief Internal function to format a number and a unit into a string by using a format string.
-	FUNC std::string _to(const char* formatString, long double number, const char* unit) {
+	DEF std::string _to(const char* formatString, long double number, const char* unit) {
 		char buf[1024] = "";
 		std::snprintf(buf, sizeof(buf), formatString, number, unit);
 		return std::string(buf);
 	}
 
 	/// @brief Converts a length (d) into a string using SI units, e.g. "1.2 m".
-	FUNC std::string to_string(length d, const char* fmt = to_string_format) {
+	DEF std::string to_string(length d, const char* fmt = to_string_format) {
 		if (d <= -1_Em  || d >= 1_Em)      return _to(fmt, d / 1_Em, "Em");   // exameter
 		if (d <= -1_Pm  || d >= 1_Pm)      return _to(fmt, d / 1_Pm, "Pm");   // petameter
 		if (d <= -1_Tm  || d >= 1_Tm)      return _to(fmt, d / 1_Tm, "Tm");   // terameter
@@ -107,7 +107,7 @@ namespace si {
 	}
 
 	/// @brief Converts a time (t) into a string using SI units, e.g. "1.2 h".
-	FUNC std::string to_string(time t, const char* fmt = to_string_format) {
+	DEF std::string to_string(time t, const char* fmt = to_string_format) {
 		if (t <= -365.25_d || t >= 365.25_d) return _to(fmt, t / 365.25_d, "yr");
 		if (t <= -1_w || t >= 1_w)           return _to(fmt, t / 1_w, "w");
 		if (t <= -2_d || t >= 2_d)           return _to(fmt, t / 1_d, "d");
@@ -121,7 +121,7 @@ namespace si {
 	}
 
 	/// @brief Converts a mass (m) into a string using SI units, e.g. "1.2 kg".
-	FUNC std::string to_string(mass m, const char* fmt = to_string_format) {
+	DEF std::string to_string(mass m, const char* fmt = to_string_format) {
 		if (m <= -1_Pt || m >= 1_Pt)       return _to(fmt, m / 1_Pt, "Pt");
 		if (m <= -1_Tt || m >= 1_Tt)       return _to(fmt, m / 1_Tt, "Tt");
 		if (m <= -1_Gt || m >= 1_Gt)       return _to(fmt, m / 1_Gt, "Gt");
@@ -136,7 +136,7 @@ namespace si {
 	}
 
 	/// @brief Converts a temperature (T) into a string using SI units, e.g. "1.2 K".
-	FUNC std::string to_string(temperature T, const char* fmt = to_string_format) {
+	DEF std::string to_string(temperature T, const char* fmt = to_string_format) {
 		if (T <= -1_GK || T >= 1_GK)         return _to(fmt, T / 1_GK, "GK");
 		if (T <= -1_MK || T >= 1_MK)         return _to(fmt, T / 1_MK, "MK");
 		if (T >= -150_degC && T <= 150_degC) return _to(fmt, celsius(T), "°C"); // human temperature range
@@ -159,7 +159,7 @@ namespace si {
 	}
 
 	/// @brief Converts an area (a) into a string using SI units, e.g. "1.2 m²".
-	FUNC std::string to_string(area a, const char* fmt = to_string_format) {
+	DEF std::string to_string(area a, const char* fmt = to_string_format) {
 		if (a <= -1_km2 || a >= 1_km2)      return _to(fmt, a / 1_km2, "km²");
 		if (a <= -1_hm2 || a >= 1_hm2)      return _to(fmt, a / 1_hm2, "hm²");
 		if (a <= -1_m2  || a >= 1_m2 || !a) return _to(fmt, a / 1_m2, "m²");
@@ -169,7 +169,7 @@ namespace si {
 	}
 
 	/// @brief Returns the per area as string using SI units.
-	FUNC std::string to_string(per_area a, const char* fmt = to_string_format) {
+	DEF std::string to_string(per_area a, const char* fmt = to_string_format) {
 		if (a <= -1_per_km2 || a >= 1_per_km2)      return _to(fmt, a / 1_per_km2, "/km²");
 		if (a <= -1_per_hm2 || a >= 1_per_hm2)      return _to(fmt, a / 1_per_hm2, "/hm²");
 		if (a <= -1_per_m2  || a >= 1_per_m2 || !a) return _to(fmt, a / 1_per_m2, "/m²");
@@ -179,7 +179,7 @@ namespace si {
 	}
 
 	/// @brief Converts a volume (v) into a string using SI units, e.g. "1.2 m³".
-	FUNC std::string to_string(volume v, const char* fmt = to_string_format) {
+	DEF std::string to_string(volume v, const char* fmt = to_string_format) {
 		if (v <= -1_km3|| v >= 1_km3)     return _to(fmt, v / 1_km3, "km³");
 		if (v <= -1_m3 || v >= 1_m3)      return _to(fmt, v / 1_m3, "m³");
 		if (v <= -1_l  || v >= 1_l || !v) return _to(fmt, v / 1_l, "l");
@@ -190,7 +190,7 @@ namespace si {
 	}
 
 	/// @brief Converts a velocity (v) into a string using SI units, e.g. "1.2 m/s".
-	FUNC std::string to_string(velocity v, const char* fmt = to_string_format) {
+	DEF std::string to_string(velocity v, const char* fmt = to_string_format) {
 		if (v <= -9_km_per_s || v >= 9_km_per_s)      return _to(fmt, v / 1_km_per_s, "km/s");
 		// if (v <= -1_m_per_s  || v >= 1_m_per_s || !v) return _to(fmt, v / 1_m_per_s, "m/s");
 		if (v <= -1_km_per_h || v >= 1_km_per_h)      return _to(fmt, v / 1_km_per_h, "km/h");
@@ -199,14 +199,14 @@ namespace si {
 	}
 
 	/// @brief Converts an acceleration (a) into a string using SI units, e.g. "1.2 m/s²".
-	FUNC std::string to_string(acceleration a, const char* fmt = to_string_format) {
+	DEF std::string to_string(acceleration a, const char* fmt = to_string_format) {
 		if (a <= -1_km_per_s2 || a >= 1_km_per_s2) return _to(fmt, a / 1_km_per_s2, "km/s²");
 		if (a <= -1_m_per_s2  || a >= 1_m_per_s2)  return _to(fmt, a / 1_m_per_s2, "m/s²");
 		return _to(fmt, a / 1_mm_per_s2, "mm/s²");
 	}
 
 	/// @brief Converts a frequency (f) into a string using SI units, e.g. "1.2 Hz".
-	FUNC std::string to_string(frequency f, const char* fmt = to_string_format) {
+	DEF std::string to_string(frequency f, const char* fmt = to_string_format) {
 		if (f <= -1_THz || f >= 1_THz)      return _to(fmt, f / 1_THz, "THz");
 		if (f <= -1_GHz || f >= 1_GHz)      return _to(fmt, f / 1_GHz, "GHz");
 		if (f <= -1_MHz || f >= 1_MHz)      return _to(fmt, f / 1_MHz, "MHz");
@@ -217,7 +217,7 @@ namespace si {
 	}
 
 	/// @brief Converts a force (F) into a string using SI units, e.g. "1.2 N".
-	FUNC std::string to_string(force F, const char* fmt = to_string_format) {
+	DEF std::string to_string(force F, const char* fmt = to_string_format) {
 		if (F <= -1_ZN || F >= 1_ZN)      return _to(fmt, F / 1_ZN, "ZN");
 		if (F <= -1_EN || F >= 1_EN)      return _to(fmt, F / 1_EN, "EN");
 		if (F <= -1_PN || F >= 1_PN)      return _to(fmt, F / 1_PN, "PN");
@@ -233,7 +233,7 @@ namespace si {
 	}
 
 	/// @brief Converts an energy (E) into a string using SI units, e.g. "1.2 J".
-	FUNC std::string to_string(energy E, const char* fmt = to_string_format) {
+	DEF std::string to_string(energy E, const char* fmt = to_string_format) {
 		if (E <= -1_PJ || E >= 1_PJ)      return _to(fmt, E / 1_PJ, "PJ");
 		if (E <= -1_TJ || E >= 1_TJ)      return _to(fmt, E / 1_TJ, "TJ");
 		if (E <= -1_GJ || E >= 1_GJ)      return _to(fmt, E / 1_GJ, "GJ");
@@ -244,7 +244,7 @@ namespace si {
 	}
 
 	/// @brief Converts a power (P) into a string using SI units, e.g. "1.2 W".
-	FUNC std::string to_string(power P, const char* fmt = to_string_format) {
+	DEF std::string to_string(power P, const char* fmt = to_string_format) {
 		if (P <= -1_TW || P >= 1_TW)      return _to(fmt, P / 1_TW, "TW");
 		if (P <= -1_GW || P >= 1_GW)      return _to(fmt, P / 1_GW, "GW");
 		if (P <= -1_MW || P >= 1_MW)      return _to(fmt, P / 1_MW, "MW");
@@ -255,7 +255,7 @@ namespace si {
 	}
 
 	/// @brief Returns the power intensity as string using SI units.
-	FUNC std::string to_string(power_intensity I, const char* fmt = to_string_format) {
+	DEF std::string to_string(power_intensity I, const char* fmt = to_string_format) {
 		if (I <= -1_MW_per_m2 || I >= 1_MW_per_m2)      return _to(fmt, I / 1_MW_per_m2, "MW/m²");
 		if (I <= -1_kW_per_m2 || I >= 1_kW_per_m2)      return _to(fmt, I / 1_kW_per_m2, "kW/m²");
 		if (I <= -1_W_per_m2  || I >= 1_W_per_m2 || !I) return _to(fmt, I / 1_W_per_m2, "W/m²");
@@ -263,7 +263,7 @@ namespace si {
 	}
 
 	/// @brief Converts a pressure (p) into a string using SI units, e.g. "1.2 Pa".
-	FUNC std::string to_string(pressure p, const char* fmt = to_string_format) {
+	DEF std::string to_string(pressure p, const char* fmt = to_string_format) {
 		if (p <= -1_MPa || p >= 1_MPa)      return _to(fmt, p / 1_MPa, "MPa");
 		if (p <= -1_kPa || p >= 1_kPa)      return _to(fmt, p / 1_kPa, "kPa");
 		if (p <= -1_hPa || p >= 1_hPa)      return _to(fmt, p / 1_hPa, "hPa");
@@ -273,7 +273,7 @@ namespace si {
 	}
 
 	/// @brief Converts an electric potential (V) into a string using SI units, e.g. "1.2 V".
-	FUNC std::string to_string(potential U, const char* fmt = to_string_format) {
+	DEF std::string to_string(potential U, const char* fmt = to_string_format) {
 		if (U <= -1_TV || U >= 1_TV)      return _to(fmt, U / 1_TV, "TV");
 		if (U <= -1_GV || U >= 1_GV)      return _to(fmt, U / 1_GV, "GV");
 		if (U <= -1_MV || U >= 1_MV)      return _to(fmt, U / 1_MV, "MV");
@@ -286,7 +286,7 @@ namespace si {
 	}
 
 	/// @brief Converts an electric charge (Q) into a string using SI units, e.g. "1.2 Ah".
-	FUNC std::string to_string(charge Q, const char* fmt = to_string_format) {
+	DEF std::string to_string(charge Q, const char* fmt = to_string_format) {
 		if (Q <= -1_GAh || Q >= 1_GAh)      return _to(fmt, Q / 1_GAh, "GAh");
 		if (Q <= -1_MAh || Q >= 1_MAh)      return _to(fmt, Q / 1_MAh, "MAh");
 		if (Q <= -1_kAh || Q >= 1_kAh)      return _to(fmt, Q / 1_kAh, "kAh");
@@ -296,25 +296,25 @@ namespace si {
 	}
 
 	/// @brief Returns the mass per area as string using SI units.
-	FUNC std::string to_string(mass_per_area m, const char* fmt = to_string_format) {
+	DEF std::string to_string(mass_per_area m, const char* fmt = to_string_format) {
 		if (m <= -1_t_per_m2 || m >= 1_t_per_m2) return _to(fmt, m / 1_t_per_m2, "t/m²");
 		return _to(fmt, m / 1_kg_per_m2, "kg/m²");
 	}
 
 	/// @brief Returns the mass per power as string using SI units.
-	FUNC std::string to_string(mass_per_power m, const char* fmt = to_string_format) {
+	DEF std::string to_string(mass_per_power m, const char* fmt = to_string_format) {
 		if (m <= -1_kg_per_kW || m >= 1_kg_per_kW) return _to(fmt, m / 1_kg_per_kW, "kg/kW");
 		return _to(fmt, m / 1_kg_per_W, "kg/W");
 	}
 
 	/// @brief Converts a density (d) into a string using SI units, e.g. "1.2 kg/m³".
-	FUNC std::string to_string(density d, const char* fmt = to_string_format) {
+	DEF std::string to_string(density d, const char* fmt = to_string_format) {
 		if (d <= -1_t_per_m3 || d >= 1_t_per_m3) return _to(fmt, d / 1_t_per_m3, "t/m³");
 		return _to(fmt, d / 1_kg_per_m3, "kg/m³");
 	}
 
 	/// @brief Converts a data size (n) into a string using SI units, e.g. "1.2 MB".
-	FUNC std::string to_string(information n, const char* fmt = to_string_format) {
+	DEF std::string to_string(information n, const char* fmt = to_string_format) {
 		if (n <= -1_QB || n >= 1_QB)        return _to(fmt, n / 1_QB, "QB");
 		if (n <= -1_RB || n >= 1_RB)        return _to(fmt, n / 1_RB, "RB");
 		if (n <= -1_YB || n >= 1_YB)        return _to(fmt, n / 1_YB, "YB");
@@ -330,7 +330,7 @@ namespace si {
 	}
 
 	/// @brief Converts data speed (n) into a string using SI units, e.g. "1.2 MB/s".
-	FUNC std::string to_string(data_speed n, const char* fmt = to_string_format) {
+	DEF std::string to_string(data_speed n, const char* fmt = to_string_format) {
 		if (n <= -1_PB_per_s || n >= 1_PB_per_s) return _to(fmt, n / 1_PB_per_s, "PB/s");
 		if (n <= -1_TB_per_s || n >= 1_TB_per_s) return _to(fmt, n / 1_TB_per_s, "TB/s");
 		if (n <= -1_GB_per_s || n >= 1_GB_per_s) return _to(fmt, n / 1_GB_per_s, "GB/s");
@@ -339,17 +339,17 @@ namespace si {
 	}
 
 	/// @brief Converts data per area (n) into a string using SI units, e.g. "1.2 MB/cm²".
-	FUNC std::string to_string(data_per_area n, const char* fmt = to_string_format) {
+	DEF std::string to_string(data_per_area n, const char* fmt = to_string_format) {
 		return _to(fmt, n / 1_MB_per_cm2, "MB/cm²");
 	}
 
 	/// @brief Converts data per volume (n) into a string using SI units, e.g. "1.2 MB/cm³".
-	FUNC std::string to_string(data_per_volume n, const char* fmt = to_string_format) {
+	DEF std::string to_string(data_per_volume n, const char* fmt = to_string_format) {
 		return _to(fmt, n / 1_MB_per_cm3, "MB/cm³");
 	}
 
 	/// @brief Converts an angle (a) into a string using SI units, e.g. "1.2°".
-	FUNC std::string to_string(angle a, const char* fmt = to_string_format) {
+	DEF std::string to_string(angle a, const char* fmt = to_string_format) {
 		return _to(fmt, a / 1_deg, "°");
 	}
 
@@ -357,7 +357,7 @@ namespace si {
 	// ------------------------
 
 	/// @brief Returns a length equivalent as string, e.g. in Imperial units.
-	FUNC std::string to_equivalent(length d, const char* fmt = to_equivalent_format) {
+	DEF std::string to_equivalent(length d, const char* fmt = to_equivalent_format) {
 		if (d <= -1_Gpc|| d >= 1_Gpc) return _to(fmt, d / 1_Gpc, "gigaparsec");
 		if (d <= -1_Mpc|| d >= 1_Mpc) return _to(fmt, d / 1_Mpc, "megaparsec");
 		if (d <= -1_kpc|| d >= 1_kpc) return _to(fmt, d / 1_kpc, "kiloparsec");
@@ -372,7 +372,7 @@ namespace si {
 	}
 
 	/// @brief Returns a mass equivalent as string, e.g. in Imperial units.
-	FUNC std::string to_equivalent(mass m, const char* fmt = to_equivalent_format) {
+	DEF std::string to_equivalent(mass m, const char* fmt = to_equivalent_format) {
 		if (m <= -1_Msun || m >= 1_Msun)     return _to(fmt, m / 1_Msun, "solar masses");
 		if (m <= -1_Mjup || m >= 1_Mjup)     return _to(fmt, m / 1_Mjup, "Jupiter masses");
 		if (m <= -1_Mearth || m >= 1_Mearth) return _to(fmt, m / 1_Mearth, "Earth masses");
@@ -382,12 +382,12 @@ namespace si {
 	}
 
 	/// @brief Returns a temperature equivalent as string, e.g. in Fahrenheit.
-	FUNC std::string to_equivalent(temperature T, const char* fmt = to_equivalent_format) {
+	DEF std::string to_equivalent(temperature T, const char* fmt = to_equivalent_format) {
 		return _to(fmt, fahrenheit(T), "°F");
 	}
 
 	/// @brief Returns an area equivalent as string, e.g. in Imperial units.
-	FUNC std::string to_equivalent(area A, const char* fmt = to_equivalent_format) {
+	DEF std::string to_equivalent(area A, const char* fmt = to_equivalent_format) {
 		if (A <= -1_mi2 || A >= 1_mi2) return _to(fmt, A / 1_mi2, "mi²");
 		if (A <= -1_yd2 || A >= 1_yd2) return _to(fmt, A / 1_yd2, "yd²");
 		if (A <= -1_ft2 || A >= 1_ft2) return _to(fmt, A / 1_ft2, "ft²");
@@ -395,23 +395,23 @@ namespace si {
 	}
 
 	/// @brief Returns a volume equivalent as string, e.g. in Imperial units.
-	FUNC std::string to_equivalent(volume V, const char* fmt = to_equivalent_format) {
+	DEF std::string to_equivalent(volume V, const char* fmt = to_equivalent_format) {
 		return _to(fmt, V / 1_US_gal, "US gal");
 	}
 
 	/// @brief Returns a velocity equivalent as string, e.g. in Imperial units.
-	FUNC std::string to_equivalent(velocity V, const char* fmt = to_equivalent_format) {
+	DEF std::string to_equivalent(velocity V, const char* fmt = to_equivalent_format) {
 		if (V <= -1_Mach || V >= 1_Mach) return _to(fmt, V / 1_Mach, "Mach");
 		return _to(fmt, V / 1_mi_per_h, "mph");
 	}
 
 	/// @brief Returns a power intensity equivalent as string, e.g. in dB.
-	FUNC std::string to_equivalent(power_intensity I, const char* fmt = to_equivalent_format) {
+	DEF std::string to_equivalent(power_intensity I, const char* fmt = to_equivalent_format) {
 		return _to(fmt, 10.0 * std::log10((I / 1_W_per_m2) / 1e-12), "dB");
 	}
 
 	/// @brief Returns an energy equivalent as string, e.g. kg TNT.
-	FUNC std::string to_equivalent(energy E, const char* fmt = to_equivalent_format) {
+	DEF std::string to_equivalent(energy E, const char* fmt = to_equivalent_format) {
 		constexpr auto Hiroshima_bomb = 62_TJ; // (explosion energy of the Hiroshima bomb)
 		if (E >= Hiroshima_bomb)
 			return _to(fmt, E / Hiroshima_bomb, "Hiroshima bombs");
@@ -425,7 +425,7 @@ namespace si {
 	}
 
 	/// @brief Returns a data size equivalent as string.
-	FUNC std::string to_equivalent(information n, const char* fmt = to_equivalent_format) {
+	DEF std::string to_equivalent(information n, const char* fmt = to_equivalent_format) {
 		if (n <= -1_PiB || n >= 1_PiB) return _to(fmt, n / 1_PiB, "PiB");
 		if (n <= -1_TiB || n >= 1_TiB) return _to(fmt, n / 1_TiB, "TiB");
 		if (n <= -1_GiB || n >= 1_GiB) return _to(fmt, n / 1_GiB, "GiB");
@@ -438,7 +438,7 @@ namespace si {
 
 	// Function to_scientific()
 	// ------------------------
-	FUNC std::string _sc(const char* formatString, long double number, const char* unit) {
+	DEF std::string _sc(const char* formatString, long double number, const char* unit) {
 		int eToThe = 0;
 		for( ; number > 9.; ++eToThe)
 			number /= 10.;
@@ -448,47 +448,47 @@ namespace si {
 		return std::string(buf);
 	}
 	// base datatypes...
-	FUNC auto to_scientific(length n, const char* f=to_scientific_format) { return _sc(f, value(n), "m"); }
-	FUNC auto to_scientific(mass n, const char* f=to_scientific_format) { return _sc(f, value(n),"kg");}
-	FUNC auto to_scientific(time n, const char* f=to_scientific_format) { return _sc(f, value(n),"s");}
-	FUNC auto to_scientific(temperature n, const char* f=to_scientific_format) {return _sc(f, value(n),"K");}
-	FUNC auto to_scientific(current n, const char* f=to_scientific_format) {return _sc(f, value(n),"A");}
-	FUNC auto to_scientific(substance n, const char* f=to_scientific_format) {return _sc(f, value(n),"mol");}
-	FUNC auto to_scientific(luminous_intensity n, const char* f=to_scientific_format) {return _sc(f,value(n),"cd");}
-	FUNC auto to_scientific(information n, const char* f=to_scientific_format) {return _sc(f,value(n),"bits");}
+	DEF auto to_scientific(length n, const char* f=to_scientific_format) { return _sc(f, value(n), "m"); }
+	DEF auto to_scientific(mass n, const char* f=to_scientific_format) { return _sc(f, value(n),"kg");}
+	DEF auto to_scientific(time n, const char* f=to_scientific_format) { return _sc(f, value(n),"s");}
+	DEF auto to_scientific(temperature n, const char* f=to_scientific_format) {return _sc(f, value(n),"K");}
+	DEF auto to_scientific(current n, const char* f=to_scientific_format) {return _sc(f, value(n),"A");}
+	DEF auto to_scientific(substance n, const char* f=to_scientific_format) {return _sc(f, value(n),"mol");}
+	DEF auto to_scientific(luminous_intensity n, const char* f=to_scientific_format) {return _sc(f,value(n),"cd");}
+	DEF auto to_scientific(information n, const char* f=to_scientific_format) {return _sc(f,value(n),"bits");}
 	// derived datatypes...
-	FUNC auto to_scientific(area n, const char* f=to_scientific_format) { return _sc(f, value(n),"m²");}
-	FUNC auto to_scientific(volume n, const char* f=to_scientific_format) { return _sc(f, value(n),"m³");}
-	FUNC auto to_scientific(velocity n, const char* f=to_scientific_format) { return _sc(f, value(n),"m/s");}
-	FUNC auto to_scientific(acceleration n, const char* f=to_scientific_format) { return _sc(f,value(n),"m/s²");}
-	FUNC auto to_scientific(jerk n, const char* f=to_scientific_format) { return _sc(f,value(n),"m/s³");}
-	FUNC auto to_scientific(force n, const char* f=to_scientific_format) { return _sc(f,value(n),"N");}
-	FUNC auto to_scientific(energy n, const char* f=to_scientific_format) { return _sc(f,value(n),"Nm");}
-	FUNC auto to_scientific(impulse n, const char* f=to_scientific_format) { return _sc(f,value(n),"kg*m/s");}
-	FUNC auto to_scientific(pressure n, const char* f=to_scientific_format) { return _sc(f,value(n),"Pa");}
-	FUNC auto to_scientific(power n, const char* f=to_scientific_format) { return _sc(f,value(n),"W");}
-	FUNC auto to_scientific(power_intensity n, const char* f=to_scientific_format) { return _sc(f,value(n),"W/m²");}
-	FUNC auto to_scientific(density n, const char* f=to_scientific_format) { return _sc(f,value(n),"kg/m³");}
-	FUNC auto to_scientific(potential n, const char* f=to_scientific_format) { return _sc(f,value(n),"V");}
-	FUNC auto to_scientific(resistance n, const char* f=to_scientific_format) { return _sc(f,value(n),"Ω");}
-	FUNC auto to_scientific(charge n, const char* f=to_scientific_format) { return _sc(f,value(n),"As");}
-	FUNC auto to_scientific(mass_per_area n, const char* f=to_scientific_format) { return _sc(f,value(n),"kg/m²");}
-	FUNC auto to_scientific(mass_per_power n, const char* f=to_scientific_format) { return _sc(f,value(n),"kg/W");}
-	FUNC auto to_scientific(specific_energy n, const char* f=to_scientific_format) { return _sc(f,value(n),"J/kg");}
-	FUNC auto to_scientific(energy_per_mol n, const char* f=to_scientific_format) { return _sc(f,value(n),"J/mol");}
-	FUNC auto to_scientific(volume_per_time_squared n, const char* f=to_scientific_format) { return _sc(f,value(n),"m³/s²");}
-	FUNC auto to_scientific(per_length n, const char* f=to_scientific_format) { return _sc(f,value(n),"/m");}
-	FUNC auto to_scientific(per_area n, const char* f=to_scientific_format) { return _sc(f,value(n),"/m²");}
-	FUNC auto to_scientific(frequency n, const char* f=to_scientific_format) { return _sc(f,value(n),"Hz");}
-	FUNC auto to_scientific(per_substance n, const char* f=to_scientific_format) { return _sc(f,value(n),"/mol");}
-	FUNC auto to_scientific(data_speed n, const char* f=to_scientific_format) { return _sc(f,value(n),"bit/s");}
-	FUNC auto to_scientific(data_per_area n, const char* f=to_scientific_format) { return _sc(f,value(n),"bit/m²");}
-	FUNC auto to_scientific(data_per_volume n, const char* f=to_scientific_format) { return _sc(f,value(n),"bit/m³");}
+	DEF auto to_scientific(area n, const char* f=to_scientific_format) { return _sc(f, value(n),"m²");}
+	DEF auto to_scientific(volume n, const char* f=to_scientific_format) { return _sc(f, value(n),"m³");}
+	DEF auto to_scientific(velocity n, const char* f=to_scientific_format) { return _sc(f, value(n),"m/s");}
+	DEF auto to_scientific(acceleration n, const char* f=to_scientific_format) { return _sc(f,value(n),"m/s²");}
+	DEF auto to_scientific(jerk n, const char* f=to_scientific_format) { return _sc(f,value(n),"m/s³");}
+	DEF auto to_scientific(force n, const char* f=to_scientific_format) { return _sc(f,value(n),"N");}
+	DEF auto to_scientific(energy n, const char* f=to_scientific_format) { return _sc(f,value(n),"Nm");}
+	DEF auto to_scientific(impulse n, const char* f=to_scientific_format) { return _sc(f,value(n),"kg*m/s");}
+	DEF auto to_scientific(pressure n, const char* f=to_scientific_format) { return _sc(f,value(n),"Pa");}
+	DEF auto to_scientific(power n, const char* f=to_scientific_format) { return _sc(f,value(n),"W");}
+	DEF auto to_scientific(power_intensity n, const char* f=to_scientific_format) { return _sc(f,value(n),"W/m²");}
+	DEF auto to_scientific(density n, const char* f=to_scientific_format) { return _sc(f,value(n),"kg/m³");}
+	DEF auto to_scientific(potential n, const char* f=to_scientific_format) { return _sc(f,value(n),"V");}
+	DEF auto to_scientific(resistance n, const char* f=to_scientific_format) { return _sc(f,value(n),"Ω");}
+	DEF auto to_scientific(charge n, const char* f=to_scientific_format) { return _sc(f,value(n),"As");}
+	DEF auto to_scientific(mass_per_area n, const char* f=to_scientific_format) { return _sc(f,value(n),"kg/m²");}
+	DEF auto to_scientific(mass_per_power n, const char* f=to_scientific_format) { return _sc(f,value(n),"kg/W");}
+	DEF auto to_scientific(specific_energy n, const char* f=to_scientific_format) { return _sc(f,value(n),"J/kg");}
+	DEF auto to_scientific(energy_per_mol n, const char* f=to_scientific_format) { return _sc(f,value(n),"J/mol");}
+	DEF auto to_scientific(volume_per_time_squared n, const char* f=to_scientific_format) { return _sc(f,value(n),"m³/s²");}
+	DEF auto to_scientific(per_length n, const char* f=to_scientific_format) { return _sc(f,value(n),"/m");}
+	DEF auto to_scientific(per_area n, const char* f=to_scientific_format) { return _sc(f,value(n),"/m²");}
+	DEF auto to_scientific(frequency n, const char* f=to_scientific_format) { return _sc(f,value(n),"Hz");}
+	DEF auto to_scientific(per_substance n, const char* f=to_scientific_format) { return _sc(f,value(n),"/mol");}
+	DEF auto to_scientific(data_speed n, const char* f=to_scientific_format) { return _sc(f,value(n),"bit/s");}
+	DEF auto to_scientific(data_per_area n, const char* f=to_scientific_format) { return _sc(f,value(n),"bit/m²");}
+	DEF auto to_scientific(data_per_volume n, const char* f=to_scientific_format) { return _sc(f,value(n),"bit/m³");}
 
 	// Template to_percent()
 	// ---------------------
 	template <typename T>
-	FUNC std::string to_percent(T part, T total, const char* formatString = to_percent_format) {
+	DEF std::string to_percent(T part, T total, const char* formatString = to_percent_format) {
 		return _to(formatString, (part / total) * 100.0, "%");
 	}
 
@@ -523,4 +523,4 @@ namespace si {
 
 } // end of namespace
 
-#undef FUNC
+#undef DEF
