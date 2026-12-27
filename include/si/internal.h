@@ -86,83 +86,6 @@ namespace si {
 
 		template <class T> using vec2 = vec<2, T>;
 		template <class T> using vec3 = vec<3, T>;
-
-#if 0
-		// unary operators
-		template <class T> [[nodiscard]] inline constexpr vec2<T> operator-(const vec2<T>& v) { return { -v.x, -v.y }; }
-		template <class T> [[nodiscard]] inline constexpr vec3<T> operator-(const vec3<T>& v) { return { -v.x, -v.y, -v.z }; }
-
-		// comparison operators
-		template <class T, class U> [[nodiscard]] inline constexpr bool operator==(const vec2<T>& lhs, const vec2<U>& rhs) { return lhs.x == rhs.x && lhs.y == rhs.y; }
-		template <class T, class U> [[nodiscard]] inline constexpr bool operator==(const vec3<T>& lhs, const vec3<U>& rhs) { return lhs.x == rhs.x && lhs.y == rhs.y && lhs.z == rhs.z; }
-		template <class T, class U> [[nodiscard]] inline constexpr bool operator!=(const vec2<T>& lhs, const vec2<U>& rhs) { return lhs.x != rhs.x || lhs.y != rhs.y; }
-		template <class T, class U> [[nodiscard]] inline constexpr bool operator!=(const vec3<T>& lhs, const vec3<U>& rhs) { return lhs.x != rhs.x || lhs.y != rhs.y || lhs.z != rhs.z; }
-
-		// compound assignment with other vectors
-		template <class T, class U> inline constexpr vec2<T>& operator+=(vec2<T>& lhs, const vec2<U>& rhs) { lhs.x += rhs.x; lhs.y += rhs.y; return lhs; }
-		template <class T, class U> inline constexpr vec3<T>& operator+=(vec3<T>& lhs, const vec3<U>& rhs) { lhs.x += rhs.x; lhs.y += rhs.y; lhs.z += rhs.z; return lhs; }
-		template <class T, class U> inline constexpr vec2<T>& operator-=(vec2<T>& lhs, const vec2<U>& rhs) { lhs.x -= rhs.x; lhs.y -= rhs.y; return lhs; }
-		template <class T, class U> inline constexpr vec3<T>& operator-=(vec3<T>& lhs, const vec3<U>& rhs) { lhs.x -= rhs.x; lhs.y -= rhs.y; lhs.z -= rhs.z; return lhs; }
-		template <class T, class U> inline constexpr vec2<T>& operator*=(vec2<T>& lhs, const vec2<U>& rhs) { lhs.x *= rhs.x; lhs.y *= rhs.y; return lhs; }
-		template <class T, class U> inline constexpr vec3<T>& operator*=(vec3<T>& lhs, const vec3<U>& rhs) { lhs.x *= rhs.x; lhs.y *= rhs.y; lhs.z *= rhs.z; return lhs; }
-		template <class T, class U> inline constexpr vec2<T>& operator/=(vec2<T>& lhs, const vec2<U>& rhs) { lhs.x /= rhs.x; lhs.y /= rhs.y; return lhs; }
-		template <class T, class U> inline constexpr vec3<T>& operator/=(vec3<T>& lhs, const vec3<U>& rhs) { lhs.x /= rhs.x; lhs.y /= rhs.y; lhs.z /= rhs.z; return lhs; }
-
-		// compound assignment with scalars
-		template <class T, class U> inline constexpr std::enable_if_t<std::is_arithmetic_v<U>, vec2<T>&> operator+=(vec2<T>& lhs, U rhs) { lhs.x += rhs; lhs.y += rhs; return lhs; }
-		template <class T, class U> inline constexpr std::enable_if_t<std::is_arithmetic_v<U>, vec3<T>&> operator+=(vec3<T>& lhs, U rhs) { lhs.x += rhs; lhs.y += rhs; lhs.z += rhs; return lhs; }
-		template <class T, class U> inline constexpr std::enable_if_t<std::is_arithmetic_v<U>, vec2<T>&> operator-=(vec2<T>& lhs, U rhs) { lhs.x -= rhs; lhs.y -= rhs; return lhs; }
-		template <class T, class U> inline constexpr std::enable_if_t<std::is_arithmetic_v<U>, vec3<T>&> operator-=(vec3<T>& lhs, U rhs) { lhs.x -= rhs; lhs.y -= rhs; lhs.z -= rhs; return lhs; }
-		template <class T, class U> inline constexpr std::enable_if_t<std::is_arithmetic_v<U>, vec2<T>&> operator*=(vec2<T>& lhs, U rhs) { lhs.x *= rhs; lhs.y *= rhs; return lhs; }
-		template <class T, class U> inline constexpr std::enable_if_t<std::is_arithmetic_v<U>, vec3<T>&> operator*=(vec3<T>& lhs, U rhs) { lhs.x *= rhs; lhs.y *= rhs; lhs.z *= rhs; return lhs; }
-		template <class T, class U> inline constexpr std::enable_if_t<std::is_arithmetic_v<U>, vec2<T>&> operator/=(vec2<T>& lhs, U rhs) { lhs.x /= rhs; lhs.y /= rhs; return lhs; }
-		template <class T, class U> inline constexpr std::enable_if_t<std::is_arithmetic_v<U>, vec3<T>&> operator/=(vec3<T>& lhs, U rhs) { lhs.x /= rhs; lhs.y /= rhs; lhs.z /= rhs; return lhs; }
-
-		// binary operators with other vectors
-		template <class T, class U> [[nodiscard]] inline constexpr vec2<detail::vec_common_type_t<T, U>> operator+(const vec2<T>& lhs, const vec2<U>& rhs) { return {lhs.x + rhs.x, lhs.y + rhs.y }; }
-		template <class T, class U> [[nodiscard]] inline constexpr vec3<detail::vec_common_type_t<T, U>> operator+(const vec3<T>& lhs, const vec3<U>& rhs) { return {lhs.x + rhs.x, lhs.y + rhs.y, lhs.z + rhs.z }; }
-		template <class T, class U> [[nodiscard]] inline constexpr vec2<detail::vec_common_type_t<T, U>> operator-(const vec2<T>& lhs, const vec2<U>& rhs) { return {lhs.x - rhs.x, lhs.y - rhs.y }; }
-		template <class T, class U> [[nodiscard]] inline constexpr vec3<detail::vec_common_type_t<T, U>> operator-(const vec3<T>& lhs, const vec3<U>& rhs) { return {lhs.x - rhs.x, lhs.y - rhs.y, lhs.z - rhs.z }; }
-		template <class T, class U> [[nodiscard]] inline constexpr vec2<detail::vec_common_type_t<T, U>> operator*(const vec2<T>& lhs, const vec2<U>& rhs) { return {lhs.x * rhs.x, lhs.y * rhs.y }; }
-		template <class T, class U> [[nodiscard]] inline constexpr vec3<detail::vec_common_type_t<T, U>> operator*(const vec3<T>& lhs, const vec3<U>& rhs) { return {lhs.x * rhs.x, lhs.y * rhs.y, lhs.z * rhs.z }; }
-		template <class T, class U> [[nodiscard]] inline constexpr vec2<detail::vec_common_type_t<T, U>> operator/(const vec2<T>& lhs, const vec2<U>& rhs) { return {lhs.x / rhs.x, lhs.y / rhs.y }; }
-		template <class T, class U> [[nodiscard]] inline constexpr vec3<detail::vec_common_type_t<T, U>> operator/(const vec3<T>& lhs, const vec3<U>& rhs) { return {lhs.x / rhs.x, lhs.y / rhs.y, lhs.z / rhs.z }; }
-
-		// binary operators with scalars on the right side
-		template <class T, class U> [[nodiscard]] inline constexpr vec2<detail::vec_common_type_t<T, U>> operator+(const vec2<T>& lhs, U rhs) { return { lhs.x + rhs, lhs.y + rhs}; }
-		template <class T, class U> [[nodiscard]] inline constexpr vec3<detail::vec_common_type_t<T, U>> operator+(const vec3<T>& lhs, U rhs) { return { lhs.x + rhs, lhs.y + rhs, lhs.z + rhs}; }
-		template <class T, class U> [[nodiscard]] inline constexpr vec2<detail::vec_common_type_t<T, U>> operator-(const vec2<T>& lhs, U rhs) { return { lhs.x - rhs, lhs.y - rhs}; }
-		template <class T, class U> [[nodiscard]] inline constexpr vec3<detail::vec_common_type_t<T, U>> operator-(const vec3<T>& lhs, U rhs) { return { lhs.x - rhs, lhs.y - rhs, lhs.z - rhs}; }
-		template <class T, class U> [[nodiscard]] inline constexpr vec2<detail::vec_common_type_t<T, U>> operator*(const vec2<T>& lhs, U rhs) { return { lhs.x * rhs, lhs.y * rhs}; }
-		template <class T, class U> [[nodiscard]] inline constexpr vec3<detail::vec_common_type_t<T, U>> operator*(const vec3<T>& lhs, U rhs) { return { lhs.x * rhs, lhs.y * rhs, lhs.z * rhs}; }
-		template <class T, class U> [[nodiscard]] inline constexpr vec2<detail::vec_common_type_t<T, U>> operator/(const vec2<T>& lhs, U rhs) { return { lhs.x / rhs, lhs.y / rhs}; }
-		template <class T, class U> [[nodiscard]] inline constexpr vec3<detail::vec_common_type_t<T, U>> operator/(const vec3<T>& lhs, U rhs) { return { lhs.x / rhs, lhs.y / rhs, lhs.z / rhs}; }
-
-		// binary operators with scalars on the left side
-		template <class T, class U> [[nodiscard]] inline constexpr vec2<detail::vec_common_type_t<T, U>> operator+(T lhs, const vec2<U>& rhs) { return { lhs + rhs.x, lhs + rhs.y }; }
-		template <class T, class U> [[nodiscard]] inline constexpr vec3<detail::vec_common_type_t<T, U>> operator+(T lhs, const vec3<U>& rhs) { return { lhs + rhs.x, lhs + rhs.y, lhs + rhs.z }; }
-		template <class T, class U> [[nodiscard]] inline constexpr vec2<detail::vec_common_type_t<T, U>> operator-(T lhs, const vec2<U>& rhs) { return { lhs - rhs.x, lhs - rhs.y }; }
-		template <class T, class U> [[nodiscard]] inline constexpr vec3<detail::vec_common_type_t<T, U>> operator-(T lhs, const vec3<U>& rhs) { return { lhs - rhs.x, lhs - rhs.y, lhs - rhs.z }; }
-		template <class T, class U> [[nodiscard]] inline constexpr vec2<detail::vec_common_type_t<T, U>> operator*(T lhs, const vec2<U>& rhs) { return { lhs * rhs.x, lhs * rhs.y }; }
-		template <class T, class U> [[nodiscard]] inline constexpr vec3<detail::vec_common_type_t<T, U>> operator*(T lhs, const vec3<U>& rhs) { return { lhs * rhs.x, lhs * rhs.y, lhs * rhs.z }; }
-		template <class T, class U> [[nodiscard]] inline constexpr vec2<detail::vec_common_type_t<T, U>> operator/(T lhs, const vec2<U>& rhs) { return { lhs / rhs.x, lhs / rhs.y }; }
-		template <class T, class U> [[nodiscard]] inline constexpr vec3<detail::vec_common_type_t<T, U>> operator/(T lhs, const vec3<U>& rhs) { return { lhs / rhs.x, lhs / rhs.y, lhs / rhs.z }; }
-
-		// absolute value (componentwise)
-		template <class T> [[nodiscard]] inline constexpr vec2<detail::vec_common_type_t<T>> abs(const vec2<T>& v) { return { std::abs(v.x), std::abs(v.y) }; }
-		template <class T> [[nodiscard]] inline constexpr vec3<detail::vec_common_type_t<T>> abs(const vec3<T>& v) { return { std::abs(v.x), std::abs(v.y), std::abs(v.z) }; }
-
-		// min / max (componentwise)
-		template <class T, class U> [[nodiscard]] inline constexpr std::enable_if_t<std::is_arithmetic_v<T> && std::is_arithmetic_v<U>, std::common_type_t<T, U>> min(T lhs, U rhs) { return (rhs < lhs) ? rhs : lhs; }
-		template <class T, class U> [[nodiscard]] inline constexpr std::enable_if_t<std::is_arithmetic_v<T> && std::is_arithmetic_v<U>, std::common_type_t<T, U>> max(T lhs, U rhs) { return (lhs < rhs) ? rhs : lhs; }
-		template <class T, class U> [[nodiscard]] inline constexpr vec2<detail::vec_common_type_t<T, U>> min(const vec2<T>& lhs, const vec2<U>& rhs) { return { min(lhs.x, rhs.x), min(lhs.y, rhs.y) }; }
-		template <class T, class U> [[nodiscard]] inline constexpr vec3<detail::vec_common_type_t<T, U>> min(const vec3<T>& lhs, const vec3<U>& rhs) { return { min(lhs.x, rhs.x), min(lhs.y, rhs.y), min(lhs.z, rhs.z) }; }
-		template <class T, class U> [[nodiscard]] inline constexpr vec2<detail::vec_common_type_t<T, U>> max(const vec2<T>& lhs, const vec2<U>& rhs) { return { max(lhs.x, rhs.x), max(lhs.y, rhs.y) }; }
-		template <class T, class U> [[nodiscard]] inline constexpr vec3<detail::vec_common_type_t<T, U>> max(const vec3<T>& lhs, const vec3<U>& rhs) { return { max(lhs.x, rhs.x), max(lhs.y, rhs.y), max(lhs.z, rhs.z) }; }
-
-		// cross product / outer product of two vectors
-		template <class T, class U> [[nodiscard]] inline constexpr vec3<detail::vec_common_type_t<T, U>> cross(const vec3<T>& lhs, const vec3<U>& rhs) { return { lhs.y * rhs.z - rhs.y * lhs.z, lhs.z * rhs.x - rhs.z * lhs.x, lhs.x * rhs.y - rhs.x * lhs.y }; }
-#endif
 	}
 
 	namespace detail {
@@ -209,25 +132,24 @@ namespace si {
 		template <class T>
 		inline constexpr bool is_dimensionless_v = std::is_same_v<dimensionless, dimension_of_t<T>>;
 
-#define DIM_OPERATOR(op_) dimension<Lhs::length op_ Rhs::length,           \
-                                    Lhs::mass op_ Rhs::mass,               \
-                                    Lhs::time op_ Rhs::time,               \
-                                    Lhs::temperature op_ Rhs::temperature, \
-                                    Lhs::current op_ Rhs::current,         \
-                                    Lhs::substance op_ Rhs::substance,     \
-                                    Lhs::luminous op_ Rhs::luminous,       \
-                                    Lhs::data op_ Rhs::data>
+#define DIM_OP(op_) dimension<Lhs::length op_ Rhs::length,           \
+                              Lhs::mass op_ Rhs::mass,               \
+                              Lhs::time op_ Rhs::time,               \
+                              Lhs::temperature op_ Rhs::temperature, \
+                              Lhs::current op_ Rhs::current,         \
+                              Lhs::substance op_ Rhs::substance,     \
+                              Lhs::luminous op_ Rhs::luminous,       \
+                              Lhs::data op_ Rhs::data>
 
-		template <class Lhs, class Rhs> using _add_dimensions = DIM_OPERATOR(+);
-		template <class Lhs, class Rhs> using add_dimensions = _add_dimensions <dimension_of_t<Lhs>, dimension_of_t<Rhs>>;
-		template <class Lhs, class Rhs> using _subtract_dimensions = DIM_OPERATOR(-);
-		template <class Lhs, class Rhs> using subtract_dimensions = _subtract_dimensions <dimension_of_t<Lhs>, dimension_of_t<Rhs>>;
-		template <class Lhs, class Rhs> using _multiply_dimensions = DIM_OPERATOR(*);
-		template <class Lhs, class Rhs> using multiply_dimensions = _multiply_dimensions <dimension_of_t<Lhs>, dimension_of_t<Rhs>>;
-		template <class Lhs, class Rhs> using _divide_dimensions = DIM_OPERATOR(/);
-		template <class Lhs, class Rhs> using divide_dimensions = _divide_dimensions <dimension_of_t<Lhs>, dimension_of_t<Rhs>>;
-
-#undef DIM_OPERATOR
+		template <class Lhs, class Rhs> using _dim_add = DIM_OP(+);
+		template <class Lhs, class Rhs> using add_dimensions = _dim_add <dimension_of_t<Lhs>, dimension_of_t<Rhs>>;
+		template <class Lhs, class Rhs> using _dim_sub = DIM_OP(-);
+		template <class Lhs, class Rhs> using subtract_dimensions = _dim_sub <dimension_of_t<Lhs>, dimension_of_t<Rhs>>;
+		template <class Lhs, class Rhs> using _dim_mul = DIM_OP(*);
+		template <class Lhs, class Rhs> using multiply_dimensions = _dim_mul <dimension_of_t<Lhs>, dimension_of_t<Rhs>>;
+		template <class Lhs, class Rhs> using _dim_div = DIM_OP(/);
+		template <class Lhs, class Rhs> using divide_dimensions = _dim_div <dimension_of_t<Lhs>, dimension_of_t<Rhs>>;
+#undef DIM_OP
 
 		struct zero_t {};
 
@@ -320,12 +242,12 @@ namespace si {
 			return decltype(value(other)){}; // Return zero of the given other type (i.e. return vec2() instead of plain 0)
 		}
 
-		// Checks wheter two types have compatible dimensions (zero is compatible with everything)
+		// Checks for compatible dimensions (zero is compatible with everything)
 		template <class Lhs, class Rhs>
 		inline constexpr bool has_common_dimension_v = std::is_same_v<dimension_of_t<Lhs>, dimension_of_t<Rhs>> || std::is_same_v<Lhs, zero_t> || std::is_same_v<Rhs, zero_t>;
 
 		template <class Lhs, class Rhs>
-		using dimension_common = std::conditional_t<std::is_same_v<Lhs, zero_t>, dimension_of_t<Rhs>, dimension_of_t<Lhs>>;
+		using common_dimension = std::conditional_t<std::is_same_v<Lhs, zero_t>, dimension_of_t<Rhs>, dimension_of_t<Lhs>>;
 
 		template <class T, class U = void, class V = void>
 		using enable_for_si = std::enable_if_t<is_si_v<T> || is_si_v<U> || is_si_v<V>>;
@@ -408,14 +330,14 @@ namespace si {
 		template <class Lhs, class Rhs, class = enable_for_si<Lhs, Rhs>>
 		inline constexpr auto operator+(const Lhs& lhs, const Rhs& rhs) {
 			static_assert(has_common_dimension_v<Lhs, Rhs>, "Units do not match");
-			using result_dimension = dimension_common<Lhs, Rhs>;
+			using result_dimension = common_dimension<Lhs, Rhs>;
 			RETURN_QTY(result_dimension, value2(lhs, rhs) + value2(rhs, lhs));
 		}
 
 		template <class Lhs, class Rhs, class = enable_for_si<Lhs, Rhs>>
 		inline constexpr auto operator-(const Lhs& lhs, const Rhs& rhs) {
 			static_assert(has_common_dimension_v<Lhs, Rhs>, "Units do not match");
-			using result_dimension = dimension_common<Lhs, Rhs>;
+			using result_dimension = common_dimension<Lhs, Rhs>;
 			RETURN_QTY(result_dimension, value2(lhs, rhs) - value2(rhs, lhs));
 		}
 
@@ -439,14 +361,12 @@ namespace si {
 
 		template <long Exponent, class Dimension, class T>
 		inline auto pow(const quantity<Dimension, T>& x) {
-			//using std::pow;
 			using result_dimension = multiply_dimensions<Dimension, value_dimension<Exponent>>;
 			RETURN_QTY(result_dimension, std::pow(value(x), Exponent));
 		}
 
 		template <long Degree, class Dimension, class T>
 		inline auto root(const quantity<Dimension, T>& x) {
-			//using std::pow;
 			using result_dimension = divide_dimensions<Dimension, value_dimension<Degree>>;
 			static_assert(std::is_same_v<multiply_dimensions<result_dimension, value_dimension<Degree>>, Dimension>, "cannot take root of this SI dimension");
 			RETURN_QTY(result_dimension, std::pow(value(x), 1. / Degree));
@@ -454,7 +374,6 @@ namespace si {
 
 		template <class Dimension, class T>
 		inline auto sqrt(const quantity<Dimension, T>& x) {
-			//using std::sqrt;
 			using result_dimension = divide_dimensions<Dimension, value_dimension<2>>;
 			static_assert(std::is_same_v<multiply_dimensions<result_dimension, value_dimension<2>>, Dimension>, "cannot take sqrt of this SI dimension");
 			RETURN_QTY(result_dimension, std::sqrt(value(x)));
@@ -617,7 +536,6 @@ namespace si {
 			return unit<subtract_dimensions<DimensionLhs, DimensionRhs>, ratio_quotient<RatioLhs, RatioRhs>>();
 		}
 	}
-
 	inline constexpr detail::zero_t zero;
 
 	template <class Dimension, long long num = 1, long long denom = 1>
