@@ -1,6 +1,6 @@
 /// @file     examples/datasets/Earth.h
 /// @brief    Contains data of our Earth, e.g. Earth.mass
-/// @details  Categories are: orbital characteristics, physical characteristics, atmosphere, and various.
+/// @details  Topics are: Orbital/Physical Characteristics, Atmosphere, Various, and References.
 
 #pragma once
 #include <si/literals.h>
@@ -10,8 +10,8 @@ namespace {
 
   constexpr struct {
 
-    // Orbital Characteristics 
-    // ----------------------- (source: https://en.wikipedia.org/wiki/Earth as of 2026)
+    // Orbital Characteristics [1]
+    // ----------------------- 
     length        aphelion =        152'097'597_km;
     length        perihelion =      147'098'450_km;
     length        semi_major_axis = 149'598'023_km;
@@ -19,10 +19,10 @@ namespace {
     si::time      sidereal_orbital_period = 365.256'363'004_days;
     velocity      average_orbital_speed =    29.7827_km_per_s;
     angle         mean_anomaly =            358.617_deg;
-    length        mean_distance_to_Sun = 149'597'870'700_m; // (=1 AU)
+    length        mean_distance_to_Sun = 149'597'870'700_m; ///< (=1 AU)
 
-    // Physical Characteristics 
-    // ------------------------ (source: https://en.wikipedia.org/wiki/Earth as of 2026)
+    // Physical Characteristics [1]
+    // ------------------------
     length        mean_radius =           6'371.0_km;
     length        equatorial_radius = 6'378.137_km;
     length        polar_radius =      6'356.752_km;
@@ -33,7 +33,7 @@ namespace {
     area          land_area =       148'940'000_km2;
     area          water_area =      361'132'000_km2;
     si::volume    volume =           1.08321e12_km3;
-    si::mass      mass =             5.97217e24_kg; // ±0.00028e24
+    si::mass      mass =             5.97217e24_kg; ///< ±0.00028e24
     density       mean_density =              5.513_g_per_cm3;
     acceleration  surface_gravity =           9.80665_m_per_s2; ///< exactly 1 g0
     dimensionless moment_of_inertia_factor =  0.3307;
@@ -48,12 +48,12 @@ namespace {
     temperature   mean_surface_temperature = 14.76_degC;
     temperature   max_surface_temperature =  56.7_degC;
 
-    // Atmosphere
-    // ---------- (source: https://en.wikipedia.org/wiki/Earth as of 2026)
+    // Atmosphere [1]
+    // ----------
     pressure      surface_pressure =    101.325_kPa; ///< at sea level
     dimensionless nitrogen =             78.08_pct;  ///< dry air
-    dimensionless oxygen =               20.95_pct;    ///< dry air
-    dimensionless water_vapor =           1_pct;   ///< up to 1%, is variable
+    dimensionless oxygen =               20.95_pct;  ///< dry air
+    dimensionless water_vapor =           1_pct;     ///< up to 1%, is variable
     dimensionless argon =                 0.9340_pct;
     dimensionless carbon_dioxide =        0.0430_pct;
     dimensionless neon =                  0.00182_pct;
@@ -62,11 +62,15 @@ namespace {
     dimensionless krypton =               0.00011_pct;
     dimensionless hydrogen =              0.00006_pct;
 
-    // Various 
-    // ------- (source: https://worldpopulationreview.com as of 2026)
+    // Various [2]
+    // ------- 
     dimensionless population = 8'298'979'488;
 
   } Earth;
 
-} // end of namespace
+  // References
+  // ----------
+  // 1. https://en.wikipedia.org/wiki/Earth (as of 2026)
+  // 2. https://worldpopulationreview.com (as of 2026)
 
+} // end of namespace
