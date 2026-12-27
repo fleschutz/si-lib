@@ -83,17 +83,20 @@ namespace si {
 			};
 			T z;
 		};
-
+#if 0
 		template <class T> using vec2 = vec<2, T>;
 		template <class T> using vec3 = vec<3, T>;
+#endif
 	}
 
 	namespace detail {
+#if 0
 		template <class T>
 		using vec2 = internal::vec2<T>;
 
 		template <class T>
 		using vec3 = internal::vec3<T>;
+#endif
 
 		// the dimension(s) of a physical quantity, specified by it's dimensional exponents.
 		template <int lenExp, int massExp, int timeExp, int tempExp, int currExp, int substExp, int lumExp, int dataExp>
@@ -239,7 +242,7 @@ namespace si {
 
 		template <class U>
 		inline constexpr auto value2(zero_t, const U& other) {
-			return decltype(value(other)){}; // Return zero of the given other type (i.e. return vec2() instead of plain 0)
+			return decltype(value(other)){}; // return zero of the given other type, e.g. return vec2() instead of plain 0
 		}
 
 		// Checks for compatible dimensions (zero is compatible with everything)
@@ -425,6 +428,7 @@ namespace si {
 					RETURN_QTY(Dimension, x * static_cast<scalar_type>(UnitRatio::factor));
 				}
 			}
+#if 0
 			template <class T, class U>
 			inline constexpr auto operator()(T x, U y) const {
 				using common_type = std::common_type_t<T, U>;
@@ -440,7 +444,8 @@ namespace si {
 					RETURN_QTY(Dimension, vec2<scalar_type>(x, y) * static_cast<scalar_type>(UnitRatio::factor));
 				}
 			}
-
+#endif
+#if 0
 			template <class T, class U, class V>
 			inline constexpr auto operator()(T x, U y, V z) const {
 				using common_type = std::common_type_t<T, U, V>;
@@ -457,6 +462,7 @@ namespace si {
 					RETURN_QTY(Dimension, vec3<scalar_type>(x, y, z) * static_cast<scalar_type>(UnitRatio::factor));
 				}
 			}
+#endif
 
 			template <class T>
 			inline constexpr auto operator()(const quantity<Dimension, T>& q) const {
@@ -478,6 +484,7 @@ namespace si {
 				RETURN_QTY(Dimension, value);
 			}
 
+#if 0
 			// Special operator for constructing a SI quantity from a trivally constructible internal::vec
 			template <long D, class T>
 			inline constexpr auto operator()(const internal::vec<D, internal::detail::vec_trivally_constructible<T>>& value) const {
@@ -489,12 +496,12 @@ namespace si {
 				using common_type = std::common_type_t<T, U>;
 				RETURN_QTY(Dimension, vec2<common_type>(x, y));
 			}
-
 			template <class T, class U, class V>
 			inline constexpr auto operator()(T x, U y, V z) const {
 				using common_type = std::common_type_t<T, U, V>;
 				RETURN_QTY(Dimension, vec3<common_type>(x, y, z));
 			}
+#endif
 
 			template <class T>
 			inline constexpr T operator()(const quantity<Dimension, T>& q) const {
@@ -504,7 +511,7 @@ namespace si {
 			inline constexpr SIdouble operator()(const quantity<Dimension, SIdouble>& q) const {
 				return value(q);
 			}
-
+#if 0
 			inline constexpr vec2<SIdouble> operator()(const quantity<Dimension, vec2<SIdouble>>& q) const {
 				return value(q);
 			}
@@ -512,6 +519,7 @@ namespace si {
 			inline constexpr vec3<SIdouble> operator()(const quantity<Dimension, vec3<SIdouble>>& q) const {
 				return value(q);
 			}
+#endif
 		};
 #undef RETURN_QTY
 
