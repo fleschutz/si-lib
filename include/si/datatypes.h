@@ -1,12 +1,12 @@
 /// @file     <si/datatypes.h>
 /// @brief    Defines the fundamental datatypes, e.g. si::length
-/// @details  Categories are: base datatypes, derived datatypes, and dimensionless one.
+/// @details  Topics are: Base Datatypes, Derived Datatypes, Dimensionless Datatypes, and references.
 
 #pragma once
 #include <si/internal.h>
-#define DATATYPE(_name, _lenExp, _massExp, _timeExp, _tempExp, _currExp, _substExp, _lumExp, _dataExp, _baseUnit) \
+#define DATATYPE(_name, _lenExp, _massExp, _timeExp, _tempExp, _currExp, _substExp, _lumExp, _infoExp, _baseUnit) \
   namespace detail { using _name ## _dimension = dimension<_lenExp, _massExp, _timeExp, _tempExp,                 \
-                                                           _currExp, _substExp, _lumExp, _dataExp>; }             \
+                                                           _currExp, _substExp, _lumExp, _infoExp>; }             \
   template <class T> using _name ## _t = detail::quantity<detail:: _name ## _dimension, T>;                       \
   using _name = _name ## _t<SIdouble>
 
@@ -23,7 +23,7 @@ namespace si {
   DATATYPE(current,                0, 0, 0, 0, 1, 0, 0, 0,  "A");
   DATATYPE(substance,              0, 0, 0, 0, 0, 1, 0, 0,  "mol");
   DATATYPE(luminous_intensity,     0, 0, 0, 0, 0, 0, 1, 0,  "Cd");
-  DATATYPE(data_size,              0, 0, 0, 0, 0, 0, 0, 1,  "bit");
+  DATATYPE(information,            0, 0, 0, 0, 0, 0, 0, 1,  "bit");
 
   // Derived Datatypes
   // -----------------
@@ -64,3 +64,7 @@ namespace si {
 } // end of namespace
 
 #undef DATATYPE
+
+// References
+// ----------
+// 1. https://en.wikipedia.org/wiki/International_System_of_Units

@@ -120,13 +120,13 @@ namespace si {
   UNIT miles_per_h     = statute_miles / hours;
   UNIT knots           = nautical_miles / hours;
 
-  // Digital Data Units
-  // ------------------
-  UNIT bits              = unit<data_size>();
+  // Units of Information
+  // --------------------
+  UNIT bits              = unit<information>();
   UNIT bits_per_s        = bits / seconds;
   UNIT bits_per_m2       = bits / (meters * meters);
   UNIT bits_per_m3       = bits / (meters * meters * meters);
-  UNIT bytes             = unit<data_size, 8>();
+  UNIT bytes             = unit<information, 8>();
   UNIT bytes_per_s       = bytes / seconds;
   UNIT bytes_per_cm2     = bytes / (centimeters * centimeters);
   UNIT bytes_per_cm3     = bytes / (centimeters * centimeters * centimeters);
