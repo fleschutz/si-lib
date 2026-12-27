@@ -4,10 +4,9 @@
 
 #pragma once
 #include <si/internal.h>
-#define DATATYPE(_name, _lenExp, _massExp, _timeExp, _tempExp, _currExp, _substExp, _lumExp, _infoExp, _baseUnit) \
-  namespace detail { using _name ## _dimension = dimension<_lenExp, _massExp, _timeExp, _tempExp,                 \
-                                                           _currExp, _substExp, _lumExp, _infoExp>; }             \
-  template <class T> using _name ## _t = detail::quantity<detail:: _name ## _dimension, T>;                       \
+#define DATATYPE(_name, _exp1, _exp2, _exp3, _exp4, _exp5, _exp6, _exp7, _exp8, _baseUnit)                            \
+  namespace detail { using _name ## _dimension = dimension<_exp1, _exp2, _exp3, _exp4, _exp5, _exp6, _exp7, _exp8>; } \
+  template <class T> using _name ## _t = detail::quantity<detail:: _name ## _dimension, T>;                           \
   using _name = _name ## _t<SIdouble>
 
 namespace si {
@@ -15,7 +14,7 @@ namespace si {
   // Base Datatypes
   // --------------
   //       NAME                          EXPONENTS          BASE UNIT
-  //                               l  m  t  T  c  s  i  d
+  //                               1  2  3  4  5  6  7  8
   DATATYPE(length,                 1, 0, 0, 0, 0, 0, 0, 0,  "m");
   DATATYPE(mass,                   0, 1, 0, 0, 0, 0, 0, 0,  "kg");
   DATATYPE(time,                   0, 0, 1, 0, 0, 0, 0, 0,  "s");
