@@ -253,7 +253,7 @@ namespace si {
 
   /// @brief Computes the linear interpolation between a and b, if the parameter t is inside [0, 1].
   template <typename T>
-  [[nodiscard]] inline constexpr auto lerp(T a, T b, double t) { return a + (b - a) * t; }
+  [[nodiscard]] inline constexpr auto mix(T a, T b, double t) { return a + (b - a) * t; }
 
   /// @brief Rounds x to nearest step.
   template <typename T>

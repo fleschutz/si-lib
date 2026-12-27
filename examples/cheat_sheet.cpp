@@ -84,7 +84,7 @@ void cheat_sheet() {   using namespace si;
     auto m7 = arctan2(1_m, 1_m) + arctan2(2_deg, 2_deg);        // 2-argument arctangent
     auto m8 = mean(1_m, 3_m);      // arithmetic mean (=2m)
     auto m9 = mean(v);             // arithmetic mean of vector (=2m)
-    auto m10= lerp(1_m, 3_m, 0.5); // linear interpolation (=2m)
+    auto m10= mix(1_m, 3_m, 0.5);  // linear interpolation (=2m)
     auto m11= round(2.9_m, 1_m);   // round to nearest 1m-step (=3m)
     auto m12= sum(v);              // sum of vector (=6m)
 
@@ -92,7 +92,7 @@ void cheat_sheet() {   using namespace si;
     // ----------------
     length h1 = abs(-7_m);         // absolute quantity (=7m)
     int h2    = sign(-7_m);        // sign of quantity (-1, 0, or 1)
-    auto h3   = inverse(250_Hz);   // inverse (1/x) is 0.004s 
+    auto h3   = inverse(250_Hz);   // inverse or 1/x (=0.004s)
     swap(m8, m9);                  // swap content of two quantities
 
     // Own Units and Constants

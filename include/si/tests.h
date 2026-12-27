@@ -421,11 +421,11 @@ namespace si {
 	TEST( mean(5_m, 3_m) == 4_m )
 	TEST( mean(-5_m,-3_m)==-4_m )
 	TEST( mean(-3_m,-5_m)==-4_m )
-	// lerp()...
-	TEST( lerp(3_m, 5_m, 0.0) == 3_m )
-	TEST( lerp(3_m, 5_m, 0.5) == 4_m )
-	TEST( lerp(5_m, 3_m, 0.5) == 4_m )
-	TEST( lerp(3_m, 5_m, 1.0) == 5_m )
+	// mix()...
+	TEST( mix(3_m, 5_m, 0.0) == 3_m )
+	TEST( mix(3_m, 5_m, 0.5) == 4_m )
+	TEST( mix(5_m, 3_m, 0.5) == 4_m )
+	TEST( mix(3_m, 5_m, 1.0) == 5_m )
   }
 
   inline void check_helper_functions() {
