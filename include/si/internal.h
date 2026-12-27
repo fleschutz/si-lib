@@ -86,10 +86,10 @@ namespace si {
 	}
 	namespace detail {
 		// the dimension(s) of a physical quantity, specified by it's dimensional exponents.
-		template <int lenExp, int massExp, int timeExp, int tempExp, int currExp, int substExp, int lumExp, int dataExp>
+		template <int exp1, int exp2, int exp3, int exp4, int exp5, int exp6, int exp7, int exp8>
 		struct dimension {
-			static constexpr int length = lenExp, mass = massExp, time = timeExp, temperature = tempExp,
-					     current = currExp, substance = substExp, luminous = lumExp, data = dataExp;
+			static constexpr int length = exp1, mass = exp2, time = exp3, temperature = exp4,
+					     current = exp5, substance = exp6, luminous = exp7, data = exp8;
 		};
 
 		template <int Value>
@@ -105,9 +105,9 @@ namespace si {
 		template <class T>
 		struct dimension_of { using type = dimensionless; };
 
-		template <int lenExp, int massExp, int timeExp, int tempExp, int currExp, int substExp, int lumExp, int dataExp>
-		struct dimension_of<dimension<lenExp, massExp, timeExp, tempExp, currExp, substExp, lumExp, dataExp>> {
-			using type = dimension<lenExp, massExp, timeExp, tempExp, currExp, substExp, lumExp, dataExp>;
+		template <int exp1, int exp2, int exp3, int exp4, int exp5, int exp6, int exp7, int exp8>
+		struct dimension_of<dimension<exp1, exp2, exp3, exp4, exp5, exp6, exp7, exp8>> {
+			using type = dimension<exp1, exp2, exp3, exp4, exp5, exp6, exp7, exp8>;
 		};
 
 		template <class Dimension, class T>
