@@ -13,7 +13,7 @@ namespace si {
 
 	/// @brief Computes the hypotenuse of a right triangle, based on Pythagorean equation: a² + b² = c² 
 	FUNC length hypotenuse_formula(length a, length b)
-       	{
+	{
 		return si::sqrt(a*a + b*b);
 	}
 
