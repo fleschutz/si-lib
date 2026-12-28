@@ -290,8 +290,32 @@ namespace si {
 	// Dynamics & Forces
 	// -----------------
 
+	/// @brief Computes the centripetal force from mass (m), velocity (v) and turn radius (r).
+	DEF force centripetal_force_formula(mass m, velocity v, length r)
+	{
+		return m * square(v) / r;
+	}
+
+	/// @brief Computes the centripetal acceleration from velocity (v) and turn radius (r).
+	DEF acceleration centripetal_acceleration_formula(velocity v, length r)
+	{
+		return square(v) / r;
+	}
+
+	/// @brief Computes the drag force from air density (p), velocity (u), drag coefficient (C_d) and reference area (A).
+	DEF force drag_force_formula(density p, velocity v, dimensionless C_d, area A)
+	{
+		return 0.5 * p * square(v) * C_d * A;
+	}
+
 	// Momentum & Impulse
 	// ------------------
+
+	/// @brief Computes the velocity change from effective exhaust velocity (v_e), initial mass (m0) and final mass (mf).
+	DEF velocity rocket_equation(velocity v_e, mass m0, mass mf)
+	{
+		return v_e * log(m0 / mf);
+	}
 
 	// Energy, Work & Power
 	// --------------------
@@ -497,7 +521,7 @@ namespace si {
 		return p * h * g;
 	}
 
-	/// @brief Computes the drag force based on mass density of the fluid (p), flow velocity (u), drag coefficient (cd) and reference area (A).
+	/// @brief Computes the drag force from mass density of the fluid (p), flow velocity (u), drag coefficient (cd) and reference area (A).
 	DEF force drag_in_fluid_formula(density p, velocity u, dimensionless cd, area A)
 	{
 		return 0.5 * p * (u * u) * cd * A;
