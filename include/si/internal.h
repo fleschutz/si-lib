@@ -9,83 +9,8 @@
 
 namespace si {
 	typedef double SIdouble; ///< internal datatype to hold the qty's numerical value 
-
-	namespace internal {
-		namespace detail {
-			template <class T> struct vec_trivally_constructible { using type = T; };
-			template <class T> struct vec_value_type { using type = T; };
-			template <class T> struct vec_value_type<vec_trivally_constructible<T>> { using type = T; };
-			template <class... T> using vec_common_type_t = std::common_type_t<typename vec_value_type<T>::type...>;
-		}
-
-		template <int N, class T>
-		struct vec;
-
-		template <class T>
-		struct vec<2, T> : vec<2, detail::vec_trivally_constructible<T>> {
-			using vec<2, detail::vec_trivally_constructible<T>>::vec;
-			inline constexpr vec() : vec<2, detail::vec_trivally_constructible<T>>(0, 0) {}
-		};
-
-		template <class T>
-		struct vec<2, detail::vec_trivally_constructible<T>> {
-			static_assert(std::is_arithmetic_v<T>);
-			inline constexpr vec() = default;
-			inline constexpr vec(T x, T y) : x(x), y(y) {
-				static_assert(sizeof(vec) == 2 * sizeof(T));
-			}
-
-			template <class U>
-			inline constexpr explicit vec(const vec<2, U>& other) : vec(static_cast<T>(other.x), static_cast<T>(other.y)) {}
-
-			template <class U>
-			inline constexpr operator vec<2, U>() const { return vec<2, U>(x, static_cast<detail::vec_common_type_t<U>>(y)); } // NOLINT(google-explicit-constructor)
-
-			template <class U>
-			inline constexpr explicit vec(const vec<3, U>& other) : vec(static_cast<T>(other.x), static_cast<T>(other.y)) {}
-
-			inline constexpr explicit operator bool() const noexcept { return x != 0 || y != 0; }
-
-			T x;
-			T y;
-		};
-
-		template <class T>
-		struct vec<3, T> : vec<3, detail::vec_trivally_constructible<T>> {
-			using vec<3, detail::vec_trivally_constructible<T>>::vec;
-			inline constexpr vec() : vec<3, detail::vec_trivally_constructible<T>>(0, 0, 0) {}
-		};
-
-		template <class T>
-		struct vec<3, detail::vec_trivally_constructible<T>> {
-			static_assert(std::is_arithmetic_v<T>);
-			inline constexpr vec() = default;
-			inline constexpr vec(T x, T y, T z) : x(x), y(y), z(z) {
-				static_assert(sizeof(vec) == 3 * sizeof(T));
-			}
-
-			template <class U>
-			inline constexpr vec(const vec<2, U>& xy, T z) : vec(xy.x, xy.y, z) {}
-
-			template <class U>
-			inline constexpr explicit vec(const vec<3, U>& other) : vec(static_cast<T>(other.x), static_cast<T>(other.y), static_cast<T>(other.z)) {}
-
-			template <class U>
-			inline constexpr operator vec<3, U>() const { return vec<3, U>(x, static_cast<detail::vec_common_type_t<U>>(y), static_cast<detail::vec_common_type_t<U>>(z)); } // NOLINT(google-explicit-constructor)
-
-			inline constexpr explicit operator bool() const noexcept { return !(x == 0 && y == 0 && z == 0); }
-			union {
-				struct {
-					T x;
-					T y;
-				};
-				internal::vec<2, detail::vec_trivally_constructible<T>> xy;
-			};
-			T z;
-		};
-	}
 	namespace detail {
-		// the dimension(s) of a physical quantity, specified by it's dimensional exponents.
+		// the dimensions of a physical quantity, specified by it's dimensional exponents.
 		template <int exp1, int exp2, int exp3, int exp4, int exp5, int exp6, int exp7, int exp8>
 		struct dimension {
 			static constexpr int length = exp1, mass = exp2, time = exp3, temperature = exp4,
@@ -110,11 +35,11 @@ namespace si {
 			using type = dimension<exp1, exp2, exp3, exp4, exp5, exp6, exp7, exp8>;
 		};
 
-		template <class Dimension, class T>
-		struct dimension_of<quantity<Dimension, T>> { using type = Dimension; };
+		template <class Dim, class T>
+		struct dimension_of<quantity<Dim, T>> { using type = Dim; };
 
-		template <class Dimension, class Ratio>
-		struct dimension_of<unit<Dimension, Ratio>> { using type = Dimension; };
+		template <class Dim, class Ratio>
+		struct dimension_of<unit<Dim, Ratio>> { using type = Dim; };
 
 		template <class T>
 		using dimension_of_t = typename dimension_of<std::decay_t<T>>::type;
@@ -132,108 +57,94 @@ namespace si {
                               Lhs::data op_ Rhs::data>
 
 		template <class Lhs, class Rhs> using _dim_add = DIM_OP(+);
-		template <class Lhs, class Rhs> using add_dimensions = _dim_add <dimension_of_t<Lhs>, dimension_of_t<Rhs>>;
+		template <class Lhs, class Rhs> using add_dim = _dim_add <dimension_of_t<Lhs>, dimension_of_t<Rhs>>;
 		template <class Lhs, class Rhs> using _dim_sub = DIM_OP(-);
-		template <class Lhs, class Rhs> using subtract_dimensions = _dim_sub <dimension_of_t<Lhs>, dimension_of_t<Rhs>>;
+		template <class Lhs, class Rhs> using subtract_dim = _dim_sub <dimension_of_t<Lhs>, dimension_of_t<Rhs>>;
 		template <class Lhs, class Rhs> using _dim_mul = DIM_OP(*);
-		template <class Lhs, class Rhs> using multiply_dimensions = _dim_mul <dimension_of_t<Lhs>, dimension_of_t<Rhs>>;
+		template <class Lhs, class Rhs> using multiply_dim = _dim_mul <dimension_of_t<Lhs>, dimension_of_t<Rhs>>;
 		template <class Lhs, class Rhs> using _dim_div = DIM_OP(/);
-		template <class Lhs, class Rhs> using divide_dimensions = _dim_div <dimension_of_t<Lhs>, dimension_of_t<Rhs>>;
+		template <class Lhs, class Rhs> using divide_dim = _dim_div <dimension_of_t<Lhs>, dimension_of_t<Rhs>>;
 #undef DIM_OP
 
 		struct zero_t {};
 
 		template <class T> struct scalar_value_type { using type = T; };
 		template <> struct scalar_value_type<zero_t> { using type = int; };
-		template <class Dimension, class T> struct scalar_value_type<quantity<Dimension, T>> { using type = typename scalar_value_type<T>::type; };
+		template <class Dim, class T> struct scalar_value_type<quantity<Dim, T>> { using type = typename scalar_value_type<T>::type; };
 
 		template <class T>
 		using scalar_value_type_t = typename scalar_value_type<T>::type;
 
-		// Storage for plain arithmetic types (float, double, int, ...)
-		template <class Dimension, class T>
+		template <class Dim, class T> // storage for plain arithmetic types (float, double, int, ...)
 		class quantity_storage {
-		public:
+		  public:
 			inline constexpr quantity_storage() : m_value(0) {}
-
 			inline constexpr explicit operator bool() const { return static_cast<bool>(m_value); }
-
-		private:
+		  private:
 			T m_value;
-
 			friend inline constexpr const T& value(const quantity_storage& x) { return x.m_value; }
-
 			friend inline constexpr T& value(quantity_storage& x) { return x.m_value; }
 		};
 
-		// Helper function for filling all components of either a scalar or a vector to a given value
-		template <class T>
-		inline constexpr std::enable_if_t<std::is_arithmetic_v<T>> fill(T& x, T value) {
-			x = value;
-		}
+		template <class T> // helper func for filling all components of either a scalar or a vector to a given value
+		inline constexpr std::enable_if_t<std::is_arithmetic_v<T>> fill(T& x, T value) { x = value; }
 
-		template <class Dimension, class T>
-		struct quantity final : quantity_storage<Dimension, T>
+		template <class Dim, class T>
+		struct quantity final : quantity_storage<Dim, T>
 		{
-			static_assert(!is_dimensionless_v<Dimension>);
+			static_assert(!is_dimensionless_v<Dim>);
 			using value_type = T;
-			using dimension_type = Dimension;
+			using dimension_type = Dim;
 
 			inline constexpr quantity(zero_t = {}) { }
 
-			inline constexpr quantity(Dimension, const T& x) { value(*this) = x; }
+			inline constexpr quantity(Dim, const T& x) { value(*this) = x; }
 
 			template <class U>
-			inline constexpr quantity(const quantity<Dimension, U>& q) { value(*this) = value(q); }
+			inline constexpr quantity(const quantity<Dim, U>& q) { value(*this) = value(q); }
 
-			static inline constexpr quantity<Dimension, T> infinity() {
+			static inline constexpr quantity<Dim, T> infinity() {
 				using scalar_type = scalar_value_type_t<T>;
 				static_assert(std::is_floating_point_v<scalar_type>);
 				T value = {};
 				fill(value, std::numeric_limits<scalar_type>::infinity());
-				return { Dimension(), value };
+				return { Dim(), value };
 			}
 
-			static inline constexpr quantity<Dimension, T> NaN() {
+			static inline constexpr quantity<Dim, T> NaN() {
 				using scalar_type = scalar_value_type_t<T>;
 				static_assert(std::is_floating_point_v<scalar_type>);
 				T value = {};
 				fill(value, std::numeric_limits<scalar_type>::quiet_NaN());
-				return { Dimension(), value };
+				return { Dim(), value };
 			}
 		};
 
 		template <class T>
 		struct is_si : std::bool_constant<false> {};
 
-		template <class Dimension, class T>
-		struct is_si<quantity<Dimension, T> > : std::bool_constant<true> {};
+		template <class Dim, class T>
+		struct is_si<quantity<Dim, T> > : std::bool_constant<true> {};
 
 		template <>
 		struct is_si<zero_t> : std::bool_constant<true> {};
 
-		// Checks wheter the given type is a SI type
-		template <class T>
+		template <class T> // checks wether the given type is a SI type
 		inline constexpr bool is_si_v = is_si<T>::value;
 
-		// Fallback value for any plain type, simply returns the value as-is
+		// fallback value for any plain type, simply returns the value as-is
 		template <class T, class = std::enable_if_t<!is_si_v<T>>>
 		inline constexpr const T& value(const T& x) { return x; }
 
 		inline constexpr long value(zero_t) { return 0; }
 
-		// Helper function for arithmetic functions with two arguments, returns the value of the first argument but uses
-		// the second argument to deduce the returned type in case of si::zero
-		template <class T, class U>
+		template <class T, class U> // helper function for arithmetic functions with two arguments, returns the value of the first argument but uses the second argument to deduce the returned type in case of si::zero
 		inline constexpr decltype(auto) value2(T&& x, U) { return value(std::forward<T>(x)); }
 
 		template <class U>
-		inline constexpr auto value2(zero_t, const U& other) {
-			return decltype(value(other)){}; // return zero of the given other type, e.g. return vec2() instead of plain 0
-		}
+		inline constexpr auto value2(zero_t, const U& other) { return decltype(value(other)){}; } // return zero of the given other type, e.g. return vec2() instead of plain 0
 
-		// Checks for compatible dimensions (zero is compatible with everything)
-		template <class Lhs, class Rhs>
+		template <class Lhs, class Rhs> // checks for compatible dimensions (zero is compatible with everything)
 		inline constexpr bool has_common_dimension_v = std::is_same_v<dimension_of_t<Lhs>, dimension_of_t<Rhs>> || std::is_same_v<Lhs, zero_t> || std::is_same_v<Rhs, zero_t>;
 
 		template <class Lhs, class Rhs>
@@ -242,35 +153,35 @@ namespace si {
 		template <class T, class U = void, class V = void>
 		using enable_for_si = std::enable_if_t<is_si_v<T> || is_si_v<U> || is_si_v<V>>;
 
-		template <class T, class Dimension>
-		inline constexpr quantity<Dimension, T> operator-(quantity<Dimension, T> x) {
+		template <class T, class Dim>
+		inline constexpr quantity<Dim, T> operator-(quantity<Dim, T> x) {
 			value(x) = -value(x);
 			return x;
 		}
 
-		template <class T, class Dimension, class U>
-		inline constexpr quantity<Dimension, T>& operator+=(quantity<Dimension, T>& lhs, const U& rhs) {
-			static_assert(has_common_dimension_v<Dimension, U>, "Units do not match");
+		template <class T, class Dim, class U>
+		inline constexpr quantity<Dim, T>& operator+=(quantity<Dim, T>& lhs, const U& rhs) {
+			static_assert(has_common_dimension_v<Dim, U>, "Units do not match");
 			value(lhs) += value(rhs);
 			return lhs;
 		}
 
-		template <class T, class Dimension, class U>
-		inline constexpr quantity<Dimension, T>& operator-=(quantity<Dimension, T>& lhs, const U& rhs) {
-			static_assert(has_common_dimension_v<Dimension, U>, "Units do not match");
+		template <class T, class Dim, class U>
+		inline constexpr quantity<Dim, T>& operator-=(quantity<Dim, T>& lhs, const U& rhs) {
+			static_assert(has_common_dimension_v<Dim, U>, "Units do not match");
 			value(lhs) -= value(rhs);
 			return lhs;
 		}
 
-		template <class T, class Dimension, class U>
-		inline constexpr quantity<Dimension, T>& operator*=(quantity<Dimension, T>& lhs, const U& rhs) {
+		template <class T, class Dim, class U>
+		inline constexpr quantity<Dim, T>& operator*=(quantity<Dim, T>& lhs, const U& rhs) {
 			static_assert(is_dimensionless_v<U>, "Units do not match");
 			value(lhs) *= value(rhs);
 			return lhs;
 		}
 
-		template <class T, class Dimension, class U>
-		inline constexpr quantity<Dimension, T>& operator/=(quantity<Dimension, T>& lhs, const U& rhs) {
+		template <class T, class Dim, class U>
+		inline constexpr quantity<Dim, T>& operator/=(quantity<Dim, T>& lhs, const U& rhs) {
 			static_assert(is_dimensionless_v<U>, "Units do not match");
 			value(lhs) /= value(rhs);
 			return lhs;
@@ -312,10 +223,10 @@ namespace si {
 			return value2(lhs, rhs) != value2(rhs, lhs);
 		}
 
-		// helper macro returning a quantity for non-null dimensions and plain value otherwise
-#define RETURN_QTY(dimension_, ...)                                           \
-		if constexpr(is_dimensionless_v<dimension_>) return (__VA_ARGS__); \
-		else return quantity{dimension_(), (__VA_ARGS__)}
+// helper macro returning a quantity for non-null dimensions and plain value otherwise
+#define RETURN_QTY(dimension_, ...)                                        \
+	if constexpr(is_dimensionless_v<dimension_>) return (__VA_ARGS__); \
+	else return quantity{ dimension_(), (__VA_ARGS__) }
 
 		template <class Lhs, class Rhs, class = enable_for_si<Lhs, Rhs>>
 		inline constexpr auto operator+(const Lhs& lhs, const Rhs& rhs) {
@@ -333,44 +244,44 @@ namespace si {
 
 		template <class Lhs, class Rhs, class = enable_for_si<Lhs, Rhs>>
 		inline constexpr auto operator*(const Lhs& lhs, const Rhs& rhs) {
-			using result_dimension = add_dimensions<Lhs, Rhs>;
+			using result_dimension = add_dim<Lhs, Rhs>;
 			RETURN_QTY(result_dimension, value2(lhs, rhs) * value2(rhs, lhs));
 		}
 
 		template <class Lhs, class Rhs, class = enable_for_si<Lhs, Rhs>>
 		inline constexpr auto operator/(const Lhs& lhs, const Rhs& rhs) {
-			using result_dimension = subtract_dimensions<Lhs, Rhs>;
+			using result_dimension = subtract_dim<Lhs, Rhs>;
 			RETURN_QTY(result_dimension, value2(lhs, rhs) / value2(rhs, lhs));
 		}
 
 		template <class Lhs, class Rhs, class = enable_for_si<Lhs, Rhs>>
 		inline constexpr auto operator%(const Lhs& lhs, const Rhs& rhs) {
-			using result_dimension = add_dimensions<Lhs, Rhs>;
+			using result_dimension = add_dim<Lhs, Rhs>;
 			RETURN_QTY(result_dimension, std::fmod(value2(lhs, rhs), value2(rhs, lhs)));
 		}
 
-		template <long Exponent, class Dimension, class T>
-		inline auto pow(const quantity<Dimension, T>& x) {
-			using result_dimension = multiply_dimensions<Dimension, value_dimension<Exponent>>;
-			RETURN_QTY(result_dimension, std::pow(value(x), Exponent));
+		template <long exponent, class Dim, class T>
+		inline auto pow(const quantity<Dim, T>& x) {
+			using result_dimension = multiply_dim<Dim, value_dimension<exponent>>;
+			RETURN_QTY(result_dimension, std::pow(value(x), exponent));
 		}
 
-		template <long Degree, class Dimension, class T>
-		inline auto root(const quantity<Dimension, T>& x) {
-			using result_dimension = divide_dimensions<Dimension, value_dimension<Degree>>;
-			static_assert(std::is_same_v<multiply_dimensions<result_dimension, value_dimension<Degree>>, Dimension>, "cannot take root of this SI dimension");
-			RETURN_QTY(result_dimension, std::pow(value(x), 1. / Degree));
+		template <long degree, class Dim, class T>
+		inline auto root(const quantity<Dim, T>& x) {
+			using result_dimension = divide_dim<Dim, value_dimension<degree>>;
+			static_assert(std::is_same_v<multiply_dim<result_dimension, value_dimension<degree>>, Dim>, "cannot take root of this SI dimension");
+			RETURN_QTY(result_dimension, std::pow(value(x), 1. / degree));
 		}
 
-		template <class Dimension, class T>
-		inline auto sqrt(const quantity<Dimension, T>& x) {
-			using result_dimension = divide_dimensions<Dimension, value_dimension<2>>;
-			static_assert(std::is_same_v<multiply_dimensions<result_dimension, value_dimension<2>>, Dimension>, "cannot take sqrt of this SI dimension");
+		template <class Dim, class T>
+		inline auto sqrt(const quantity<Dim, T>& x) {
+			using result_dimension = divide_dim<Dim, value_dimension<2>>;
+			static_assert(std::is_same_v<multiply_dim<result_dimension, value_dimension<2>>, Dim>, "cannot take sqrt of this SI dimension");
 			RETURN_QTY(result_dimension, std::sqrt(value(x)));
 		}
 
 		template <class T> struct element_count : std::integral_constant<int, 1> {};
-		template <class Dimension, class T> struct element_count<quantity<Dimension, T>> : element_count<T> {};
+		template <class Dim, class T> struct element_count<quantity<Dim, T>> : element_count<T> {};
 
 		template <class T>
 		inline constexpr long element_count_v = element_count<T>::value;
@@ -400,23 +311,23 @@ namespace si {
 		template <class T>
 		struct is_arithmetic : std::is_arithmetic<T> {};
 
-		template <class Dimension, class UnitRatio>
+		template <class Dim, class UnitRatio>
 		struct unit {
 			template <class T, class = std::enable_if_t<is_arithmetic<T>::value>>
 			inline constexpr auto operator()(const T& x) const {
 				using scalar_type = promoted_scalar_type<T>;
 				if constexpr (std::is_same_v<tag_celsius, UnitRatio>) {
-					RETURN_QTY(Dimension, x + static_cast<scalar_type>(273.15));
+					RETURN_QTY(Dim, x + static_cast<scalar_type>(273.15));
 				}
 				else if constexpr (std::is_same_v<tag_fahrenheit, UnitRatio>) {
-					RETURN_QTY(Dimension, (x + static_cast<scalar_type>(459.67)) * static_cast<scalar_type>(5. / 9.));
+					RETURN_QTY(Dim, (x + static_cast<scalar_type>(459.67)) * static_cast<scalar_type>(5. / 9.));
 				}
 				else {
-					RETURN_QTY(Dimension, x * static_cast<scalar_type>(UnitRatio::factor));
+					RETURN_QTY(Dim, x * static_cast<scalar_type>(UnitRatio::factor));
 				}
 			}
 			template <class T>
-			inline constexpr auto operator()(const quantity<Dimension, T>& q) const {
+			inline constexpr auto operator()(const quantity<Dim, T>& q) const {
 				using scalar_type = promoted_scalar_type<T>;
 
 				if constexpr(std::is_same_v<tag_celsius, UnitRatio>)
@@ -428,19 +339,15 @@ namespace si {
 			}
 		};
 
-		template <class Dimension, long N>
-		struct unit<Dimension, ratio<N, N>> {
+		template <class Dim, long N>
+		struct unit<Dim, ratio<N, N>> {
 			template <class T, class = std::enable_if_t<is_arithmetic<T>::value>>
-			inline constexpr auto operator()(T value) const {
-				RETURN_QTY(Dimension, value);
-			}
+			inline constexpr auto operator()(T value) const { RETURN_QTY(Dim, value); }
 
 			template <class T>
-			inline constexpr T operator()(const quantity<Dimension, T>& q) const {
-				return value(q);
-			}
+			inline constexpr T operator()(const quantity<Dim, T>& q) const { return value(q); }
 
-			inline constexpr SIdouble operator()(const quantity<Dimension, SIdouble>& q) const {
+			inline constexpr SIdouble operator()(const quantity<Dim, SIdouble>& q) const {
 				return value(q);
 			}
 		};
@@ -457,20 +364,20 @@ namespace si {
 			}
 		};
 
-		template <class DimensionLhs, class RatioLhs, class DimensionRhs, class RatioRhs>
-		inline constexpr auto operator*(unit<DimensionLhs, RatioLhs>, unit<DimensionRhs, RatioRhs>) {
-			return unit<add_dimensions<DimensionLhs, DimensionRhs>, ratio_product<RatioLhs, RatioRhs>>();
+		template <class DimLhs, class RatioLhs, class DimRhs, class RatioRhs>
+		inline constexpr auto operator*(unit<DimLhs, RatioLhs>, unit<DimRhs, RatioRhs>) {
+			return unit<add_dim<DimLhs, DimRhs>, ratio_product<RatioLhs, RatioRhs>>();
 		}
 
-		template <class DimensionLhs, class RatioLhs, class DimensionRhs, class RatioRhs>
-		inline constexpr auto operator/(unit<DimensionLhs, RatioLhs>, unit<DimensionRhs, RatioRhs>) {
-			return unit<subtract_dimensions<DimensionLhs, DimensionRhs>, ratio_quotient<RatioLhs, RatioRhs>>();
+		template <class DimLhs, class RatioLhs, class DimRhs, class RatioRhs>
+		inline constexpr auto operator/(unit<DimLhs, RatioLhs>, unit<DimRhs, RatioRhs>) {
+			return unit<subtract_dim<DimLhs, DimRhs>, ratio_quotient<RatioLhs, RatioRhs>>();
 		}
 	}
 	inline constexpr detail::zero_t zero;
 
-	template <class Dimension, long long num = 1, long long denom = 1>
-	using unit = detail::unit<detail::dimension_of_t<Dimension>, detail::ratio<num, denom>>;
+	template <class Dim, long long num = 1, long long denom = 1>
+	using unit = detail::unit<detail::dimension_of_t<Dim>, detail::ratio<num, denom>>;
 
 	using detail::pow;
 	using detail::root;
