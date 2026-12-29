@@ -1,0 +1,4 @@
+var structsi_1_1detail_1_1dimension__of_3_01dimension_3_01exp1_00_01exp2_00_01exp3_00_01exp4_00_01ex4508a1b0b1830e6d1923b89ec99e5ba6 =
+[
+    [ "type", "structsi_1_1detail_1_1dimension__of_3_01dimension_3_01exp1_00_01exp2_00_01exp3_00_01exp4_00_01ex4508a1b0b1830e6d1923b89ec99e5ba6.html#aa2a6ba7473d05236e1720fdc6b9eb49f", null ]
+];

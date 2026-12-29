@@ -1,9 +1,9 @@
 var searchData=
 [
-  ['length_0',['length',['../structsi_1_1detail_1_1dimension.html#ab52291ba19cdb165f2dab9be8b7903ba',1,'si::detail::dimension']]],
-  ['lumens_1',['lumens',['../namespacesi.html#a9e93ce1802e06ed74737a26054c5baed',1,'si']]],
-  ['lumens_5fper_5fw_2',['lumens_per_W',['../namespacesi.html#a9e5116b71b37b1ef44e2a8e04c8a6c3c',1,'si']]],
-  ['lumenseconds_3',['lumenseconds',['../namespacesi.html#a515a53ccf7c14aaff3ad18f2d8facc42',1,'si']]],
-  ['luminous_4',['luminous',['../structsi_1_1detail_1_1dimension.html#afc1991ad56d32cb625760c1b0af71895',1,'si::detail::dimension']]],
-  ['lux_5',['lux',['../namespacesi.html#a18d12c62e685ad84e001f0733565d6d8',1,'si']]]
+  ['length_0',['length',['../structsi_1_1detail_1_1dimension.html#a431ebc8c6790e1a35d465681b8f8adaa',1,'si::detail::dimension']]],
+  ['lumens_1',['lumens',['../namespacesi.html#a695ab79c168e2f6785d25ca45309ea8f',1,'si']]],
+  ['lumens_5fper_5fw_2',['lumens_per_W',['../namespacesi.html#af3183009547b01440eaad60ea7681ee9',1,'si']]],
+  ['lumenseconds_3',['lumenseconds',['../namespacesi.html#a47b9ebe174b7d0ea5b93cb30b9b1f1c5',1,'si']]],
+  ['luminous_4',['luminous',['../structsi_1_1detail_1_1dimension.html#a0211263d6c1c6fa7cc8570647fd2c25b',1,'si::detail::dimension']]],
+  ['lux_5',['lux',['../namespacesi.html#aaff662054cadfa4257de79df6736c2ab',1,'si']]]
 ];

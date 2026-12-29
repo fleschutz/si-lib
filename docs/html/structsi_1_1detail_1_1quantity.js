@@ -1,8 +1,8 @@
 var structsi_1_1detail_1_1quantity =
 [
-    [ "dimension_type", "structsi_1_1detail_1_1quantity.html#ae2b21966666c305601361f78bd8c3eee", null ],
-    [ "value_type", "structsi_1_1detail_1_1quantity.html#adf1551c8c2d2a687d719fc91198d1f79", null ],
-    [ "quantity", "structsi_1_1detail_1_1quantity.html#ae1a3020cf311c63cb931289e5d434291", null ],
-    [ "quantity", "structsi_1_1detail_1_1quantity.html#a09c09d9c613392bd24aeb65de1d3a847", null ],
-    [ "quantity", "structsi_1_1detail_1_1quantity.html#a46d0ba68c510f0655ae1a59259498a05", null ]
+    [ "dimension_type", "structsi_1_1detail_1_1quantity.html#a3a94cfbdf21ed37a54089cb66c750144", null ],
+    [ "value_type", "structsi_1_1detail_1_1quantity.html#a944ca8b770bd49f7f6ef522fd76a98b7", null ],
+    [ "quantity", "structsi_1_1detail_1_1quantity.html#abdeff2bbab3f64501933b0cce8c53247", null ],
+    [ "quantity", "structsi_1_1detail_1_1quantity.html#aa94217997306e6bc518dcee357d8892c", null ],
+    [ "quantity", "structsi_1_1detail_1_1quantity.html#a47ba7d7dd323bdaf028952544d334a6b", null ]
 ];

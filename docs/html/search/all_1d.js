@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['🔎_20code_20sample_0',['🔎 Code Sample',['../index.html#autotoc_md0',1,'']]]
+  ['🤝_20contributing_0',['🤝 Contributing',['../index.html#autotoc_md3',1,'']]]
 ];
