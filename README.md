@@ -9,7 +9,7 @@ Apply physics in C++ correct, precise, and convenient by using [si-lib](https://
 - **Top precision**: 64-bit floating point, CODATA 2022 constants, and calculations on SI base values only.
 - **Full speed:** no runtime overhead and conversions at compile-time.
 - **Support** for units in SI, Imperial, US, digital, astronomical, historical, and user-defined.
-- **Modern C++ 17:** header-only, light-weight (136KB), own namespace, no external dependencies.
+- **Modern C++ 17:** header-only, light-weight (133KB), own namespace, no external dependencies.
 - **Cross-platform** support for Linux (clang/gcc, x86/arm) and Windows (VS2017-VS2026).
 - **Excellent** readability and with 300+ literals, 70+ constants, 90+ formulas, and 10+ datasets.
 
