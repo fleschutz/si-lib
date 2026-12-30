@@ -4,9 +4,9 @@
 
 #pragma once
 #include <si/internal.h>
-#define DEF(_name, _datatype, _baseUnit, _exp1, _exp2, _exp3, _exp4, _exp5, _exp6, _exp7, _exp8)                      \
-  namespace detail { using _name ## _dimension = dimension<_exp1, _exp2, _exp3, _exp4, _exp5, _exp6, _exp7, _exp8>; } \
-  template <class T> using _name ## _t = detail::quantity<detail:: _name ## _dimension, T>;                           \
+#define DEF(_name, _datatype, _baseUnit, _exp1, _exp2, _exp3, _exp4, _exp5, _exp6, _exp7, _exp8)                       \
+  namespace internal { using _name ## _dimension = dimension<_exp1, _exp2, _exp3, _exp4, _exp5, _exp6, _exp7, _exp8>;} \
+  template <class T> using _name ## _t = internal::quantity<internal:: _name ## _dimension, T>;                        \
   using _name = _name ## _t<_datatype>
 
 namespace si {

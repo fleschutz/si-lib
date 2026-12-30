@@ -9,7 +9,7 @@
 
 namespace si {
 	typedef double SIdouble; ///< internal datatype to hold the quantity's numerical value 
-	namespace detail {
+	namespace internal {
 		// the dimensions of a physical quantity, specified by it's dimensional exponents.
 		template <int exp1, int exp2, int exp3, int exp4, int exp5, int exp6, int exp7, int exp8>
 		struct dimension {
@@ -375,14 +375,15 @@ namespace si {
 			return unit<subtract_dim<DimLhs, DimRhs>, ratio_quotient<RatioLhs, RatioRhs>>();
 		}
 	}
-	inline constexpr detail::zero_t zero;
+	inline constexpr internal::zero_t zero;
 
 	template <class Dim, long long num = 1, long long denom = 1>
-	using unit = detail::unit<detail::dimension_of_t<Dim>, detail::ratio<num, denom>>;
+	using unit = internal::unit<internal::dimension_of_t<Dim>, internal::ratio<num, denom>>;
 
-	using detail::pow;
-	using detail::root;
-	using detail::sqrt;
-	using detail::is_si;
-	using detail::is_si_v;
+	using internal::pow;
+	using internal::root;
+	using internal::sqrt;
+	using internal::is_si;
+	using internal::is_si_v;
+
 } // end of namespace

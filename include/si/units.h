@@ -94,7 +94,7 @@ namespace si {
   DEF teslas         = kilograms / (amperes * seconds * seconds);
   DEF joules_per_tesla = joules / teslas;
 
-  DEF steradians     = unit<detail::dimensionless>();
+  DEF steradians     = unit<internal::dimensionless>();
   DEF lumens         = candelas * steradians;
   DEF lumenseconds   = lumens * seconds;
   DEF lumens_per_W   = lumens / watts;
@@ -116,7 +116,7 @@ namespace si {
   DEF nautical_miles  = unit<length, 1852>();
   DEF inches          = unit<length, 254,10000>();
   DEF statute_miles   = unit<length, 1609344,1000>();
-  DEF fahrenheit      = detail::unit<detail::temperature_dimension, detail::tag_fahrenheit>();
+  DEF fahrenheit      = internal::unit<internal::temperature_dimension, internal::tag_fahrenheit>();
   DEF miles_per_h     = statute_miles / hours;
   DEF knots           = nautical_miles / hours;
 
@@ -133,7 +133,7 @@ namespace si {
 
   // Various Units
   // -------------
-  DEF celsius           = detail::unit<detail::temperature_dimension, detail::tag_celsius>();
+  DEF celsius           = internal::unit<internal::temperature_dimension, internal::tag_celsius>();
   typedef angle radians;
 
   // Comparison-based Functions
