@@ -4,56 +4,57 @@
 
 #pragma once
 #include <si/internal.h>
-#define DEF(_name, _exp1, _exp2, _exp3, _exp4, _exp5, _exp6, _exp7, _exp8, _baseUnit)                                 \
+#define DEF(_name, _datatype, _baseUnit, _exp1, _exp2, _exp3, _exp4, _exp5, _exp6, _exp7, _exp8)                      \
   namespace detail { using _name ## _dimension = dimension<_exp1, _exp2, _exp3, _exp4, _exp5, _exp6, _exp7, _exp8>; } \
   template <class T> using _name ## _t = detail::quantity<detail:: _name ## _dimension, T>;                           \
-  using _name = _name ## _t<SIdouble>
+  using _name = _name ## _t<_datatype>
 
 namespace si {
 
-  // Base Datatypes
-  // --------------
-  //  NAME                          EXPONENTS          BASE UNIT
-  //                          1  2  3  4  5  6  7  8
-  DEF(length,                 1, 0, 0, 0, 0, 0, 0, 0,  "m");
-  DEF(mass,                   0, 1, 0, 0, 0, 0, 0, 0,  "kg");
-  DEF(time,                   0, 0, 1, 0, 0, 0, 0, 0,  "s");
-  DEF(temperature,            0, 0, 0, 1, 0, 0, 0, 0,  "K");
-  DEF(current,                0, 0, 0, 0, 1, 0, 0, 0,  "A");
-  DEF(substance,              0, 0, 0, 0, 0, 1, 0, 0,  "mol");
-  DEF(luminous_intensity,     0, 0, 0, 0, 0, 0, 1, 0,  "Cd");
-  DEF(information,            0, 0, 0, 0, 0, 0, 0, 1,  "bit");
 
-  // Derived Datatypes
+  // Base Datatypes [1]
+  // --------------
+  //  NAME                    TYPE  BASE UNIT  DIMENSIONAL EXPONENTS    
+  //                                           1  2  3  4  5  6  7  8
+  DEF(length,                 double, "m",     1, 0, 0, 0, 0, 0, 0, 0);
+  DEF(mass,                   double, "kg",    0, 1, 0, 0, 0, 0, 0, 0);
+  DEF(time,                   double, "s",     0, 0, 1, 0, 0, 0, 0, 0);
+  DEF(temperature,            double, "K",     0, 0, 0, 1, 0, 0, 0, 0);
+  DEF(current,                double, "A",     0, 0, 0, 0, 1, 0, 0, 0);
+  DEF(substance,              double, "mol",   0, 0, 0, 0, 0, 1, 0, 0);
+  DEF(luminous_intensity,     double, "Cd",    0, 0, 0, 0, 0, 0, 1, 0);
+  DEF(information,            double, "bit",   0, 0, 0, 0, 0, 0, 0, 1);
+
+  // Derived Datatypes [1]
   // -----------------
-  DEF(area,                   2, 0, 0, 0, 0, 0, 0, 0,  "m²");
-  DEF(volume,                 3, 0, 0, 0, 0, 0, 0, 0,  "m³");
-  DEF(velocity,               1, 0,-1, 0, 0, 0, 0, 0,  "m/s");
-  DEF(acceleration,           1, 0,-2, 0, 0, 0, 0, 0,  "m/s²");
-  DEF(jerk,                   1, 0,-3, 0, 0, 0, 0, 0,  "m/s³");
-  DEF(force,                  1, 1,-2, 0, 0, 0, 0, 0,  "N");
-  DEF(energy,                 2, 1,-2, 0, 0, 0, 0, 0,  "Nm");
-  DEF(impulse,                1, 1,-1, 0, 0, 0, 0, 0,  "kg*m/s");
-  DEF(pressure,              -1, 1,-2, 0, 0, 0, 0, 0,  "Pa");
-  DEF(power,                  2, 1,-3, 0, 0, 0, 0, 0,  "W");
-  DEF(power_intensity,        0, 1,-3, 0, 0, 0, 0, 0,  "W/m²");
-  DEF(density,               -3, 1, 0, 0, 0, 0, 0, 0,  "kg/m³");
-  DEF(potential,              2, 1,-3, 0,-1, 0, 0, 0,  "V");
-  DEF(resistance,             2, 1,-3, 0,-2, 0, 0, 0,  "Ω");
-  DEF(charge,                 0, 0, 1, 0, 1, 0, 0, 0,  "As");
-  DEF(mass_per_area,         -2, 1, 0, 0, 0, 0, 0, 0,  "kg/m²");
-  DEF(mass_per_power,        -2, 0, 3, 0, 0, 0, 0, 0,  "kg/W");
-  DEF(specific_energy,        2, 0,-2, 0, 0, 0, 0, 0,  "J/kg");
-  DEF(energy_per_mol,         2, 1,-2, 0, 0, 1, 0, 0,  "J/mol");
-  DEF(volume_per_time_squared,3, 0,-2, 0, 0, 0, 0, 0,  "m³/s²");
-  DEF(per_length,            -1, 0, 0, 0, 0, 0, 0, 0,  "per m");
-  DEF(per_area,              -2, 0, 0, 0, 0, 0, 0, 0,  "per m²");
-  DEF(per_volume,            -3, 0, 0, 0, 0, 0, 0, 0,  "per m³");
-  DEF(frequency,              0, 0,-1, 0, 0, 0, 0, 0,  "Hz");
-  DEF(per_substance,          0, 0, 0, 0, 0,-1, 0, 0,  "per mol");
-  DEF(data_speed,             0, 0,-1, 0, 0, 0, 0, 1,  "bit/s");
-  DEF(data_per_area,         -2, 0, 0, 0, 0, 0, 0, 1,  "bit/m²");
-  DEF(data_per_volume,       -3, 0, 0, 0, 0, 0, 0, 1,  "bit/m³");
+  DEF(area,                   double, "m²",    2, 0, 0, 0, 0, 0, 0, 0);
+  DEF(volume,                 double, "m³",    3, 0, 0, 0, 0, 0, 0, 0);
+  DEF(velocity,               double, "m/s",   1, 0,-1, 0, 0, 0, 0, 0);
+  DEF(acceleration,           double, "m/s²",  1, 0,-2, 0, 0, 0, 0, 0);
+  DEF(jerk,                   double, "m/s³",  1, 0,-3, 0, 0, 0, 0, 0);
+  DEF(force,                  double, "N",     1, 1,-2, 0, 0, 0, 0, 0);
+  DEF(energy,                 double, "Nm",    2, 1,-2, 0, 0, 0, 0, 0);
+  DEF(impulse,                double, "kg*m/s",1, 1,-1, 0, 0, 0, 0, 0);
+  DEF(pressure,               double, "Pa",   -1, 1,-2, 0, 0, 0, 0, 0);
+  DEF(power,                  double, "W",     2, 1,-3, 0, 0, 0, 0, 0);
+  DEF(power_intensity,        double, "W/m²",  0, 1,-3, 0, 0, 0, 0, 0);
+  DEF(density,                double, "kg/m³",-3, 1, 0, 0, 0, 0, 0, 0);
+  DEF(potential,              double, "V",     2, 1,-3, 0,-1, 0, 0, 0);
+  DEF(resistance,             double, "Ω",     2, 1,-3, 0,-2, 0, 0, 0);
+  DEF(charge,                 double, "As",    0, 0, 1, 0, 1, 0, 0, 0);
+  DEF(mass_per_area,          double, "kg/m²",-2, 1, 0, 0, 0, 0, 0, 0);
+  DEF(mass_per_power,         double, "kg/W", -2, 0, 3, 0, 0, 0, 0, 0);
+  DEF(specific_energy,        double, "J/kg",  2, 0,-2, 0, 0, 0, 0, 0);
+  DEF(energy_per_mol,         double, "J/mol", 2, 1,-2, 0, 0, 1, 0, 0);
+  DEF(volume_per_time_squared,double, "m³/s²", 3, 0,-2, 0, 0, 0, 0, 0);
+  DEF(per_length,             double, "/m",   -1, 0, 0, 0, 0, 0, 0, 0);
+  DEF(per_area,               double, "/m²",  -2, 0, 0, 0, 0, 0, 0, 0);
+  DEF(per_volume,             double, "/m³",  -3, 0, 0, 0, 0, 0, 0, 0);
+  DEF(frequency,              double, "Hz",    0, 0,-1, 0, 0, 0, 0, 0);
+  DEF(per_substance,          double, "/mol",  0, 0, 0, 0, 0,-1, 0, 0);
+  DEF(data_speed,             double, "bit/s", 0, 0,-1, 0, 0, 0, 0, 1);
+  DEF(data_per_area,          double,"bit/m²",-2, 0, 0, 0, 0, 0, 0, 1);
+  DEF(data_per_volume,        double,"bit/m³",-3, 0, 0, 0, 0, 0, 0, 1);
 
   // Dimensionless Datatypes
   // -----------------------

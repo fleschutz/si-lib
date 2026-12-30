@@ -8,13 +8,14 @@
 #include <cmath>
 
 namespace si {
-	typedef double SIdouble; ///< internal datatype to hold the qty's numerical value 
+	typedef double SIdouble; ///< internal datatype to hold the quantity's numerical value 
 	namespace detail {
 		// the dimensions of a physical quantity, specified by it's dimensional exponents.
 		template <int exp1, int exp2, int exp3, int exp4, int exp5, int exp6, int exp7, int exp8>
 		struct dimension {
 			static constexpr int length = exp1, mass = exp2, time = exp3, temperature = exp4,
 					     current = exp5, substance = exp6, luminous = exp7, data = exp8;
+			const char* baseUnit = "m";
 		};
 
 		template <int Value>
