@@ -10,12 +10,9 @@
 namespace si {
 	typedef double SIdouble; ///< internal datatype to hold the quantity's numerical value 
 	namespace internal {
-		// the dimensions of a physical quantity, specified by it's dimensional exponents.
 		template <int exp1, int exp2, int exp3, int exp4, int exp5, int exp6, int exp7, int exp8>
-		struct dimension {
-			static constexpr int length = exp1, mass = exp2, time = exp3, temperature = exp4,
-					     current = exp5, substance = exp6, luminous = exp7, data = exp8;
-			const char* baseUnit = "m";
+		struct dimension { // the dimensional exponents of a physical quantity
+			static constexpr int e1 = exp1, e2 = exp2, e3 = exp3, e4 = exp4, e5 = exp5, e6 = exp6, e7 = exp7, e8 = exp8;
 		};
 
 		template <int Value>
@@ -48,14 +45,7 @@ namespace si {
 		template <class T>
 		inline constexpr bool is_dimensionless_v = std::is_same_v<dimensionless, dimension_of_t<T>>;
 
-#define DIM_OP(op_) dimension<Lhs::length op_ Rhs::length,           \
-                              Lhs::mass op_ Rhs::mass,               \
-                              Lhs::time op_ Rhs::time,               \
-                              Lhs::temperature op_ Rhs::temperature, \
-                              Lhs::current op_ Rhs::current,         \
-                              Lhs::substance op_ Rhs::substance,     \
-                              Lhs::luminous op_ Rhs::luminous,       \
-                              Lhs::data op_ Rhs::data>
+#define DIM_OP(op_) dimension<Lhs::e1 op_ Rhs::e1, Lhs::e2 op_ Rhs::e2, Lhs::e3 op_ Rhs::e3, Lhs::e4 op_ Rhs::e4, Lhs::e5 op_ Rhs::e5, Lhs::e6 op_ Rhs::e6, Lhs::e7 op_ Rhs::e7, Lhs::e8 op_ Rhs::e8>
 
 		template <class Lhs, class Rhs> using _dim_add = DIM_OP(+);
 		template <class Lhs, class Rhs> using add_dim = _dim_add <dimension_of_t<Lhs>, dimension_of_t<Rhs>>;
