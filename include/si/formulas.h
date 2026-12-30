@@ -466,11 +466,10 @@ namespace si {
 
 	// Gravitation
 	// -----------
-
-	/// @brief Computes the gravitational potential energy of a mass (m) at height (h) based on gravity (e.g. on Earth).
-	DEF energy gravitational_potential_energy_formula(mass m, length h, acceleration gravity)
+	/// @brief Computes the gravitational force from body mass (M) and distance from its center (r).
+	DEF acceleration gravitational_field_formula(mass M, length r)
 	{
-		return m * h * gravity;
+		return (constant::G * M) / square(r);
 	}
 
 	/// @brief Computes the attractive force between two bodies of masses (m1) and (m2) with distance (d) between their centres of mass.
@@ -566,10 +565,16 @@ namespace si {
 	// Astrophysics
 	// ------------
 
-	/// @brief Computes the Schwarzschild radius of a black hole from it's mass (M).
+	/// @brief Computes the Schwarzschild radius of a black hole from it's body mass (M).
 	DEF length Schwarzschild_radius_formula(mass M)
 	{
-		return (2.0 * constant::G * M) / square(constant::c);
+		return (2. * constant::G * M) / square(constant::c);
+	}
+
+	/// @brief Computes the apparent brightness in W/m² from luminosity (L) and distance (d).
+	DEF auto luminosity_formula(power L, length d)
+	{
+		return L / (4 * constant::pi * square(d));
 	}
 
 	// Various
