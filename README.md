@@ -11,7 +11,7 @@ Apply physics in C++ correct, precise, and convenient by using [si-lib](https://
 - **Support** for units in SI, Imperial, US, digital, astronomical, historical, and user-defined.
 - **Modern C++ 17:** header-only, light-weight (133KB), own namespace, no external dependencies.
 - **Cross-platform** support for Linux (clang/gcc, x86/arm) and Windows (VS2017-VS2026).
-- **Excellent** readability and with 300+ literals, 70+ constants, 90+ formulas, and 10+ datasets.
+- **Excellent** readability and with 300+ literals, 70+ constants, 100+ formulas, and 10+ datasets.
 
 
 🔎 Code Sample
@@ -36,7 +36,7 @@ int main() {   using namespace si;
 | Units                 | [<si/units.h>](include/si/units.h)             | *kilograms*                               | 
 | User-defined literals | [<si/literals.h>](include/si/literals.h)       | *1_kg*                                    | 
 | Constants             | [<si/constants.h>](include/si/constants.h)     | *constant::speed_of_light*                | 
-| Formulas              | [<si/formulas.h>](include/si/formulas.h)       | *hypotenuse_formula()*                    | 
+| Formulas              | [<si/formulas.h>](include/si/formulas.h)       | *power_formula()*                         | 
 | Conversions           | [<si/conversions.h>](include/si/conversions.h) | *to_string()*                             | 
 | Unit tests            | [<si/tests.h>](include/si/tests.h)             | *static_assert(1_kg == 1000_g);*          | 
 | Examples              | 📂[examples](examples/)                        | [sandbox.cpp](examples/sandbox.cpp) & [program output](examples/program_output.txt) | 

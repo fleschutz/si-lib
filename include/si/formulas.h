@@ -1,6 +1,6 @@
 /// @file     <si/formulas.h>
-/// @brief    Defines 90+ formulas for physics and math, e.g. si::hypotenuse_formula()
-/// @details  Topics are: Math 2D/3D, Kinematics, Gravitation, Electricity & Magnetism, Astrophysics, Various, and References.
+/// @brief    Defines 100+ formulas for math and physics, e.g. si::power_formula()
+/// @details  Topics are: Math 2D/3D, Kinematics, Dynamics & Forces, Momentum & Impulse, Energy,Work & Power, Rotational Motion, Gravitation, Electricity & Magnetism, Astrophysics, Various, and References.
 
 #pragma once
 #include <si/constants.h>
@@ -225,6 +225,12 @@ namespace si {
 		return (square(v1) - square(v0)) / (2.0 * d);
 	}
 
+	/// @brief Computes the G-force from change in velocity (delta_v), time interval (t), and gravity (g).
+	DEF dimensionless g_force_formula(velocity delta_v, time t, acceleration g = constant::g_n)
+	{
+		return delta_v / (t * g);
+	}
+
 	/// @brief Computes the braking distance from initial speed (v0) to target speed (v1) with deceleration (d).
 	DEF length braking_distance_formula(velocity v0, velocity v1, acceleration d)
 	{
@@ -308,6 +314,30 @@ namespace si {
 		return 0.5 * p * square(v) * C_d * A;
 	}
 
+	/// @brief Computes the terminal velocity (max speed attainable) from mass (m) of falling object, gravity (g) acceleration, fluid density (p), drag coefficient (C_d), and projected area (A).
+	DEF velocity terminal_velocity_formula(mass m, acceleration g, density p, double C_d, area A)
+	{
+		return sqrt( (2. * m * g) / (p * C_d * A) ); 
+	}
+
+	/// @brief Computes the bank angle from velocity (v) in curve, turn radius (r), and gravity (g).
+	DEF angle banked_curve_angle_formula(velocity v, length r, acceleration g = constant::g_n)
+	{
+		return arctan( square(v) / (r * g) );
+	}
+
+	/// @brief Computes the turn radius from velocity (v) in curve, bank angle (a), and gravity (g).
+	DEF length banked_curve_angle_formula(velocity v, angle a, acceleration g = constant::g_n)
+	{
+		return square(v) / (g * tan(a));
+	}
+
+	/// @brief Computes the velocity in curve from turn radius (r), bank angle (a), and gravity (g).
+	DEF velocity banked_curve_angle_formula(length r, angle a, acceleration g = constant::g_n)
+	{
+		return sqrt( r * g * tan(a) );
+	}
+
 	// Momentum & Impulse
 	// ------------------
 
@@ -326,11 +356,20 @@ namespace si {
 		return 0.5 * m * square(v);
 	}
 
+	/// @brief Computes the gravitational potential energy of an object of mass (m), at height (h), and gravity (g).
+	DEF energy gravitational_PE_formula(mass m, length h, acceleration g = constant::g_n)
+	{
+		return m * g * h;
+	}
+
+	/// @brief Computes the power from force (F) and velocity (v).
+	DEF power power_formula(force F, velocity v)
+	{
+		return F * v;
+	}
+
 	// Rotational Motion
 	// -----------------
-
-	// Formulas for Vehicles
-	// ---------------------
 
 	/// @brief Computes the revolutions per minute (RPM) from velocity (v) and wheel radius (r).
 	DEF dimensionless wheel_rpm_formula(velocity v, length r)
@@ -348,12 +387,6 @@ namespace si {
 	DEF length turning_radius_of_vehicle_formula(length wheelbase, angle steering_angle, length tire_width)
 	{
 		return wheelbase / sin(steering_angle) + tire_width / 2.0;
-	}
-
-	/// @brief Computes the G-force when accelerating from v0 to v1 within the given time.
-	DEF dimensionless acceleration_g_force_formula(velocity v0, velocity v1, time t)
-	{
-		return (v1 - v0) / (t * constant::g_n);
 	}
 
 	// Formulas for Aircraft
@@ -429,12 +462,6 @@ namespace si {
 	DEF velocity climb_rate_formula(velocity GS, angle a)
 	{
 		return sin(a) * GS;
-	}
-
-	/// @brief Computes the turn radius from ground speed (GS) and bank angle (a).
-	DEF length aircraft_turn_radius_formula(velocity GS, angle a)
-	{
-		return square(GS) / (constant::g_n * tan(a));
 	}
 
 	// Gravitation
