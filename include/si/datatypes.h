@@ -34,7 +34,7 @@ namespace si {
   DEF(jerk,                   double, "m/s³",  1, 0,-3, 0, 0, 0, 0, 0);
   DEF(force,                  double, "N",     1, 1,-2, 0, 0, 0, 0, 0);
   DEF(energy,                 double, "Nm",    2, 1,-2, 0, 0, 0, 0, 0);
-  DEF(impulse,                double, "kg*m/s",1, 1,-1, 0, 0, 0, 0, 0);
+  DEF(impulse,                double, "kg·m/s",1, 1,-1, 0, 0, 0, 0, 0);
   DEF(pressure,               double, "Pa",   -1, 1,-2, 0, 0, 0, 0, 0);
   DEF(power,                  double, "W",     2, 1,-3, 0, 0, 0, 0, 0);
   DEF(power_intensity,        double, "W/m²",  0, 1,-3, 0, 0, 0, 0, 0);
