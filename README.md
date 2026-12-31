@@ -46,7 +46,7 @@ int main() {   using namespace si;
 
 💡 Q & A
 ---------
-**Why *si-lib*?** It's the International System of Units in software. And working with quantities *(=a number AND a unit)* is more safe, more readable, more intuitive, and better visualized in debugging.
+**Why *si-lib*?** It's the International System of Units in software. Furthermore, working with quantities *(=a number AND a unit)* is more safe, more readable, more intuitive, and better visualized in debugging.
 
 **What are use cases?** Applied physics and math in simulations, simulators, scientific calculations, games, etc.
 
