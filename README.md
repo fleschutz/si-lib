@@ -64,7 +64,7 @@ int main() {   using namespace si;
 
 **Where to find infos to the formulas?** A good source is: [https://physicsformulas.net/physics-formula-sheet.html](https://physicsformulas.net/physics-formula-sheet.html).
 
-**Where are the list of references?** Please find references always at the end of each source code file.
+**Where are the list of references?** References are listed at the end of each header file.
 
 
 🤝 Contributing
