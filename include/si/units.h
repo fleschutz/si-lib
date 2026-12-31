@@ -110,30 +110,30 @@ namespace si {
 
   // Imperial Units
   // --------------
-  DEF pounds          = unit<mass, 45359237,100000000>();
-  DEF ounces          = unit<mass, 45359237,1600000000>();
-  DEF feet            = unit<length, 3048,10000>();
-  DEF nautical_miles  = unit<length, 1852>();
-  DEF inches          = unit<length, 254,10000>();
-  DEF statute_miles   = unit<length, 1609344,1000>();
-  DEF fahrenheit      = internal::unit<internal::temperature_dimension, internal::tag_fahrenheit>();
-  DEF miles_per_h     = statute_miles / hours;
-  DEF knots           = nautical_miles / hours;
+  DEF pounds         = unit<mass, 45359237,100000000>();
+  DEF ounces         = unit<mass, 45359237,1600000000>();
+  DEF feet           = unit<length, 3048,10000>();
+  DEF nautical_miles = unit<length, 1852>();
+  DEF inches         = unit<length, 254,10000>();
+  DEF statute_miles  = unit<length, 1609344,1000>();
+  DEF fahrenheit     = internal::unit<internal::temperature_dim, internal::tag_fahrenheit>();
+  DEF miles_per_h    = statute_miles / hours;
+  DEF knots          = nautical_miles / hours;
 
   // Units of Information
   // --------------------
-  DEF bits              = unit<information>();
-  DEF bits_per_s        = bits / seconds;
-  DEF bits_per_m2       = bits / (meters * meters);
-  DEF bits_per_m3       = bits / (meters * meters * meters);
-  DEF bytes             = unit<information, 8>();
-  DEF bytes_per_s       = bytes / seconds;
-  DEF bytes_per_cm2     = bytes / (centimeters * centimeters);
-  DEF bytes_per_cm3     = bytes / (centimeters * centimeters * centimeters);
+  DEF bits           = unit<data_size>();
+  DEF bits_per_s     = bits / seconds;
+  DEF bits_per_m2    = bits / (meters * meters);
+  DEF bits_per_m3    = bits / (meters * meters * meters);
+  DEF bytes          = unit<data_size, 8>();
+  DEF bytes_per_s    = bytes / seconds;
+  DEF bytes_per_cm2  = bytes / (centimeters * centimeters);
+  DEF bytes_per_cm3  = bytes / (centimeters * centimeters * centimeters);
 
   // Various Units
   // -------------
-  DEF celsius           = internal::unit<internal::temperature_dimension, internal::tag_celsius>();
+  DEF celsius        = internal::unit<internal::temperature_dim, internal::tag_celsius>();
   typedef angle radians;
 
   // Comparison-based Functions

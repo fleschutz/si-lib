@@ -10,13 +10,13 @@
 namespace si {
 	typedef double SIdouble; ///< internal datatype to hold the quantity's numerical value 
 	namespace internal {
-		template <int exp1, int exp2, int exp3, int exp4, int exp5, int exp6, int exp7, int exp8>
+		template <int exp1, int exp2, int exp3, int exp4, int exp5, int exp6, int exp7, int exp8, int exp9>
 		struct dimension { // the dimensional exponents of a physical quantity
-			static constexpr int e1 = exp1, e2 = exp2, e3 = exp3, e4 = exp4, e5 = exp5, e6 = exp6, e7 = exp7, e8 = exp8;
+			static constexpr int e1 = exp1, e2 = exp2, e3 = exp3, e4 = exp4, e5 = exp5, e6 = exp6, e7 = exp7, e8 = exp8, e9 = exp9;
 		};
 
 		template <int Value>
-		using value_dimension = dimension<Value, Value, Value, Value, Value, Value, Value, Value>;
+		using value_dimension = dimension<Value, Value, Value, Value, Value, Value, Value, Value, Value>;
 
 		using dimensionless = value_dimension<0>; // dimensionless datatype with zero dimensions
 
@@ -28,9 +28,9 @@ namespace si {
 		template <class T>
 		struct dimension_of { using type = dimensionless; };
 
-		template <int exp1, int exp2, int exp3, int exp4, int exp5, int exp6, int exp7, int exp8>
-		struct dimension_of<dimension<exp1, exp2, exp3, exp4, exp5, exp6, exp7, exp8>> {
-			using type = dimension<exp1, exp2, exp3, exp4, exp5, exp6, exp7, exp8>;
+		template <int e1, int e2, int e3, int e4, int e5, int e6, int e7, int e8, int e9>
+		struct dimension_of<dimension<e1, e2, e3, e4, e5, e6, e7, e8, e9>> {
+			using type = dimension<e1, e2, e3, e4, e5, e6, e7, e8, e9>;
 		};
 
 		template <class Dim, class T>
@@ -45,7 +45,7 @@ namespace si {
 		template <class T>
 		inline constexpr bool is_dimensionless_v = std::is_same_v<dimensionless, dimension_of_t<T>>;
 
-#define DIM_OP(op_) dimension<Lhs::e1 op_ Rhs::e1, Lhs::e2 op_ Rhs::e2, Lhs::e3 op_ Rhs::e3, Lhs::e4 op_ Rhs::e4, Lhs::e5 op_ Rhs::e5, Lhs::e6 op_ Rhs::e6, Lhs::e7 op_ Rhs::e7, Lhs::e8 op_ Rhs::e8>
+#define DIM_OP(op_) dimension<Lhs::e1 op_ Rhs::e1, Lhs::e2 op_ Rhs::e2, Lhs::e3 op_ Rhs::e3, Lhs::e4 op_ Rhs::e4, Lhs::e5 op_ Rhs::e5, Lhs::e6 op_ Rhs::e6, Lhs::e7 op_ Rhs::e7, Lhs::e8 op_ Rhs::e8, Lhs::e9 op_ Rhs::e9>
 
 		template <class Lhs, class Rhs> using _dim_add = DIM_OP(+);
 		template <class Lhs, class Rhs> using add_dim = _dim_add <dimension_of_t<Lhs>, dimension_of_t<Rhs>>;

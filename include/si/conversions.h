@@ -313,7 +313,7 @@ namespace si {
 	}
 
 	/// @brief Converts the given data size (n) into a string using SI units, e.g. "1.2 MB".
-	DEF std::string to_string(information n, const char* fmt = to_string_format) {
+	DEF std::string to_string(data_size n, const char* fmt = to_string_format) {
 		if (n <= -1_QB || n >= 1_QB)        return _to(fmt, n / 1_QB, "QB");
 		if (n <= -1_RB || n >= 1_RB)        return _to(fmt, n / 1_RB, "RB");
 		if (n <= -1_YB || n >= 1_YB)        return _to(fmt, n / 1_YB, "YB");
@@ -424,7 +424,7 @@ namespace si {
 	}
 
 	/// @brief Returns a data size equivalent as string.
-	DEF std::string to_equivalent(information n, const char* fmt = to_equivalent_format) {
+	DEF std::string to_equivalent(data_size n, const char* fmt = to_equivalent_format) {
 		if (n <= -1_PiB || n >= 1_PiB) return _to(fmt, n / 1_PiB, "PiB");
 		if (n <= -1_TiB || n >= 1_TiB) return _to(fmt, n / 1_TiB, "TiB");
 		if (n <= -1_GiB || n >= 1_GiB) return _to(fmt, n / 1_GiB, "GiB");
@@ -454,7 +454,7 @@ namespace si {
 	DEF auto to_scientific(current n, const char* f=to_scientific_format) {return _sc(f, value(n),"A");}
 	DEF auto to_scientific(substance n, const char* f=to_scientific_format) {return _sc(f, value(n),"mol");}
 	DEF auto to_scientific(luminous_intensity n, const char* f=to_scientific_format) {return _sc(f,value(n),"cd");}
-	DEF auto to_scientific(information n, const char* f=to_scientific_format) {return _sc(f,value(n),"bit");}
+	DEF auto to_scientific(data_size n, const char* f=to_scientific_format) {return _sc(f,value(n),"bit");}
 	// derived datatypes...
 	DEF auto to_scientific(area n, const char* f=to_scientific_format) { return _sc(f, value(n),"m²");}
 	DEF auto to_scientific(volume n, const char* f=to_scientific_format) { return _sc(f, value(n),"m³");}
@@ -498,7 +498,7 @@ namespace si {
 	inline std::ostream& operator<<(std::ostream& o, mass n) { return o << to_string(n); }
 	inline std::ostream& operator<<(std::ostream& o, temperature n) { return o << to_string(n); }
 	inline std::ostream& operator<<(std::ostream& o, current n) { return o << to_string(n); }
-	inline std::ostream& operator<<(std::ostream& o, information n) { return o << to_string(n); }
+	inline std::ostream& operator<<(std::ostream& o, data_size n) { return o << to_string(n); }
 
 	inline std::ostream& operator<<(std::ostream& o, area n) { return o << to_string(n); }
 	inline std::ostream& operator<<(std::ostream& o, per_area n) { return o << to_string(n); }
