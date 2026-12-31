@@ -5,7 +5,7 @@ Physical Quantities and Units in C++
 Apply physics in C++ correct, precise, and convenient by using [si-lib](https://fleschutz.github.io/si-lib/)'s physical quantities. **Features are:** 
 
 - **Type-safety** for datatypes, constants, formulas, and literals (e.g. mass + length = error).
-- **Test-safety** based on 300+ unit tests, executed at compile-time and on each commit.
+- **Test-safety** based on 300+ unit tests, executed at compile-time and on each commit by GitHub Actions.
 - **Top precision**: 64-bit floating point, CODATA 2022 constants, and calculations on SI base values only.
 - **Full speed:** no runtime overhead and conversions at compile-time.
 - **Support** for units in SI, Imperial, US, digital, astronomical, historical, and user-defined.
