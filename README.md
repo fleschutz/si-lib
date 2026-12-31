@@ -62,6 +62,8 @@ int main() {   using namespace si;
 
 **What are numbers like 1.2e3?** It's the scientific notation in C/C++ for 1.2 x 10³, the letter 'e' or 'E' represents the 'times 10 to the power of' part.
 
+**Where to find infos to the formulas?** A good source is: [https://physicsformulas.net/physics-formula-sheet.html](https://physicsformulas.net/physics-formula-sheet.html).
+
 **Where are the list of references?** Please find references always at the end of each source code file.
 
 
