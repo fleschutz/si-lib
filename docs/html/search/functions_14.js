@@ -1,7 +1,7 @@
 var searchData=
 [
-  ['value_0',['value',['../namespacesi_1_1detail.html#ae394446c591542cd9740f1e215585bdc',1,'si::detail::value(const T &amp;x)'],['../namespacesi_1_1detail.html#a479a9c29a7f51c4179e6d684828722c1',1,'si::detail::value(zero_t)']]],
-  ['value2_1',['value2',['../namespacesi_1_1detail.html#a2992111ef450d666abd38826c0a150fe',1,'si::detail::value2(T &amp;&amp;x, U)'],['../namespacesi_1_1detail.html#aaf6fa2d7f122e5e0c695c01df7252e3d',1,'si::detail::value2(zero_t, const U &amp;other)']]],
+  ['value_0',['value',['../namespacesi_1_1internal.html#a7eb706327c0bab387a14b11b9024e70b',1,'si::internal::value(const T &amp;x)'],['../namespacesi_1_1internal.html#afe910d3c99eeb8b10322a8ad3db2f5d9',1,'si::internal::value(zero_t)']]],
+  ['value2_1',['value2',['../namespacesi_1_1internal.html#aa8345a0da7c24147c22cb890dcb6f319',1,'si::internal::value2(T &amp;&amp;x, U)'],['../namespacesi_1_1internal.html#ade0c59b906e2ff2f6faeba01ccf82647',1,'si::internal::value2(zero_t, const U &amp;other)']]],
   ['vertical_5fheight_5fformula_2',['vertical_height_formula',['../namespacesi.html#aac1e2af449085632d1d94eb8204a2726',1,'si']]],
   ['vertical_5fspeed_5fformula_3',['vertical_speed_formula',['../namespacesi.html#a009b96f09060b4f3c72677803af3f727',1,'si']]],
   ['volume_5fformula_4',['volume_formula',['../namespacesi.html#a6970805a52efdc034e2bccd132ce7e85',1,'si']]],

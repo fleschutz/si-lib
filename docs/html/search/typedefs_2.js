@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['common_5fdimension_0',['common_dimension',['../namespacesi_1_1detail.html#a46d94f2ed916db86f07550c8555d9009',1,'si::detail']]]
+  ['common_5fdimension_0',['common_dimension',['../namespacesi_1_1internal.html#a13ed5e25337663f79d2bc01f5439b09b',1,'si::internal']]]
 ];

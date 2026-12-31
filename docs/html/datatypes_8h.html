@@ -93,7 +93,7 @@ $(function(){initNavTree('datatypes_8h.html','',''); });
 </div><!--header-->
 <div class="contents">
 
-<p>Defines the fundamental datatypes, e.g. si::length.  
+<p>Defines the fundamental datatypes, e.g. si::mass.  
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &lt;<a class="el" href="internal_8h_source.html">si/internal.h</a>&gt;</code><br />
 </div>
@@ -105,7 +105,7 @@ Namespaces</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
 Macros</h2></td></tr>
-<tr class="memitem:ac59431e8f28f5de6d3331b5641e55230" id="r_ac59431e8f28f5de6d3331b5641e55230"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac59431e8f28f5de6d3331b5641e55230">DEF</a>(_name,  _exp1,  _exp2,  _exp3,  _exp4,  _exp5,  _exp6,  _exp7,  _exp8,  _baseUnit)</td></tr>
+<tr class="memitem:a67a1760edca3f1f71b3f35a0b2c38302" id="r_a67a1760edca3f1f71b3f35a0b2c38302"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a67a1760edca3f1f71b3f35a0b2c38302">DEF</a>(_name,  _type,  _baseUnit,  _e1,  _e2,  _e3,  _e4,  _e5,  _e6,  _e7,  _e8,  _e9)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
@@ -114,50 +114,51 @@ Typedefs</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a67474846eca0abbe26800f3c976e57ae" id="r_a67474846eca0abbe26800f3c976e57ae"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a67474846eca0abbe26800f3c976e57ae">si::DEF</a> (length, 1, 0, 0, 0, 0, 0, 0, 0, &quot;m&quot;)</td></tr>
-<tr class="memitem:abc35acce5c32f179d2f2e0bb8b66c76d" id="r_abc35acce5c32f179d2f2e0bb8b66c76d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#abc35acce5c32f179d2f2e0bb8b66c76d">si::DEF</a> (mass, 0, 1, 0, 0, 0, 0, 0, 0, &quot;kg&quot;)</td></tr>
-<tr class="memitem:af33aa5bb3ed2fa3efe9521b83709cebf" id="r_af33aa5bb3ed2fa3efe9521b83709cebf"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#af33aa5bb3ed2fa3efe9521b83709cebf">si::DEF</a> (time, 0, 0, 1, 0, 0, 0, 0, 0, &quot;s&quot;)</td></tr>
-<tr class="memitem:ab9e6923b8cc75a5ade7f497850e18029" id="r_ab9e6923b8cc75a5ade7f497850e18029"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#ab9e6923b8cc75a5ade7f497850e18029">si::DEF</a> (temperature, 0, 0, 0, 1, 0, 0, 0, 0, &quot;K&quot;)</td></tr>
-<tr class="memitem:a890a6d79c7931b540075898033b6eac2" id="r_a890a6d79c7931b540075898033b6eac2"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a890a6d79c7931b540075898033b6eac2">si::DEF</a> (current, 0, 0, 0, 0, 1, 0, 0, 0, &quot;A&quot;)</td></tr>
-<tr class="memitem:ac07953e8455df33b82f9490462c5d0e1" id="r_ac07953e8455df33b82f9490462c5d0e1"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#ac07953e8455df33b82f9490462c5d0e1">si::DEF</a> (substance, 0, 0, 0, 0, 0, 1, 0, 0, &quot;mol&quot;)</td></tr>
-<tr class="memitem:a07b2bfe551dae1e85e289873d4aa084a" id="r_a07b2bfe551dae1e85e289873d4aa084a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a07b2bfe551dae1e85e289873d4aa084a">si::DEF</a> (luminous_intensity, 0, 0, 0, 0, 0, 0, 1, 0, &quot;Cd&quot;)</td></tr>
-<tr class="memitem:a4f0cc1829de7c0484d08bf563597606a" id="r_a4f0cc1829de7c0484d08bf563597606a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a4f0cc1829de7c0484d08bf563597606a">si::DEF</a> (information, 0, 0, 0, 0, 0, 0, 0, 1, &quot;bit&quot;)</td></tr>
-<tr class="memitem:a87b9cd188e869b9816cecb9fd7f2da50" id="r_a87b9cd188e869b9816cecb9fd7f2da50"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a87b9cd188e869b9816cecb9fd7f2da50">si::DEF</a> (area, 2, 0, 0, 0, 0, 0, 0, 0, &quot;m²&quot;)</td></tr>
-<tr class="memitem:a463d93342a054b0db40e1e5bab289fb4" id="r_a463d93342a054b0db40e1e5bab289fb4"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a463d93342a054b0db40e1e5bab289fb4">si::DEF</a> (volume, 3, 0, 0, 0, 0, 0, 0, 0, &quot;m³&quot;)</td></tr>
-<tr class="memitem:a51164c6909873abdf22adccd68a1b11c" id="r_a51164c6909873abdf22adccd68a1b11c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a51164c6909873abdf22adccd68a1b11c">si::DEF</a> (velocity, 1, 0,-1, 0, 0, 0, 0, 0, &quot;m/s&quot;)</td></tr>
-<tr class="memitem:a8cafbb9d511b3aae5abb5bca47db0b00" id="r_a8cafbb9d511b3aae5abb5bca47db0b00"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a8cafbb9d511b3aae5abb5bca47db0b00">si::DEF</a> (acceleration, 1, 0,-2, 0, 0, 0, 0, 0, &quot;m/s²&quot;)</td></tr>
-<tr class="memitem:a79d334e35d8b14a9808e0e77799be46c" id="r_a79d334e35d8b14a9808e0e77799be46c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a79d334e35d8b14a9808e0e77799be46c">si::DEF</a> (jerk, 1, 0,-3, 0, 0, 0, 0, 0, &quot;m/s³&quot;)</td></tr>
-<tr class="memitem:a05e830296e504834ebd14cff828ef22c" id="r_a05e830296e504834ebd14cff828ef22c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a05e830296e504834ebd14cff828ef22c">si::DEF</a> (force, 1, 1,-2, 0, 0, 0, 0, 0, &quot;N&quot;)</td></tr>
-<tr class="memitem:a2a2d84ab4f65a5f4e2c38eefbc3a4fad" id="r_a2a2d84ab4f65a5f4e2c38eefbc3a4fad"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a2a2d84ab4f65a5f4e2c38eefbc3a4fad">si::DEF</a> (energy, 2, 1,-2, 0, 0, 0, 0, 0, &quot;Nm&quot;)</td></tr>
-<tr class="memitem:a841cf2e3c265392efbf40cf1615e1c56" id="r_a841cf2e3c265392efbf40cf1615e1c56"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a841cf2e3c265392efbf40cf1615e1c56">si::DEF</a> (impulse, 1, 1,-1, 0, 0, 0, 0, 0, &quot;kg*m/s&quot;)</td></tr>
-<tr class="memitem:a076f26861331bdf26d4b81c6c6de2933" id="r_a076f26861331bdf26d4b81c6c6de2933"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a076f26861331bdf26d4b81c6c6de2933">si::DEF</a> (pressure, -1, 1,-2, 0, 0, 0, 0, 0, &quot;Pa&quot;)</td></tr>
-<tr class="memitem:afcf13078f227bcb6d999f3fe76ddafad" id="r_afcf13078f227bcb6d999f3fe76ddafad"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#afcf13078f227bcb6d999f3fe76ddafad">si::DEF</a> (power, 2, 1,-3, 0, 0, 0, 0, 0, &quot;W&quot;)</td></tr>
-<tr class="memitem:a4ce4ae4c91fe1cdfaa6eea7bf02e364b" id="r_a4ce4ae4c91fe1cdfaa6eea7bf02e364b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a4ce4ae4c91fe1cdfaa6eea7bf02e364b">si::DEF</a> (power_intensity, 0, 1,-3, 0, 0, 0, 0, 0, &quot;W/m²&quot;)</td></tr>
-<tr class="memitem:a01072a31ae4f14365d0d640e9f472a92" id="r_a01072a31ae4f14365d0d640e9f472a92"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a01072a31ae4f14365d0d640e9f472a92">si::DEF</a> (density, -3, 1, 0, 0, 0, 0, 0, 0, &quot;kg/m³&quot;)</td></tr>
-<tr class="memitem:ab88e9ca106aa8621e619bc3f8340d22a" id="r_ab88e9ca106aa8621e619bc3f8340d22a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#ab88e9ca106aa8621e619bc3f8340d22a">si::DEF</a> (potential, 2, 1,-3, 0,-1, 0, 0, 0, &quot;V&quot;)</td></tr>
-<tr class="memitem:a0819eee4a525f82332d07118df547a30" id="r_a0819eee4a525f82332d07118df547a30"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a0819eee4a525f82332d07118df547a30">si::DEF</a> (resistance, 2, 1,-3, 0,-2, 0, 0, 0, &quot;Ω&quot;)</td></tr>
-<tr class="memitem:a74cb621f3c33875fdbcdb0d350da43d4" id="r_a74cb621f3c33875fdbcdb0d350da43d4"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a74cb621f3c33875fdbcdb0d350da43d4">si::DEF</a> (charge, 0, 0, 1, 0, 1, 0, 0, 0, &quot;As&quot;)</td></tr>
-<tr class="memitem:a72966f6f493488cacec37a463b2e535e" id="r_a72966f6f493488cacec37a463b2e535e"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a72966f6f493488cacec37a463b2e535e">si::DEF</a> (mass_per_area, -2, 1, 0, 0, 0, 0, 0, 0, &quot;kg/m²&quot;)</td></tr>
-<tr class="memitem:a45c39629357a82c77d3df31ea9f7bcbb" id="r_a45c39629357a82c77d3df31ea9f7bcbb"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a45c39629357a82c77d3df31ea9f7bcbb">si::DEF</a> (mass_per_power, -2, 0, 3, 0, 0, 0, 0, 0, &quot;kg/W&quot;)</td></tr>
-<tr class="memitem:a0042d238a6aee1d2753f03ad57d6f53b" id="r_a0042d238a6aee1d2753f03ad57d6f53b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a0042d238a6aee1d2753f03ad57d6f53b">si::DEF</a> (specific_energy, 2, 0,-2, 0, 0, 0, 0, 0, &quot;J/kg&quot;)</td></tr>
-<tr class="memitem:a2ee1973a0f99d9208a768247f11fdc0f" id="r_a2ee1973a0f99d9208a768247f11fdc0f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a2ee1973a0f99d9208a768247f11fdc0f">si::DEF</a> (energy_per_mol, 2, 1,-2, 0, 0, 1, 0, 0, &quot;J/mol&quot;)</td></tr>
-<tr class="memitem:a7b9569fbc46d89a71894beebf51725b7" id="r_a7b9569fbc46d89a71894beebf51725b7"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a7b9569fbc46d89a71894beebf51725b7">si::DEF</a> (volume_per_time_squared, 3, 0,-2, 0, 0, 0, 0, 0, &quot;m³/s²&quot;)</td></tr>
-<tr class="memitem:ae2020cae492e959d7c92bbd1cd829373" id="r_ae2020cae492e959d7c92bbd1cd829373"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#ae2020cae492e959d7c92bbd1cd829373">si::DEF</a> (per_length, -1, 0, 0, 0, 0, 0, 0, 0, &quot;per m&quot;)</td></tr>
-<tr class="memitem:af19c7e3c2dda6150b4279f96bd45291d" id="r_af19c7e3c2dda6150b4279f96bd45291d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#af19c7e3c2dda6150b4279f96bd45291d">si::DEF</a> (per_area, -2, 0, 0, 0, 0, 0, 0, 0, &quot;per m²&quot;)</td></tr>
-<tr class="memitem:a8d14a1edbf92f3d8b87d3bde712861fb" id="r_a8d14a1edbf92f3d8b87d3bde712861fb"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a8d14a1edbf92f3d8b87d3bde712861fb">si::DEF</a> (per_volume, -3, 0, 0, 0, 0, 0, 0, 0, &quot;per m³&quot;)</td></tr>
-<tr class="memitem:a58de8727bc01a68c1ca388f1aed938f4" id="r_a58de8727bc01a68c1ca388f1aed938f4"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a58de8727bc01a68c1ca388f1aed938f4">si::DEF</a> (frequency, 0, 0,-1, 0, 0, 0, 0, 0, &quot;Hz&quot;)</td></tr>
-<tr class="memitem:a18bec4838e58ef0ee0f0ec04df86740a" id="r_a18bec4838e58ef0ee0f0ec04df86740a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a18bec4838e58ef0ee0f0ec04df86740a">si::DEF</a> (per_substance, 0, 0, 0, 0, 0,-1, 0, 0, &quot;per mol&quot;)</td></tr>
-<tr class="memitem:acd12125f7a78b0433fd4558932f03f43" id="r_acd12125f7a78b0433fd4558932f03f43"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#acd12125f7a78b0433fd4558932f03f43">si::DEF</a> (data_speed, 0, 0,-1, 0, 0, 0, 0, 1, &quot;bit/s&quot;)</td></tr>
-<tr class="memitem:ac0109c190bb4be54b8c971351007a167" id="r_ac0109c190bb4be54b8c971351007a167"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#ac0109c190bb4be54b8c971351007a167">si::DEF</a> (data_per_area, -2, 0, 0, 0, 0, 0, 0, 1, &quot;bit/m²&quot;)</td></tr>
-<tr class="memitem:a11aeb80f227270a9538c190592da74e7" id="r_a11aeb80f227270a9538c190592da74e7"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a11aeb80f227270a9538c190592da74e7">si::DEF</a> (data_per_volume, -3, 0, 0, 0, 0, 0, 0, 1, &quot;bit/m³&quot;)</td></tr>
+<tr class="memitem:a178d5bfb67468268326a44daa6d6d3c0" id="r_a178d5bfb67468268326a44daa6d6d3c0"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a178d5bfb67468268326a44daa6d6d3c0">si::DEF</a> (length, double, &quot;m&quot;, 1, 0, 0, 0, 0, 0, 0, 0, 0)</td></tr>
+<tr class="memitem:a337d8ccc3c5063ec31d35d14532e1f8b" id="r_a337d8ccc3c5063ec31d35d14532e1f8b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a337d8ccc3c5063ec31d35d14532e1f8b">si::DEF</a> (mass, double, &quot;kg&quot;, 0, 1, 0, 0, 0, 0, 0, 0, 0)</td></tr>
+<tr class="memitem:a6a88d3c7661b76e79ecf798c22bc19b6" id="r_a6a88d3c7661b76e79ecf798c22bc19b6"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a6a88d3c7661b76e79ecf798c22bc19b6">si::DEF</a> (time, double, &quot;s&quot;, 0, 0, 1, 0, 0, 0, 0, 0, 0)</td></tr>
+<tr class="memitem:a403480d90afd779d8da546d61301149c" id="r_a403480d90afd779d8da546d61301149c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a403480d90afd779d8da546d61301149c">si::DEF</a> (temperature, double, &quot;K&quot;, 0, 0, 0, 1, 0, 0, 0, 0, 0)</td></tr>
+<tr class="memitem:abddbae302468105390bbf831f8612cc4" id="r_abddbae302468105390bbf831f8612cc4"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#abddbae302468105390bbf831f8612cc4">si::DEF</a> (current, double, &quot;A&quot;, 0, 0, 0, 0, 1, 0, 0, 0, 0)</td></tr>
+<tr class="memitem:a44ecc2997c0bd80e355ac46e8ffed367" id="r_a44ecc2997c0bd80e355ac46e8ffed367"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a44ecc2997c0bd80e355ac46e8ffed367">si::DEF</a> (substance, double, &quot;mol&quot;, 0, 0, 0, 0, 0, 1, 0, 0, 0)</td></tr>
+<tr class="memitem:ad74a89fda14cf0e239a33faabcd55719" id="r_ad74a89fda14cf0e239a33faabcd55719"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#ad74a89fda14cf0e239a33faabcd55719">si::DEF</a> (luminous_intensity, double, &quot;Cd&quot;, 0, 0, 0, 0, 0, 0, 1, 0, 0)</td></tr>
+<tr class="memitem:a20ddcdcebe822ca6873752e7c9329d84" id="r_a20ddcdcebe822ca6873752e7c9329d84"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a20ddcdcebe822ca6873752e7c9329d84">si::DEF</a> (area, double, &quot;m²&quot;, 2, 0, 0, 0, 0, 0, 0, 0, 0)</td></tr>
+<tr class="memitem:aca7b8132eb28402712592df747e78024" id="r_aca7b8132eb28402712592df747e78024"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#aca7b8132eb28402712592df747e78024">si::DEF</a> (volume, double, &quot;m³&quot;, 3, 0, 0, 0, 0, 0, 0, 0, 0)</td></tr>
+<tr class="memitem:ac059dcd37a6a97095245fc97094d6df1" id="r_ac059dcd37a6a97095245fc97094d6df1"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#ac059dcd37a6a97095245fc97094d6df1">si::DEF</a> (velocity, double, &quot;m/s&quot;, 1, 0,-1, 0, 0, 0, 0, 0, 0)</td></tr>
+<tr class="memitem:af28de5b4710ac947b9688e095e098928" id="r_af28de5b4710ac947b9688e095e098928"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#af28de5b4710ac947b9688e095e098928">si::DEF</a> (acceleration, double, &quot;m/s²&quot;, 1, 0,-2, 0, 0, 0, 0, 0, 0)</td></tr>
+<tr class="memitem:a6e8ed3a5261c1cf93f40b08e9f355f53" id="r_a6e8ed3a5261c1cf93f40b08e9f355f53"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a6e8ed3a5261c1cf93f40b08e9f355f53">si::DEF</a> (jerk, double, &quot;m/s³&quot;, 1, 0,-3, 0, 0, 0, 0, 0, 0)</td></tr>
+<tr class="memitem:a4e3b519edf93c26752589d57d2d455ed" id="r_a4e3b519edf93c26752589d57d2d455ed"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a4e3b519edf93c26752589d57d2d455ed">si::DEF</a> (force, double, &quot;N&quot;, 1, 1,-2, 0, 0, 0, 0, 0, 0)</td></tr>
+<tr class="memitem:aee39e1d17253a481b4231c480c30481d" id="r_aee39e1d17253a481b4231c480c30481d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#aee39e1d17253a481b4231c480c30481d">si::DEF</a> (energy, double, &quot;Nm&quot;, 2, 1,-2, 0, 0, 0, 0, 0, 0)</td></tr>
+<tr class="memitem:a3813c8a126ed3a71f506bc02e15aa771" id="r_a3813c8a126ed3a71f506bc02e15aa771"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a3813c8a126ed3a71f506bc02e15aa771">si::DEF</a> (impulse, double, &quot;kg·m/s&quot;, 1, 1,-1, 0, 0, 0, 0, 0, 0)</td></tr>
+<tr class="memitem:add52a279bd4f99acebb0046969d23628" id="r_add52a279bd4f99acebb0046969d23628"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#add52a279bd4f99acebb0046969d23628">si::DEF</a> (pressure, double, &quot;Pa&quot;, -1, 1,-2, 0, 0, 0, 0, 0, 0)</td></tr>
+<tr class="memitem:a79ea944210bb765e89cdc4850bd6016c" id="r_a79ea944210bb765e89cdc4850bd6016c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a79ea944210bb765e89cdc4850bd6016c">si::DEF</a> (power, double, &quot;W&quot;, 2, 1,-3, 0, 0, 0, 0, 0, 0)</td></tr>
+<tr class="memitem:a9dc027ebe1ee35a25d9a5f461a7ca454" id="r_a9dc027ebe1ee35a25d9a5f461a7ca454"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a9dc027ebe1ee35a25d9a5f461a7ca454">si::DEF</a> (power_intensity, double, &quot;W/m²&quot;, 0, 1,-3, 0, 0, 0, 0, 0, 0)</td></tr>
+<tr class="memitem:a317a8d253c062bddc75fa45c70feb8cd" id="r_a317a8d253c062bddc75fa45c70feb8cd"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a317a8d253c062bddc75fa45c70feb8cd">si::DEF</a> (density, double, &quot;kg/m³&quot;, -3, 1, 0, 0, 0, 0, 0, 0, 0)</td></tr>
+<tr class="memitem:a9a3130c92c5f36720272aa91335ae76f" id="r_a9a3130c92c5f36720272aa91335ae76f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a9a3130c92c5f36720272aa91335ae76f">si::DEF</a> (potential, double, &quot;V&quot;, 2, 1,-3, 0,-1, 0, 0, 0, 0)</td></tr>
+<tr class="memitem:a6161e8983733d3d979ebcf5e66f9c506" id="r_a6161e8983733d3d979ebcf5e66f9c506"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a6161e8983733d3d979ebcf5e66f9c506">si::DEF</a> (resistance, double, &quot;Ω&quot;, 2, 1,-3, 0,-2, 0, 0, 0, 0)</td></tr>
+<tr class="memitem:ae3205b4c3d40d1fb5fc7c628793adf8a" id="r_ae3205b4c3d40d1fb5fc7c628793adf8a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#ae3205b4c3d40d1fb5fc7c628793adf8a">si::DEF</a> (charge, double, &quot;As&quot;, 0, 0, 1, 0, 1, 0, 0, 0, 0)</td></tr>
+<tr class="memitem:a82d35e4a019b84ed358426e19bfb4a1d" id="r_a82d35e4a019b84ed358426e19bfb4a1d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a82d35e4a019b84ed358426e19bfb4a1d">si::DEF</a> (mass_per_area, double, &quot;kg/m²&quot;, -2, 1, 0, 0, 0, 0, 0, 0, 0)</td></tr>
+<tr class="memitem:a91df1c3e869a5a068da1da72fac63246" id="r_a91df1c3e869a5a068da1da72fac63246"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a91df1c3e869a5a068da1da72fac63246">si::DEF</a> (mass_per_power, double, &quot;kg/W&quot;, -2, 0, 3, 0, 0, 0, 0, 0, 0)</td></tr>
+<tr class="memitem:ae1d4ae346243dad86be37b29e4513623" id="r_ae1d4ae346243dad86be37b29e4513623"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#ae1d4ae346243dad86be37b29e4513623">si::DEF</a> (specific_energy, double, &quot;J/kg&quot;, 2, 0,-2, 0, 0, 0, 0, 0, 0)</td></tr>
+<tr class="memitem:af07bce5f01244600091ae49f93fb3395" id="r_af07bce5f01244600091ae49f93fb3395"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#af07bce5f01244600091ae49f93fb3395">si::DEF</a> (energy_per_mol, double, &quot;J/mol&quot;, 2, 1,-2, 0, 0, 1, 0, 0, 0)</td></tr>
+<tr class="memitem:a60a96701a852ba0c014ba10be9e56d73" id="r_a60a96701a852ba0c014ba10be9e56d73"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a60a96701a852ba0c014ba10be9e56d73">si::DEF</a> (volume_per_time_squared, double, &quot;m³/s²&quot;, 3, 0,-2, 0, 0, 0, 0, 0, 0)</td></tr>
+<tr class="memitem:a425ee3484fe5dd4c8f2694625b0fa7d6" id="r_a425ee3484fe5dd4c8f2694625b0fa7d6"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a425ee3484fe5dd4c8f2694625b0fa7d6">si::DEF</a> (per_length, double, &quot;/m&quot;, -1, 0, 0, 0, 0, 0, 0, 0, 0)</td></tr>
+<tr class="memitem:a81619744219eeb38d06c14a2087544c4" id="r_a81619744219eeb38d06c14a2087544c4"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a81619744219eeb38d06c14a2087544c4">si::DEF</a> (per_area, double, &quot;/m²&quot;, -2, 0, 0, 0, 0, 0, 0, 0, 0)</td></tr>
+<tr class="memitem:a7d78d29c6c3185df447f1dba23f1daea" id="r_a7d78d29c6c3185df447f1dba23f1daea"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a7d78d29c6c3185df447f1dba23f1daea">si::DEF</a> (per_volume, double, &quot;/m³&quot;, -3, 0, 0, 0, 0, 0, 0, 0, 0)</td></tr>
+<tr class="memitem:ad40a46335fa6100b3dde2f3a5a1a1ec9" id="r_ad40a46335fa6100b3dde2f3a5a1a1ec9"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#ad40a46335fa6100b3dde2f3a5a1a1ec9">si::DEF</a> (frequency, double, &quot;Hz&quot;, 0, 0,-1, 0, 0, 0, 0, 0, 0)</td></tr>
+<tr class="memitem:a402bbbae662dbc71f2287e761de1e0a8" id="r_a402bbbae662dbc71f2287e761de1e0a8"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a402bbbae662dbc71f2287e761de1e0a8">si::DEF</a> (per_substance, double, &quot;/mol&quot;, 0, 0, 0, 0, 0,-1, 0, 0, 0)</td></tr>
+<tr class="memitem:a870e5d588385e36a3f68f17ee3ec76cd" id="r_a870e5d588385e36a3f68f17ee3ec76cd"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a870e5d588385e36a3f68f17ee3ec76cd">si::DEF</a> (data_size, double, &quot;bit&quot;, 0, 0, 0, 0, 0, 0, 0, 1, 0)</td></tr>
+<tr class="memitem:a267708aa8842167dc6c9e897f60fded1" id="r_a267708aa8842167dc6c9e897f60fded1"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a267708aa8842167dc6c9e897f60fded1">si::DEF</a> (data_speed, double, &quot;bit/s&quot;, 0, 0,-1, 0, 0, 0, 0, 1, 0)</td></tr>
+<tr class="memitem:ae422aa74c355d608e52b200466afd676" id="r_ae422aa74c355d608e52b200466afd676"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#ae422aa74c355d608e52b200466afd676">si::DEF</a> (data_per_area, double, &quot;bit/m²&quot;,-2, 0, 0, 0, 0, 0, 0, 1, 0)</td></tr>
+<tr class="memitem:a2af55cf62dc1ac911eac411bb741a012" id="r_a2af55cf62dc1ac911eac411bb741a012"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a2af55cf62dc1ac911eac411bb741a012">si::DEF</a> (data_per_volume, double, &quot;bit/m³&quot;,-3, 0, 0, 0, 0, 0, 0, 1, 0)</td></tr>
+<tr class="memitem:a605f95125a0804029669aa5656506d22" id="r_a605f95125a0804029669aa5656506d22"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacesi.html#a605f95125a0804029669aa5656506d22">si::DEF</a> (Angle, double, &quot;rad&quot;, 0, 0, 0, 0, 0, 0, 0, 0, 1)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Defines the fundamental datatypes, e.g. si::length. </p>
+<div class="textblock"><p>Defines the fundamental datatypes, e.g. si::mass. </p>
 <p>&gt;</p>
-<p>Topics are: Base Datatypes, Derived Datatypes, Dimensionless Datatypes, and References. </p>
+<p>Categories are: Dimensionless, SI Base, SI Coherent Derived, Non-SI, and References. </p>
 </div><a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Macro Definition Documentation</h2>
-<a id="ac59431e8f28f5de6d3331b5641e55230" name="ac59431e8f28f5de6d3331b5641e55230"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac59431e8f28f5de6d3331b5641e55230">&#9670;&#160;</a></span>DEF</h2>
+<a id="a67a1760edca3f1f71b3f35a0b2c38302" name="a67a1760edca3f1f71b3f35a0b2c38302"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a67a1760edca3f1f71b3f35a0b2c38302">&#9670;&#160;</a></span>DEF</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -170,53 +171,63 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>_exp1</em></span>, </td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>_type</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>_exp2</em></span>, </td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>_baseUnit</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>_exp3</em></span>, </td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>_e1</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>_exp4</em></span>, </td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>_e2</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>_exp5</em></span>, </td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>_e3</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>_exp6</em></span>, </td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>_e4</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>_exp7</em></span>, </td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>_e5</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>_exp8</em></span>, </td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>_e6</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>_baseUnit</em></span>&#160;)</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>_e7</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>_e8</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>_e9</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<b>Value:</b><div class="fragment"><div class="line">  <span class="keyword">namespace </span>detail { <span class="keyword">using </span>_name ## _dimension = dimension&lt;_exp1, _exp2, _exp3, _exp4, _exp5, _exp6, _exp7, _exp8&gt;; } \</div>
-<div class="line">  <span class="keyword">template</span> &lt;<span class="keyword">class</span> T&gt; <span class="keyword">using </span>_name ## _t = detail::quantity&lt;detail:: _name ## _dimension, T&gt;;                           \</div>
-<div class="line">  <span class="keyword">using </span>_name = _name ## _t&lt;SIdouble&gt;</div>
+<b>Value:</b><div class="fragment"><div class="line">  <span class="keyword">namespace </span>internal { <span class="keyword">using </span>_name ## _dim = dimension&lt;_e1, _e2, _e3, _e4, _e5, _e6, _e7, _e8, _e9&gt;; } \</div>
+<div class="line">  <span class="keyword">template</span> &lt;<span class="keyword">class</span> T&gt;   <span class="keyword">using </span>_name ## _t = internal::quantity&lt;internal:: _name ## _dim, T&gt;;            \</div>
+<div class="line">                       <span class="keyword">using </span>_name = _name ## _t&lt;_type&gt;</div>
 </div><!-- fragment -->
 </div>
 </div>

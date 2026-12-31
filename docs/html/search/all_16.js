@@ -1,9 +1,9 @@
 var searchData=
 [
-  ['value_0',['value',['../classsi_1_1detail_1_1quantity__storage.html#a44a31e8687ae6d212ceeb5eb2c58f807',1,'si::detail::quantity_storage::value(const quantity_storage &amp;x)'],['../classsi_1_1detail_1_1quantity__storage.html#a2aa07b1543c7ee944abbae2c2539274e',1,'si::detail::quantity_storage::value(quantity_storage &amp;x)'],['../namespacesi_1_1detail.html#ae394446c591542cd9740f1e215585bdc',1,'si::detail::value(const T &amp;x)'],['../namespacesi_1_1detail.html#a479a9c29a7f51c4179e6d684828722c1',1,'si::detail::value(zero_t)']]],
-  ['value2_1',['value2',['../namespacesi_1_1detail.html#a2992111ef450d666abd38826c0a150fe',1,'si::detail::value2(T &amp;&amp;x, U)'],['../namespacesi_1_1detail.html#aaf6fa2d7f122e5e0c695c01df7252e3d',1,'si::detail::value2(zero_t, const U &amp;other)']]],
-  ['value_5fdimension_2',['value_dimension',['../namespacesi_1_1detail.html#ab1b8507f142416dadbdf8b5d7265a930',1,'si::detail']]],
-  ['value_5ftype_3',['value_type',['../structsi_1_1detail_1_1quantity.html#a944ca8b770bd49f7f6ef522fd76a98b7',1,'si::detail::quantity']]],
+  ['value_0',['value',['../classsi_1_1internal_1_1quantity__storage.html#a44a31e8687ae6d212ceeb5eb2c58f807',1,'si::internal::quantity_storage::value(const quantity_storage &amp;x)'],['../classsi_1_1internal_1_1quantity__storage.html#a2aa07b1543c7ee944abbae2c2539274e',1,'si::internal::quantity_storage::value(quantity_storage &amp;x)'],['../namespacesi_1_1internal.html#a7eb706327c0bab387a14b11b9024e70b',1,'si::internal::value(const T &amp;x)'],['../namespacesi_1_1internal.html#afe910d3c99eeb8b10322a8ad3db2f5d9',1,'si::internal::value(zero_t)']]],
+  ['value2_1',['value2',['../namespacesi_1_1internal.html#aa8345a0da7c24147c22cb890dcb6f319',1,'si::internal::value2(T &amp;&amp;x, U)'],['../namespacesi_1_1internal.html#ade0c59b906e2ff2f6faeba01ccf82647',1,'si::internal::value2(zero_t, const U &amp;other)']]],
+  ['value_5fdimension_2',['value_dimension',['../namespacesi_1_1internal.html#ae3156273cecf5aff73b8fbc1e7aee30f',1,'si::internal']]],
+  ['value_5ftype_3',['value_type',['../structsi_1_1internal_1_1quantity.html#a9c8e77865fa141f79cc017d21cb2e73d',1,'si::internal::quantity']]],
   ['vertical_5fheight_5fformula_4',['vertical_height_formula',['../namespacesi.html#aac1e2af449085632d1d94eb8204a2726',1,'si']]],
   ['vertical_5fspeed_5fformula_5',['vertical_speed_formula',['../namespacesi.html#a009b96f09060b4f3c72677803af3f727',1,'si']]],
   ['volts_6',['volts',['../namespacesi.html#ad7af9e43e69c9a5dddb758e25e9585a1',1,'si']]],

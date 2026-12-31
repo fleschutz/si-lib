@@ -3,7 +3,7 @@ var searchData=
   ['c_0',['Physical Quantities and Units in C++',['../index.html',1,'']]],
   ['candelas_1',['candelas',['../namespacesi.html#a1f8e30e4a89b43dafff997d1cfbbfe3e',1,'si']]],
   ['celsius_2',['celsius',['../namespacesi.html#abb0704df8ebbb40171a73c5480943d9b',1,'si']]],
-  ['centi_3',['centi',['../namespacesi.html#aeba08646202490865610cb8f6f6a176a',1,'si']]],
+  ['centi_3',['centi',['../namespacesi.html#aa8ee6d2bb8987cc7939ac9b8ca2b1630',1,'si']]],
   ['centimeters_4',['centimeters',['../namespacesi.html#acdd69f7382bce8f9fa2dd20c8b6c8792',1,'si']]],
   ['centripetal_5facceleration_5fformula_5',['centripetal_acceleration_formula',['../namespacesi.html#a60e424cd73eb5f76f8c096b8b4091c87',1,'si']]],
   ['centripetal_5fforce_5fformula_6',['centripetal_force_formula',['../namespacesi.html#a7df3f11bd4e9fee82c003616688daa24',1,'si']]],
@@ -24,7 +24,7 @@ var searchData=
   ['clamp_21',['clamp',['../namespacesi.html#a50291ece69c501e57f4d9b61e845910e',1,'si']]],
   ['climb_5frate_5fformula_22',['climb_rate_formula',['../namespacesi.html#af71829b41402ede9a0e149c2372ebaf2',1,'si']]],
   ['code_20sample_23',['🔎 Code Sample',['../index.html#autotoc_md0',1,'']]],
-  ['common_5fdimension_24',['common_dimension',['../namespacesi_1_1detail.html#a46d94f2ed916db86f07550c8555d9009',1,'si::detail']]],
+  ['common_5fdimension_24',['common_dimension',['../namespacesi_1_1internal.html#a13ed5e25337663f79d2bc01f5439b09b',1,'si::internal']]],
   ['constants_2eh_25',['constants.h',['../constants_8h.html',1,'']]],
   ['contributing_26',['🤝 Contributing',['../index.html#autotoc_md3',1,'']]],
   ['conversions_2eh_27',['conversions.h',['../conversions_8h.html',1,'']]],
@@ -33,6 +33,5 @@ var searchData=
   ['cos2_30',['cos2',['../namespacesi.html#a58c4cbf64f64226d7e16660fc2a9611a',1,'si']]],
   ['coulombs_31',['coulombs',['../namespacesi.html#aa94a984c4f23e674cea76d3460100755',1,'si']]],
   ['coulombs_5fper_5fmol_32',['coulombs_per_mol',['../namespacesi.html#aeeee77d42c39aed99693e23413a8f762',1,'si']]],
-  ['cube_33',['cube',['../namespacesi.html#a644b606b4503df18073f1ec08ef85b29',1,'si']]],
-  ['current_34',['current',['../structsi_1_1detail_1_1dimension.html#a8c6735a0379bc797d38dbc97482c4346',1,'si::detail::dimension']]]
+  ['cube_33',['cube',['../namespacesi.html#a644b606b4503df18073f1ec08ef85b29',1,'si']]]
 ];
