@@ -81,14 +81,14 @@ namespace si { namespace constant {                             // singular for 
   // ----------------------
   DEF( euler,       2.71828182845904523536, dimensionless);     // Euler's number (symbol: e)
   DEF( ln_2,        0.69314718055994530941, dimensionless);     // natural logarithm of 2
-  DEF( pi,          3.14159265358979323846L,radians);           // Archimedes' constant (symbol: π)
-  DEF( half_pi,     1.57079632679489661923L,radians);           // π / 2
-  DEF( quarter_pi,  0.78539816339744830961L,radians);           // π / 4
+  DEF( pi,          3.14159265358979323846, dimensionless);     // Archimedes' constant (symbol: π)
+  DEF( half_pi,     1.57079632679489661923, dimensionless);     // π / 2
+  DEF( quarter_pi,  0.78539816339744830961, dimensionless);     // π / 4
   DEF( phi,         1.61803398874989484820, dimensionless);     // The golden ratio (symbol: φ)
   DEF( sqrt_2,      1.41421356237309504880, dimensionless);     // Pythagoras' constant (square root of 2)
   DEF( sqrt_3,      1.73205080756887729352, dimensionless);     // Theodorus's constant (square root of 3)
   DEF( sqrt_5,      2.23606797749978969640, dimensionless);     // square root of 5
-  DEF( tau,         6.28318530717958647692L,radians);           // The full circle constant (symbol: τ)
+  DEF( tau,         6.28318530717958647692, dimensionless);     // The full circle constant (symbol: τ)
 
   // Astronomical Constants [3]
   // ----------------------

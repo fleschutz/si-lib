@@ -61,8 +61,7 @@ namespace si {
   DEF(data_speed,             double, "bit/s",  0, 0,-1, 0, 0, 0, 0, 1, 0);
   DEF(data_per_area,          double, "bit/m²",-2, 0, 0, 0, 0, 0, 0, 1, 0);
   DEF(data_per_volume,        double, "bit/m³",-3, 0, 0, 0, 0, 0, 0, 1, 0);
-  DEF(Angle,                  double, "rad",    0, 0, 0, 0, 0, 0, 0, 0, 1);
-  typedef long double angle;  // in radians with high precision (to be removed)
+  DEF(angle,                  double, "rad",    0, 0, 0, 0, 0, 0, 0, 0, 1);
 
   // References
   // ----------

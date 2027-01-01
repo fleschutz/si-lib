@@ -199,9 +199,9 @@ namespace si {
 		angle dLong = long1 - long2; // difference in longitude
 
 		angle a = sin2(dLat / 2.) + cos(lat1) * cos(lat2) * sin2(dLong / 2.); // Haversine intermediate
-		auto  c = 2. * arctan2(sqrt(a), sqrt(1. - a)); // central angle 
+		angle c = 2. * arctan2(std::sqrt(radians(a)), std::sqrt(1. - radians(a))); // central angle 
 
-		return c * radius;
+		return radians(c) * radius;
 	}
 
 	// Kinematics
@@ -425,7 +425,7 @@ namespace si {
 	/// @brief Computes the ground speed from true airspeed (TAS), wind speed (W), and angle (a) between wind and intended track.
 	DEF velocity ground_speed_formula(velocity TAS, velocity W, angle a)
 	{
-		return sqrt(square(TAS) - square(W) * sin2(a)) - W * cos(a);
+		return sqrt(square(TAS) - square(W) * radians(sin2(a))) - W * cos(a);
 	}
 
 	/// @brief Computes the glide path from horizontal distance (h) and vertical height change (v).
@@ -437,7 +437,7 @@ namespace si {
 	/// @brief Computes the vertical speed from horizontal speed (s) and glide path (GP).
 	DEF velocity vertical_speed_formula(velocity s, angle GP)
 	{
-		return s * -arctan(GP);
+		return s * -radians(arctan(radians(GP)));
 	}
 
 	/// @brief Computes the vertical height from horizontal distance (d) and glide path (GP).
@@ -453,7 +453,7 @@ namespace si {
 	}
 
 	/// @brief Computes the glide slope from vertical speed and horizontal speed.
-	DEF dimensionless glide_slope_formula(velocity vertical_speed, velocity horizontal_speed)
+	DEF angle glide_slope_formula(velocity vertical_speed, velocity horizontal_speed)
 	{
 		return arctan2(vertical_speed, horizontal_speed);
 	}
@@ -493,7 +493,7 @@ namespace si {
 	/// @brief Computes the theoretical local gravity at latitude (lat) and height above MSL (h).
 	DEF acceleration local_gravity_formula(angle lat, length h)
 	{
-		auto IGF = 9.780327_m_per_s2 * (1.0 + 0.0053024 * sin2(lat) - 0.0000058 * sin2(2.0 * lat)); // International Gravity Formula
+		auto IGF = 9.780327_m_per_s2 * (1.0 + 0.0053024 * radians(sin2(lat)) - 0.0000058 * radians(sin2(2.0 * lat))); // International Gravity Formula
 		auto FAC = -3.086e-6_m_per_s2 * meters(h); // Free Air Correction
 		return IGF + FAC;
 	}
@@ -589,7 +589,7 @@ namespace si {
 	/// @brief Computes V(t) from peak voltage (V0), frequency (f), and time (t).
 	DEF potential sine_wave_formula(potential V0, frequency f, time t)
 	{
-		return V0 * sin(constant::tau * f * t);
+		return V0 * sin(radians(constant::tau * f * t));
 	}
 
 	/// @brief Computes the speed of sound in air based on temperature (T).

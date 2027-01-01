@@ -334,7 +334,7 @@ namespace si {
 	TEST( 0_rad == 0_arcsec )
 	TEST( 0_rad == radians(0) )
 	TEST( 1_rad == 1000_mrad )
-	SAME( 180_deg, constant::pi )
+	SAME( 180_deg, radians(constant::pi) )
 	SAME( 180_deg, 10800_arcmin )
 	SAME( 180_deg, 648000_arcsec )
   }

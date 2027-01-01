@@ -133,8 +133,8 @@ namespace si {
 
   // Various Units
   // -------------
+  DEF radians        = unit<angle>();
   DEF celsius        = internal::unit<internal::temperature_dim, internal::tag_celsius>();
-  typedef angle radians;
 
   // Comparison-based Functions
   // --------------------------
@@ -222,12 +222,13 @@ namespace si {
   /// @brief Calculates sin²x, cos²x, or tan²x of an angle.
   [[nodiscard]] inline angle sin2(angle x) { return radians(0.5 * (1. - std::cosl(2. * radians(x)))); }
   [[nodiscard]] inline angle cos2(angle x) { return radians(0.5 * (1. + std::cosl(2. * radians(x)))); }
-  [[nodiscard]] inline angle tan2(angle x) { return radians(std::tanl(x) * std::tanl(x)); }
+  [[nodiscard]] inline angle tan2(angle x) { return radians(std::tanl(radians(x)) * std::tanl(radians(x))); }
 
   /// @brief Calculates the atangens of two angles/length/speed.
   [[nodiscard]] inline angle arctan2(angle y, angle x) { return radians(std::atan2l(radians(y), radians(x))); }
   [[nodiscard]] inline angle arctan2(length y, length x) { return radians(std::atan2(meters(y), meters(x))); }
   [[nodiscard]] inline angle arctan2(velocity y, velocity x) { return radians(std::atan2(m_per_s(y), m_per_s(x))); }
+  [[nodiscard]] inline angle arctan2(dimensionless y, dimensionless x) { return radians(std::atan2(y, x)); }
 
   /// @brief Computes the arithmetic mean of a and b (or half the sum of a and b).
   template <typename T>

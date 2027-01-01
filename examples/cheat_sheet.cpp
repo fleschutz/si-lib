@@ -57,7 +57,7 @@ void cheat_sheet() {   using namespace si;
     // Angles
     // ------
     angle a1 = 180_deg;            // 180°
-    angle a2 = constant::pi;       // or π
+    angle a2 = radians(constant::pi); // or π
     angle a3 = 3.14_rad;           // or as radian
     angle a4 = 3'141.5_mrad;       // or as milliradian 
     angle a5 = 10800_arcmin;       // or as arcminutes
