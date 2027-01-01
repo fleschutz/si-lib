@@ -1,10 +1,9 @@
 var datatypes_8h =
 [
     [ "DEF", "datatypes_8h.html#a67a1760edca3f1f71b3f35a0b2c38302", null ],
-    [ "si::angle", "namespacesi.html#a9b2a47aeba771734637d7fbff1f361b5", null ],
     [ "si::dimensionless", "namespacesi.html#aba273f6c272de77e9478a9e4c3146285", null ],
     [ "si::DEF", "namespacesi.html#af28de5b4710ac947b9688e095e098928", null ],
-    [ "si::DEF", "namespacesi.html#a605f95125a0804029669aa5656506d22", null ],
+    [ "si::DEF", "namespacesi.html#a604c09da4cc2d5551e037c6da5526bdf", null ],
     [ "si::DEF", "namespacesi.html#a20ddcdcebe822ca6873752e7c9329d84", null ],
     [ "si::DEF", "namespacesi.html#ae3205b4c3d40d1fb5fc7c628793adf8a", null ],
     [ "si::DEF", "namespacesi.html#abddbae302468105390bbf831f8612cc4", null ],

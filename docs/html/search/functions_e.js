@@ -18,5 +18,5 @@ var searchData=
   ['operator_3d_3d_15',['operator==',['../namespacesi_1_1internal.html#a3b879558b3894eea944dd2fe6a7a0983',1,'si::internal']]],
   ['operator_3e_16',['operator&gt;',['../namespacesi_1_1internal.html#ae24d660d7e71c12a9c635ade9bc12df1',1,'si::internal']]],
   ['operator_3e_3d_17',['operator&gt;=',['../namespacesi_1_1internal.html#a820ff308d4d0e43fa21e136659de19d6',1,'si::internal']]],
-  ['orbital_5fperiod_5fformula_18',['orbital_period_formula',['../namespacesi.html#aa9e633b62fcec6276eb0c821684ca008',1,'si']]]
+  ['orbital_5fperiod_5fformula_18',['orbital_period_formula',['../namespacesi.html#abf93b5339f41eac8b2beca9742a1fc64',1,'si']]]
 ];

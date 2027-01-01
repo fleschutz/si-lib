@@ -10,7 +10,7 @@ var searchData=
   ['arccos_7',['arccos',['../namespacesi.html#a651403fca00b514631d7410e1a4903ea',1,'si']]],
   ['arcsin_8',['arcsin',['../namespacesi.html#a16f66c0578703a2f8d9ed1e7486fbad1',1,'si']]],
   ['arctan_9',['arctan',['../namespacesi.html#a53e1b69e95ab06a7bd903f039c44e0ab',1,'si']]],
-  ['arctan2_10',['arctan2',['../namespacesi.html#ab9c4422f6fd120b3a46aa46e42590edd',1,'si::arctan2(angle y, angle x)'],['../namespacesi.html#aecf5e1baffd2376c617dd0dce1c39b53',1,'si::arctan2(length y, length x)'],['../namespacesi.html#a655f3f5d7b5cf870806c135b71b0c36d',1,'si::arctan2(velocity y, velocity x)']]],
+  ['arctan2_10',['arctan2',['../namespacesi.html#ab9c4422f6fd120b3a46aa46e42590edd',1,'si::arctan2(angle y, angle x)'],['../namespacesi.html#aecf5e1baffd2376c617dd0dce1c39b53',1,'si::arctan2(length y, length x)'],['../namespacesi.html#a655f3f5d7b5cf870806c135b71b0c36d',1,'si::arctan2(velocity y, velocity x)'],['../namespacesi.html#abff3451fecf286cd72e8c07bff30492f',1,'si::arctan2(dimensionless y, dimensionless x)']]],
   ['area_5fof_5fcircle_5fformula_11',['area_of_circle_formula',['../namespacesi.html#adf3b803fce1576dea9abd5f44018ff20',1,'si']]],
   ['area_5fof_5fcone_5fformula_12',['area_of_cone_formula',['../namespacesi.html#ac91d9586f0fee1ef334c202a6d2ec29f',1,'si']]],
   ['area_5fof_5fcube_5fformula_13',['area_of_cube_formula',['../namespacesi.html#ac09e01e3cb9d6aec700e3aaadd0ac1d3',1,'si']]],

@@ -1,12 +1,12 @@
 var units_8h =
 [
     [ "DEF", "units_8h.html#a397419fc12b37ed479c8abb9d444d843", null ],
-    [ "si::radians", "namespacesi.html#a3a9016cb16bde662a899daea4dc60889", null ],
     [ "si::abs", "namespacesi.html#a9e180a177b5b0159ceac650199902ff0", null ],
     [ "si::arccos", "namespacesi.html#a651403fca00b514631d7410e1a4903ea", null ],
     [ "si::arcsin", "namespacesi.html#a16f66c0578703a2f8d9ed1e7486fbad1", null ],
     [ "si::arctan", "namespacesi.html#a53e1b69e95ab06a7bd903f039c44e0ab", null ],
     [ "si::arctan2", "namespacesi.html#ab9c4422f6fd120b3a46aa46e42590edd", null ],
+    [ "si::arctan2", "namespacesi.html#abff3451fecf286cd72e8c07bff30492f", null ],
     [ "si::arctan2", "namespacesi.html#aecf5e1baffd2376c617dd0dce1c39b53", null ],
     [ "si::arctan2", "namespacesi.html#a655f3f5d7b5cf870806c135b71b0c36d", null ],
     [ "si::clamp", "namespacesi.html#a50291ece69c501e57f4d9b61e845910e", null ],
@@ -114,6 +114,7 @@ var units_8h =
     [ "si::per_m2", "namespacesi.html#add643d7689ea335e82c96e71d11a5d79", null ],
     [ "si::per_mol", "namespacesi.html#aea292e4dd5a2cef9b485b77f7fa029f5", null ],
     [ "si::pounds", "namespacesi.html#a6eab46cd52bb6993125fea28de5124b4", null ],
+    [ "si::radians", "namespacesi.html#a25aaa7f3d4cd532124fbffd0b63543d4", null ],
     [ "si::seconds", "namespacesi.html#a57c8e0fcb4af509dc5a81bbd6c9c9f03", null ],
     [ "si::siemens", "namespacesi.html#a1812cb88986bc96ce9f0fcacfd0bee83", null ],
     [ "si::siemens_per_m", "namespacesi.html#af19dc5410a05cad11d02dc855e49424d", null ],

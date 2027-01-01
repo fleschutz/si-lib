@@ -396,6 +396,8 @@ var literals_8h =
     [ "si::DEF", "namespacesi.html#a5b76d2854c615ed67f9b86dc60866fa7", null ],
     [ "si::DEF", "namespacesi.html#a663d74ce9ff3f3aa030ad35186bf825a", null ],
     [ "si::DEF", "namespacesi.html#a5fad953922ea7278e69454301554e7c6", null ],
+    [ "si::DEF", "namespacesi.html#aabadba3a82b4d03e667d76c8397db6c7", null ],
     [ "si::DEF", "namespacesi.html#a12af8527e3535fbf2c506bbe79124d51", null ],
+    [ "si::DEF", "namespacesi.html#a1c2729c51bf1d6f746cbf7908fe3cce8", null ],
     [ "si::DEF", "namespacesi.html#a05bd667973201cbd6958bc479d8ab63b", null ]
 ];

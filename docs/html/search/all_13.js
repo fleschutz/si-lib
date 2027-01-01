@@ -18,7 +18,7 @@ var searchData=
   ['sign_15',['sign',['../namespacesi.html#a5b06ccc86db1e52b7ba467eff4dab86d',1,'si']]],
   ['sin_16',['sin',['../namespacesi.html#a83bfb9755e5f05cb932ab8a0e1b23777',1,'si']]],
   ['sin2_17',['sin2',['../namespacesi.html#af3b2dd79c0e6da36c57bb056d4b69cda',1,'si']]],
-  ['sine_5fwave_5fformula_18',['sine_wave_formula',['../namespacesi.html#a79d2e5342fa852a7dee749186e005851',1,'si']]],
+  ['sine_5fwave_5fformula_18',['sine_wave_formula',['../namespacesi.html#a2bc2c3c168b60283bf97fe6b5e1247f1',1,'si']]],
   ['sound_5fintensity_5fformula_19',['sound_intensity_formula',['../namespacesi.html#aab3fa9858d059d3bd8acd982d28d82c3',1,'si']]],
   ['speed_5fof_5fsound_5fin_5fair_5fformula_20',['speed_of_sound_in_air_formula',['../namespacesi.html#a986a408de0dece5d423c2e06fa29e299',1,'si']]],
   ['sqrt_21',['sqrt',['../namespacesi_1_1internal.html#a4158ada01cd93376cd8967a8d5571f10',1,'si::internal::sqrt()'],['../namespacesi.html#a6e219a6ac4218f08b863332f2b53f647',1,'si::sqrt(angle a)'],['../namespacesi.html#a4158ada01cd93376cd8967a8d5571f10',1,'si::sqrt(const quantity&lt; Dim, T &gt; &amp;x)']]],
