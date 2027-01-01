@@ -14,7 +14,7 @@ namespace si {
 	/// @brief Computes the hypotenuse of a right triangle, based on Pythagorean equation: a² + b² = c² 
 	DEF length hypotenuse_formula(length a, length b)
 	{
-		return si::sqrt(a*a + b*b);
+		return sqrt(a*a + b*b);
 	}
 
 	/// @brief Computes the angle in a right triangle from opposite (o) and hypotenuse (h).
@@ -92,7 +92,7 @@ namespace si {
 	/// @brief Computes the arc length of a circle from radius (r) and central angle (a).
 	DEF length arc_length_formula(length r, angle a)
 	{
-		return a * r; // full formula is: (a / 360°) * 2 * PI * r
+		return radians(a) * r; // full formula is: (a / 360°) * 2 * PI * r
 	}
 
 	/// @brief Computes the perimeter of an ellipse from half the long axis (a) and half the short axis (b) (Ramanujan approximation).
@@ -192,8 +192,8 @@ namespace si {
 
 	/// @brief Computes the distance between two lat/long coordinates on Earth (haversine formula).
 	DEF length distance_on_sphere_formula(angle lat1, angle long1,
-                                           angle lat2, angle long2,
-			                               length radius = 6371.0088_km) // mean Earth radius, recommended by NOAA
+                                              angle lat2, angle long2,
+			                      length radius = 6371.0088_km) // mean Earth radius, recommended by NOAA
 	{
 		angle dLat = lat1 - lat2;    // difference in latitude
 		angle dLong = long1 - long2; // difference in longitude
@@ -238,7 +238,7 @@ namespace si {
 	}
 
 	/// @brief Computes the final velocity based on initial velocity (i) with acceleration (a) for time (t).
-	DEF velocity final_velocity_formula(velocity i, acceleration a, si::time t)
+	DEF velocity final_velocity_formula(velocity i, acceleration a, time t)
 	{
 		return i + a * t;
 	}
@@ -499,7 +499,7 @@ namespace si {
 	}
 
 	/// @brief Computes the orbital period from the sum of the masses of the two bodies (M) and the orbit's semi-major axis (a).
-	DEF si::time orbital_period_formula(mass M, length a)
+	DEF time orbital_period_formula(mass M, length a)
 	{
 		return 2.0 * constant::pi * sqrt(cube(a) / (constant::G * M));
 	}
@@ -587,7 +587,7 @@ namespace si {
 	}
 
 	/// @brief Computes V(t) from peak voltage (V0), frequency (f), and time (t).
-	DEF potential sine_wave_formula(potential V0, frequency f, si::time t)
+	DEF potential sine_wave_formula(potential V0, frequency f, time t)
 	{
 		return V0 * sin(constant::tau * f * t);
 	}

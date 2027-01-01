@@ -62,12 +62,12 @@ void astronomy_examples() {
     cout << endl;
 
 
-    cout << " 9. What is the estimated total distance the Earth has travelled so far? ";
+    cout << " 9. What's the estimated total distance the Earth has travelled so far? ";
     auto distance_per_year  = circumference_of_circle_formula(Earth.mean_distance_to_Sun);
     auto Earth_year         = 365.25_days;
     auto Earth_age          = Earth_year * 4.5e12;
-    auto distance_total     = distance_per_year * (Earth_age / Earth_year);
-    cout << distance_total << endl;
+    auto total_distance     = distance_per_year * (Earth_age / Earth_year);
+    cout << total_distance << " or " << to_equivalent(total_distance) << endl;
 
 
     cout << "10. The ballistic max height/range/flight time of a bullet fired 45° on Moon's surface is... ";

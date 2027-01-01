@@ -203,31 +203,31 @@ namespace si {
   [[nodiscard]] inline constexpr auto square(T x) { return x * x; }
 
   /// @brief Calculates the square root of an angle (a).
-  [[nodiscard]] inline angle sqrt(angle a) { return std::sqrtl(a); }
+  [[nodiscard]] inline angle sqrt(angle a) { return radians(std::sqrtl(radians(a))); }
 
   /// @brief Raise any number <x> to power of 3 (x³ or x*x*x).
   template <typename T>
   [[nodiscard]] inline constexpr auto cube(T x) { return x * x * x; }
 
   /// @brief Calculates sine, cosine, or tangens of an angle.
-  [[nodiscard]] inline dimensionless sin(angle a) { return std::sinl(a); }
-  [[nodiscard]] inline dimensionless cos(angle a) { return std::cosl(a); }
-  [[nodiscard]] inline dimensionless tan(angle a) { return std::tanl(a); }
+  [[nodiscard]] inline dimensionless sin(angle a) { return std::sinl(radians(a)); }
+  [[nodiscard]] inline dimensionless cos(angle a) { return std::cosl(radians(a)); }
+  [[nodiscard]] inline dimensionless tan(angle a) { return std::tanl(radians(a)); }
 
   /// @brief Calculates inverse sine, cosine, or tangens to an angle.
-  [[nodiscard]] inline angle arcsin(dimensionless a) { return std::asinl(a); }
-  [[nodiscard]] inline angle arccos(dimensionless a) { return std::acosl(a); }
-  [[nodiscard]] inline angle arctan(dimensionless a) { return std::atanl(a); }
+  [[nodiscard]] inline angle arcsin(dimensionless a) { return radians(std::asinl(a)); }
+  [[nodiscard]] inline angle arccos(dimensionless a) { return radians(std::acosl(a)); }
+  [[nodiscard]] inline angle arctan(dimensionless a) { return radians(std::atanl(a)); }
 
   /// @brief Calculates sin²x, cos²x, or tan²x of an angle.
-  [[nodiscard]] inline angle sin2(angle x) { return 0.5 * (1. - std::cosl(2. * x)); }
-  [[nodiscard]] inline angle cos2(angle x) { return 0.5 * (1. + std::cosl(2. * x)); }
-  [[nodiscard]] inline angle tan2(angle x) { return std::tanl(x) * std::tanl(x); }
+  [[nodiscard]] inline angle sin2(angle x) { return radians(0.5 * (1. - std::cosl(2. * radians(x)))); }
+  [[nodiscard]] inline angle cos2(angle x) { return radians(0.5 * (1. + std::cosl(2. * radians(x)))); }
+  [[nodiscard]] inline angle tan2(angle x) { return radians(std::tanl(x) * std::tanl(x)); }
 
   /// @brief Calculates the atangens of two angles/length/speed.
-  [[nodiscard]] inline angle arctan2(angle y, angle x) { return std::atan2l(y, x); }
-  [[nodiscard]] inline angle arctan2(length y, length x) { return std::atan2(meters(y), meters(x)); }
-  [[nodiscard]] inline angle arctan2(velocity y, velocity x) { return std::atan2(m_per_s(y), m_per_s(x)); }
+  [[nodiscard]] inline angle arctan2(angle y, angle x) { return radians(std::atan2l(radians(y), radians(x))); }
+  [[nodiscard]] inline angle arctan2(length y, length x) { return radians(std::atan2(meters(y), meters(x))); }
+  [[nodiscard]] inline angle arctan2(velocity y, velocity x) { return radians(std::atan2(m_per_s(y), m_per_s(x))); }
 
   /// @brief Computes the arithmetic mean of a and b (or half the sum of a and b).
   template <typename T>

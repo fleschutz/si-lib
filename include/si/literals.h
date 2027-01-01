@@ -17,6 +17,8 @@ namespace si {
   // SYMBOL FACTOR  BASE UNIT             EXAMPLE (sorting: big to small quantity)
   // -----------------------------------------------------------------------------
   // length in...
+  DEF(_Ym,    1e24, meters);              // 1_Ym (yottameter)
+  DEF(_Zm,    1e21, meters);              // 1_Zm (zettameter)
   DEF(_Em,    1e18, meters);              // 1_Em (exameter)
   DEF(_Pm,    1e15, meters);              // 1_Pm (petameter)
   DEF(_Tm,    1e12, meters);              // 1_Tm (terameter)
