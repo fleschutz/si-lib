@@ -34,6 +34,9 @@ namespace si {
   DEF(_pm,   1e-12, meters);              // 1_pm (picometer)
   DEF(_fm,   1e-15, meters);              // 1_fm (femtometer)
   // time in...
+  DEF(_Gyr, 1e9 * 3.15576e7, seconds);    // 1_Gyr (gigayear)
+  DEF(_Myr, 1e6 * 3.15576e7, seconds);    // 1_Myr (megayear)
+  DEF(_kyr, 1e3 * 3.15576e7, seconds);    // 1_kyr (kiloyear)
   DEF(_w,  604'800, seconds);             // 1_w   (Earth week)
   DEF(_d,    86400, seconds);             // 1_d   (Earth day)
   DEF(_days, 86400, seconds);             // 2_days(Earth days)

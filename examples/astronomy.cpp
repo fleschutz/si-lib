@@ -63,10 +63,8 @@ void astronomy_examples() {
 
 
     cout << " 9. What's the estimated total distance the Earth has travelled so far? ";
-    auto distance_per_year  = circumference_of_circle_formula(Earth.mean_distance_to_Sun);
-    auto Earth_year         = 365.25_days;
-    auto Earth_age          = Earth_year * 4.5e12;
-    auto total_distance     = distance_per_year * (Earth_age / Earth_year);
+    auto distance_per_year  = perimeter_of_ellipse_formula(Earth.aphelion, Earth. perihelion);
+    auto total_distance     = distance_per_year * (Earth.age / Earth.sidereal_orbital_period);
     cout << total_distance << " or " << to_equivalent(total_distance) << endl;
 
 

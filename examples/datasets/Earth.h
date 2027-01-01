@@ -64,7 +64,8 @@ namespace {
 
     // Various [2]
     // ------- 
-    dimensionless population = 8'298'979'488;
+    dimensionless population =      8'298'979'488;
+    si::time age =                              4.54_Gyr; // ±0.04 Gyr
 
   } Earth;
 

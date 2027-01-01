@@ -23,7 +23,7 @@ We need 20 tiles and color for 23.7 m² or 28.3 yd²
  6. What's the wavelength of hydrogen (H2) in vacuum? 21.1 cm or 8.3 in
  7. Which moons are bigger than our Earth moon? Jupiter's Io (ø=3643.2 km), Jupiter's Ganymede (ø=5262.4 km), Jupiter's Callisto (ø=4820.6 km), Saturn's Titan (ø=5149.5 km), 
  8. What's the min speed required to escape from the planets? Mercury=15300.0 km/h or 12.9 Mach, Venus=10.4 km/s or 31.4 Mach, Earth=11.2 km/s or 33.9 Mach, Mars=18084.4 km/h or 15.2 Mach, Jupiter=59.5 km/s or 180.4 Mach, Saturn=35.5 km/s or 107.5 Mach, Uranus=7665.4 km/h or 6.5 Mach, Neptune=23.5 km/s or 71.2 Mach, Pluto=4616.8 km/h or 3.9 Mach, 
- 9. What's the estimated total distance the Earth has travelled so far? 4.2 Ym or 137.1 megaparsec
+ 9. What's the estimated total distance the Earth has travelled so far? 4.3 Zm or 138.3 kiloparsec
 10. The ballistic max height/range/flight time of a bullet fired 45° on Moon's surface is... 154.1 km, 616.5 km, 14.5 min
 11. What's the sum of the masses of all moons in the solar system? 108103.9 Pt or 1.5 Moon masses
 12. What's the event horizon of our galaxy's black hole (Sagittarius A*)? 12.7 Gm or 42.3 light-seconds (Schwarzschild radius)
